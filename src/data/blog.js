@@ -4617,6 +4617,8 @@ Google necesita entender tu ubicación geográfica para mostrarte en búsquedas 
 **Schema markup** (dato estructurado):
 Es un código que le dice a Google exactamente que sos un negocio local, cuál es tu dirección, teléfono y horario. No lo ve el usuario, pero Google lo lee. Si tu web está en React o cualquier otro framework, se agrega una vez y funciona solo.
 
+Además de decir dónde estás, la web tiene que cargar rápido en el celular, que es desde donde se hace la mayoría de estas búsquedas. Lo explicamos en [por qué importa la velocidad de carga de tu web](/blog/velocidad-de-carga-web-por-que-importa), y si querés una web pensada para esto desde el arranque, mirá cómo trabajamos el [desarrollo web para pymes](/desarrollo-web-pymes).
+
 ---
 
 ## Paso 4: Consistencia de datos en toda la web
@@ -4639,7 +4641,7 @@ Crear contenido que responda preguntas que hacen los clientes de tu zona te da d
 - Contador: "Cuándo vence el monotributo en Argentina en 2026"
 - Dentista en Belgrano: "¿Cuánto cuesta una ortodoncia en Buenos Aires?"
 - Empresa de mudanzas: "Cómo presupuestar una mudanza en CABA"
-- Diseñador web: "¿Cuánto cuesta una página web profesional en Argentina?"
+- Diseñador web: "¿Cuánto cuesta una página web profesional en Argentina?" (como [nuestra guía de precios de páginas web en Argentina](/blog/cuanto-cuesta-una-pagina-web-en-argentina-2026))
 
 No necesitás publicar todos los días. Un artículo útil por mes, bien escrito y enfocado en preguntas reales, ya es más de lo que hace la mayoría de tus competidores.
 
@@ -4663,7 +4665,9 @@ El SEO local es una de las estrategias de marketing digital con mejor relación 
 
 Los tres pilares son simples: Google Business optimizado, reseñas activas, y una web que hable de quién sos y dónde estás.
 
-En Nimbo ayudamos a negocios argentinos a aparecer donde sus clientes los buscan. Si querés que analicemos la presencia digital de tu negocio, **[escribinos por WhatsApp](https://wa.me/5491124036836)** y te contamos qué podríamos mejorar.
+Si todavía no tenés web propia, empezá por [por qué tu negocio necesita una página web](/blog/por-que-tu-negocio-necesita-una-pagina-web): sin ella, el perfil de Google no tiene adónde mandar a la gente.
+
+En Nimbo ayudamos a negocios argentinos a aparecer donde sus clientes los buscan. Si querés que analicemos la presencia digital de tu negocio, **[agendá un diagnóstico gratis](/diagnostico)** o **[escribinos por WhatsApp](https://wa.me/5491124036836)** y te contamos qué podríamos mejorar.
     `.trim(),
   },
 ]
