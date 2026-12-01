@@ -1,5 +1,141 @@
 export const posts = [
   {
+    slug: 'estafa-cambio-cbu-proveedor-controles-automaticos',
+    title: '«Cambiamos el CBU»: cómo frenar con controles automáticos las estafas con mails falsos de proveedores y voces clonadas',
+    description:
+      'Si un proveedor te avisa que cambió el CBU por mail, WhatsApp o un audio, no actualices la cuenta ni pagues hasta cruzarla con la ficha, confirmar por un canal ya registrado y que lo apruebe una persona.',
+    date: '2026-12-01',
+    category: 'Automatización & IA',
+    readTime: '13 min',
+    content: `
+## Respuesta corta
+
+Si un proveedor te avisa que cambió el CBU, no actualices la ficha ni transfieras a la cuenta nueva hasta cruzarla con lo ya registrado, confirmarlo por un canal que la empresa ya tenía —el teléfono o el mail de siempre, no el del mensaje— y que una persona lo apruebe. Un mail bien escrito, un PDF con el logo de siempre o un audio que «es» la voz del proveedor no alcanzan para cambiar la cuenta. Si no coincide, esa factura no entra al lote de pagos hasta que alguien lo resuelva.
+
+**Puntos clave**
+
+- La estafa desvía un pago real a una cuenta que no es la del proveedor: un mail o un WhatsApp con un CBU nuevo, un PDF tocado, o un audio o una llamada que parece de alguien de confianza. Son ejemplos de cómo llega, no una lista exhaustiva ni una estadística.
+- Antes de transferir, la cuenta destino tiene que coincidir con la ya cargada para ese proveedor. Si cambió, se frena, se alerta y se confirma por un canal que la empresa ya tenía, no por el del mensaje.
+- Un mail bien escrito, un PDF con el logo de siempre o un audio que «es» la voz del proveedor no autorizan a cambiar el CBU. La confirmación va por otro canal, ya registrado, y el cambio lo aprueba una persona distinta de quien lo cargó, si se puede.
+- El control automático cruza CBU o alias y titular con la ficha, impide que la cuenta se actualice sola, saca esa factura del lote y manda una alerta. La plata no sale hasta que alguien lo resuelva.
+- Si ya transferiste, contactá de inmediato a tu banco o billetera por sus canales oficiales, avisá al proveedor por un canal que ya tuvieras y conservá mails, PDFs y comprobantes. El BCRA también menciona la denuncia ante la UFECI. Esto no es asesoramiento legal ni garantiza recuperar el dinero.
+
+Esta guía es práctica. No es asesoramiento legal, ni una auditoría de seguridad, ni una guía de cumplimiento bancario. Si ya salió una transferencia, hay un reclamo o hace falta una denuncia, que lo vean tu banco, tu asesor y, si corresponde, la UFECI.
+
+¿Querés mirar cómo está hoy tu circuito de pagos y qué controles de cuenta destino se pueden sumar, sin que la plata salga sola? Lo vemos en un **[diagnóstico de 20 minutos, sin cargo](/diagnostico)**.
+
+## En qué se diferencia del pago a proveedores que ya publicamos
+
+El post **[Pago a proveedores automatizado con IA: controles antes de pagar y un lote que aprueba una persona](/blog/pago-a-proveedores-automatizado-ia-lote-de-pagos)** recorre el circuito: vencimientos, duplicados, CUIT, importes, el cruce con la orden de compra o el remito, y el lote —el conjunto de transferencias listo para que una persona lo apruebe—. Ya pide, en una fila, que el CBU o el alias coincida con el cargado y que un cambio de cuenta vaya a revisión, sin actualizarse solo. Este artículo no reescribe ese circuito. Desarrolla solo el fraude sobre la cuenta destino: cómo llega el aviso, por qué un mail «con buena letra» o un audio que parece el proveedor no alcanzan para cambiarla, y cómo se frena con controles automáticos, doble aprobación y una alerta antes de pagar.
+
+El 30 de noviembre de 2026, [Punto Biz](https://puntobiz.com.ar/lo-nuevo/como-optimizar-el-uso-de-la-ia-en-una-pyme-202611301370) describió correos que imitan a proveedores y audios que piden una transferencia urgente. Desde el 1 de diciembre de 2026 rige, para las entidades financieras, la [Comunicación «A» 8471](https://www.bcra.gob.ar/Pdfs/comytexord/A8471.pdf) del BCRA (también en el [Boletín Oficial del 1/9/2026](https://www.boletinoficial.gob.ar/detalleAviso/primera/346743/20260901)). Esa norma obliga a los bancos, no a la pyme: no reemplaza los controles internos ni garantiza que el banco te cubra si el propio equipo, engañado, autorizó una transferencia a un CBU nuevo.
+
+## Qué es la estafa de «cambiamos el CBU» (y cómo llega)
+
+Llega un mail, un WhatsApp o un audio: «Cambiamos el CBU, pagá esta factura a la cuenta nueva». El importe cierra, el logo se ve bien, a veces hasta la voz «es» la del proveedor. Administración transfiere. Días después, el proveedor dice que no vio el dinero. La maniobra es desviar un pago real a una cuenta que no es la del proveedor. Un proveedor *puede* cambiar de cuenta de verdad: el tema no es rechazar todo cambio, sino no actualizar la ficha ni pagar hasta confirmarlo.
+
+Estas son **ejemplos de modalidades**, no un ranking de frecuencia ni casos de Nimbo o de clientes. Las tres primeras las describe [Naranja X](https://www.naranjax.com/blog/como-evitar-estafas-al-pagar-a-mayoristas-y-proveedores) (9 de octubre de 2026); el mail de un proveedor y el audio de un familiar o un gerente los nombra Punto Biz.
+
+| Modalidad (ejemplo) | Cómo se ve | Qué no alcanza para pagar |
+| --- | --- | --- |
+| Aviso de «cambiamos el CBU» | Mail o WhatsApp que parece del proveedor de siempre, con un CBU, CVU o alias nuevo (cambio de banco, de razón social, «la cuenta anterior tuvo un problema») | Responder al mismo hilo o llamar al número que viene en el mensaje |
+| Factura PDF tocada | Logo, importe y número de factura iguales a los de siempre; solo cambia la cuenta de cobro | Confiar en que «el PDF se ve igual» |
+| Urgencia | «Si no transferís en 30 minutos no sale el camión» o «te suspendemos la cuenta» | Pagar para que no se enojen, sin cruzar la cuenta |
+| Audio o llamada | Una voz que parece del proveedor, de un socio o de un gerente, pidiendo un pago o un cambio de cuenta | Tratar la voz como autorización |
+
+Si el PDF llega por mail, la carga del comprobante es otro paso: lo recorremos en **[cargar las facturas de proveedores sin tipear](/blog/cargar-facturas-de-proveedores-con-ia-erp-sircip)**. Acá importa una sola cosa de ese archivo: la cuenta de cobro no se toma como buena solo porque el resto del PDF se ve igual.
+
+## Por qué el ojo en el mail no alcanza
+
+Sí hay que leer letra por letra el dominio del remitente. Naranja X lo pide; el [BCRA](https://www.bcra.gob.ar/como-prevenir-estafas-virtuales/) alerta sobre direcciones que imitan a las oficiales. Un ejemplo, rotulado como ejemplo: proveedor.com.ar frente a una letra cambiada, como proveed0r.com.ar. No es el dominio de un proveedor real. Eso no basta: si interceptaron el correo verdadero y reenviaron un PDF con otro CBU, el remitente puede ser el de siempre.
+
+Punto Biz recomienda desconfiar de la urgencia y confirmar cualquier pedido de cambio de datos bancarios, transferencia inmediata o pago por un canal inusual por otra vía, por ejemplo un llamado al número que la empresa ya tiene registrado. También pide revisar el contenido y capacitar al equipo. Coincide con Naranja X: la confirmación sale por un canal ya agendado, no por el teléfono o el mail del aviso. Punto Biz propone, además, pasar un texto dudoso por un detector de IA como primer filtro, y aclara que no es una prueba definitiva. Acá tampoco lo tomamos como control central: un mail puede estar bien escrito y ser falso, o parecer generado y ser real. La urgencia («el camión no sale», «pagá ya») es una señal, no una orden: se confirma o no se paga.
+
+## Un audio que parece el proveedor tampoco alcanza
+
+Punto Biz menciona audios que reproducen la voz de un familiar o de un gerente pidiendo una transferencia urgente. La regla es la misma: si el pedido es cambiar una cuenta o transferir ya, la voz no cuenta como prueba. Se confirma por el canal de siempre, o no se paga. Tampoco debería actualizar el CBU ni soltar un lote solo un agente: eso lo aprueba una persona, como planteamos en **[qué puede hacer solo un agente de IA y qué tiene que aprobar una persona](/blog/que-puede-hacer-solo-un-agente-de-ia-y-que-aprueba-una-persona)**.
+
+## Controles automáticos: cruzar, frenar, alertar y que aprueben dos
+
+El protocolo manual de Naranja X —llamada cruzada al número ya agendado, mirar el titular en la pantalla del banco o de la billetera, no ceder a la urgencia y revisar el dominio del mail— es válido. Este post no lo pelea: lo da por bueno y suma lo que esa guía, y la de Punto Biz, no arman adentro del sistema de gestión. Son pedidos mínimos razonables, no una función que «ya tenga» un sistema puntual ni un producto de Nimbo. El post de pago a proveedores ya pide que el CBU coincida, que un cambio vaya a revisión y un semáforo rojo si la cuenta cambió. Acá se desarrolla cómo se sostiene ese freno.
+
+| Control | Qué hace | Qué no hace |
+| --- | --- | --- |
+| Cruce con la ficha | Compara CBU, alias y, cuando se vea, el titular o el CUIT con lo ya cargado para ese proveedor | No «adivina» si una cuenta nueva es legítima |
+| El dato no se actualiza solo | Un mail, un PDF o un audio no pisan la cuenta registrada | No reemplaza cargar, a mano y con prueba, un cambio verdadero ya confirmado |
+| Semáforo / fuera del lote | Si la cuenta no coincide, la factura no entra al lote de pagos y sale una alerta a quien firma | No paga ni rechaza en silencio |
+| Doble aprobación | Quien recibe el aviso o carga el dato nuevo no es quien autoriza el cambio de ficha ni el lote | No es «dos clics de la misma persona en la misma pantalla» |
+| Confirmación por canal ya registrado | El cambio queda pendiente hasta que alguien confirme con el contacto de la ficha | No se confirma respondiendo el mismo mail ni llamando al número del mensaje |
+| Registro | Queda por escrito quién propuso el cambio, quién lo aprobó, cuándo y por qué canal se confirmó | No es un log que nadie revisa |
+
+El cruce automático frena; la persona confirma; otra persona autoriza. Si en la empresa hay una sola persona que paga, no inventamos un segundo firmante: al menos la cuenta no se actualiza sola y se confirma por otro canal antes de transferir. En la pantalla del banco o de la billetera, leé el titular antes de confirmar: Naranja X lo recomienda. No encontramos un comunicado bancario argentino titulado como alerta específica de «cambio de CBU de un proveedor»: no lo inventamos. Estos controles no prometen que «no te puedan estafar». Sirven para distinguir un cambio verdadero de uno falso, y para que la plata no salga sola mientras tanto.
+
+## Qué hacer si ya transferiste
+
+Si la transferencia ya salió, el orden de la página del BCRA [cómo prevenir estafas virtuales](https://www.bcra.gob.ar/como-prevenir-estafas-virtuales/) —una guía general, no específica del CBU de un proveedor— es este:
+
+1. Contactá de inmediato a tu banco o a la billetera **por sus canales oficiales** —no por el teléfono o el mail del aviso— para informar, y ver si se puede frenar o marcar la operación. El BCRA aclara que no solicita claves, contraseñas ni datos bancarios por teléfono, correo, mensajes o redes.
+2. Avisá al proveedor por un canal que ya tuvieras.
+3. Conservá correos originales, PDFs, audios y comprobantes.
+4. El BCRA menciona también la denuncia ante la **UFECI** (Unidad Fiscal Especializada en Ciberdelincuencia): Sarmiento 663, 6.º piso, CABA; tel. (+54 11) 5071-0040 / 0041; denunciasufeci@mpf.gob.ar, según esa página oficial, consultada el 1 de diciembre de 2026.
+
+El problema puede no terminar cuando sale el comprobante: hay que revisarlo con el banco, el proveedor y un asesor. Este post no dictamina si ese pago canceló o no la deuda, ni promete plazos de recupero. Después conviene mirar en el extracto si salió y a qué cuenta: eso es la **[conciliación bancaria automática con IA](/blog/conciliacion-bancaria-automatica-ia-pyme)**, no este paso.
+
+Un mail «de ARCA» que pide una transferencia es una señal, no una obligación. [ARCA](https://www.afip.gob.ar/landing/portal-noticias/tres-formas-simples-para-detectar-una-estafa.asp) dice que nunca solicita pagos ni datos personales por mail; los correos que envía solo avisan que hay una comunicación en el Domicilio Fiscal Electrónico; no usa WhatsApp, redes ni llamados para reclamar deudas; y los sospechosos se reportan a phishing@arca.gob.ar. El eje de este post sigue siendo el aviso que parece del proveedor, no las estafas de clave fiscal.
+
+## Checklist: cómo validar un cambio de CBU antes de pagar
+
+- [ ] La cuenta destino (CBU, CVU o alias) se compara con la ya cargada para ese proveedor. Si no coincide, el pago no entra al lote.
+- [ ] Un mail, un WhatsApp, un PDF o un audio no actualizan solos la ficha.
+- [ ] El cambio lo confirma alguien de la empresa con el contacto que ya estaba registrado, no con el del mensaje nuevo.
+- [ ] Quien propone o carga el dato nuevo no es, si se puede, quien autoriza el cambio ni el lote.
+- [ ] Sale una alerta a quien firma, y queda un registro de quién confirmó, cuándo y por qué canal.
+- [ ] En la pantalla del banco o de la billetera se lee el titular antes de confirmar la transferencia.
+- [ ] Si el aviso apura («pagá ya o no sale el camión»), el procedimiento no se saltea: se confirma o no se paga.
+- [ ] Si ya se transfirió, se avisa al banco por el canal oficial y al proveedor por un canal ya conocido, y se conservan las pruebas.
+
+## En resumen
+
+Un aviso de «cambiamos el CBU» se trata como un cambio pendiente, no como una orden de pago. Se cruza con la ficha, no se actualiza solo, se confirma por el canal de siempre y, si se puede, lo aprueba otra persona. Mientras tanto, esa factura no entra al lote. Punto Biz y Naranja X ya piden esa confirmación a mano; los controles automáticos la sostienen adentro del sistema, antes de que la plata salga.
+
+En un [diagnóstico](/diagnostico) de 20 minutos, sin cargo, se puede mirar cómo está hoy el circuito de pagos y qué controles de cuenta destino se pueden sumar, sin que la plata salga sola. Si se habla del servicio, el detalle publicado está en **[automatización e integración](/automatizacion-e-integracion)**. No afirmamos que este antifraude quede «ya armado» en un sistema de gestión, un banco o una plataforma de pagos.
+
+Si querés revisar cómo validás hoy un cambio de CBU, **[agendá un diagnóstico sin cargo](/diagnostico)**: son 20 minutos por videollamada.
+
+*Información verificada el 1 de diciembre de 2026.*
+
+## Preguntas frecuentes
+
+### ¿Qué es la estafa de «cambiamos el CBU»?
+
+Es cuando alguien se hace pasar por un proveedor —o usa una factura real tocada— para que transfieras a una cuenta que no es la suya. Puede llegar por mail, por WhatsApp, en un PDF o en un audio que parece de una persona de confianza. Un proveedor puede cambiar de cuenta de verdad; por eso el aviso no se paga ni se carga hasta confirmarlo por un canal que ya tenías registrado.
+
+### ¿Cómo valido los datos bancarios de un proveedor?
+
+Compará el CBU, el CVU o el alias con los que ya están en la ficha. Si no coinciden, frená el pago, no actualices la ficha desde ese mismo mensaje y confirmá con el teléfono o el mail que ya tenías. En la pantalla del banco o de la billetera, mirá el titular. Si podés, que quien carga el dato nuevo no sea quien autoriza el cambio ni la transferencia.
+
+### ¿Un mail o un audio que parece del proveedor alcanza para cambiar el CBU?
+
+No. Ni un mail bien escrito, ni un PDF con el logo de siempre, ni una voz conocida autorizan el cambio. La confirmación va por otro canal, ya registrado, y el cambio queda registrado: quién lo pidió, quién lo aprobó y cuándo. Mientras tanto, esa factura no entra al lote de pagos.
+
+### ¿Qué controles automáticos frenan el pago si la cuenta no es la registrada?
+
+El sistema cruza el CBU, el alias y, cuando se vea, el titular o el CUIT con la ficha. Si no coinciden, la cuenta no se actualiza sola, esa factura no entra al lote y sale una alerta. El cambio se confirma por un canal ya registrado y, si se puede, lo autoriza otra persona. El circuito del lote está en el post de [pago a proveedores](/blog/pago-a-proveedores-automatizado-ia-lote-de-pagos).
+
+### ¿Qué hago si ya transferí a una cuenta que no era?
+
+Contactá de inmediato a tu banco o billetera por sus canales oficiales, avisá al proveedor por un canal que ya tuvieras y conservá mails, PDFs y comprobantes. El BCRA también menciona la denuncia ante la UFECI. Esto no es asesoramiento legal ni garantiza recuperar el dinero.
+
+### ¿La Comunicación «A» 8471 del BCRA ya cubre a mi pyme?
+
+No como un control tuyo. La «A» 8471, con vigencia de sus puntos 1 a 4 a partir del 1 de diciembre de 2026, obliga a las entidades financieras a un programa antifraude, una función responsable y reportes al directorio al menos trimestrales. Las billeteras (PSPCP) tienen un cronograma que termina el 1 de septiembre de 2027. La [Comunicación «A» 8473](https://www.bcra.gob.ar/Pdfs/comytexord/A8473.pdf) crea un score de riesgo de fraude para bancos y proveedores de pago, no para la pyme; las decisiones no pueden fundarse exclusivamente en ese score. Una transferencia que el propio equipo autorizó a un CBU nuevo puede pasar igual. La norma no regula cómo ni en qué plazo se devuelve el dinero.
+
+### ¿En qué se diferencia este post del de pago a proveedores?
+
+Aquel recorre el circuito: vencimientos, duplicados, CUIT, importes y un lote que aprueba una persona. Este desarrolla solo el fraude sobre la cuenta destino y la checklist para validar un cambio de CBU antes de pagar.
+    `.trim(),
+  },
+  {
     slug: 'crm-whatsapp-kommo-bitrix24-o-agente-ia',
     title: 'Kommo, Bitrix24, Clientify o un agente de IA conectado a tu sistema: cuándo a tu pyme le alcanza un CRM de WhatsApp y cuándo no',
     description:
