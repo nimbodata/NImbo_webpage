@@ -1,5 +1,608 @@
 export const posts = [
   {
+    slug: 'flujo-de-caja-proyectado-pyme',
+    title: 'Flujo de caja proyectado para tu pyme: cobranzas, pagos y aguinaldo a 13 semanas',
+    description:
+      'Armá el flujo de caja proyectado de tu pyme a 13 semanas, con cobranzas, pagos y aguinaldo, y un aviso si una semana viene en rojo.',
+    date: '2026-12-04',
+    category: 'Automatización & IA',
+    readTime: '10 min',
+    content: `
+## Respuesta corta
+
+Un flujo de caja proyectado para una pyme es una vista semana a semana de lo que vas a cobrar, lo que tenés que pagar y el saldo con el que llegás a cada viernes. No es el resultado del mes ni el presupuesto: se arma con vencimientos concretos de tu sistema de gestión y el saldo real de tus cuentas. En diciembre, el aguinaldo es una salida con fecha: la segunda cuota vence el **viernes 18 de diciembre de 2026** (art. 122 de la Ley de Contrato de Trabajo).
+
+**Puntos clave**
+
+- Un mes puede cerrar a favor y, igual, tener una semana en rojo en el medio. Por eso conviene mirar **13 semanas** móviles.
+- La fecha de referencia para el aguinaldo es el **18/12**. La fija el art. 122 de la LCT; la Ley 23.041 y su decreto regulan el cálculo, no la fecha. Los «cuatro días hábiles» que aparecen en la prensa no están en ese artículo: cualquier margen lo confirma tu contador.
+- Se puede partir de lo que ya está en el sistema y del saldo de las cuentas; Xubio y Tango ya documentan una proyección de fondos.
+- El aviso por WhatsApp avisa. No paga, no cobra y no mueve la plata: eso lo decide una persona.
+
+¿Querés ver cómo proyectás hoy la caja y qué parte se puede dejar andando con un aviso? Lo vemos en un **[diagnóstico de 20 minutos, sin cargo](/diagnostico)**.
+
+## El problema no es el mes: es la semana
+
+Una pyme puede cerrar el mes «bien» y quedarse sin plata un martes: el cobro que entra el 28 tapa el pago que salió el 15. Diciembre junta en las mismas semanas aguinaldo, proveedores y sueldos.
+
+Mucha gente lo resuelve con una planilla. Signos Agency publicó el 29/11/2026 cómo [planificar la caja de diciembre](https://signos.agency/post/aguinaldo-diciembre-2026-pyme) con una tabla de cuatro semanas. Esta guía suma un horizonte de 13 semanas que se corre y un aviso cuando una semana viene en rojo.
+
+Si querés ver si un rubro se pasó del presupuesto, eso es [controlar los gastos de tu pyme con IA](/blog/controlar-gastos-de-mi-pyme-con-ia); no te dice **en qué semana** te falta plata.
+
+## Qué es un flujo de caja proyectado para una pyme (y por qué a 13 semanas)
+
+El método no lo inventamos nosotros. Agicap, una empresa de software de tesorería con sede en Barcelona, lo explica en su [guía de previsión de tesorería a 13 semanas](https://agicap.com/es/articulo/prevision-tesoreria-13-semanas/) (fechada el 2/6/2026): una proyección semana a semana de entradas y salidas durante tres meses móviles. Según esa guía, trece semanas es el horizonte en el que la mayoría de los compromisos de pago ya están identificados.
+
+«Móvil» (*rolling*, en la jerga) quiere decir que siempre ves 13 semanas hacia adelante: la que pasó se elimina y se agrega una nueva.
+
+| | Previsión solo del mes | Flujo de caja proyectado a 13 semanas |
+| --- | --- | --- |
+| Cómo se mira | Un total al 31 | Una columna por semana |
+| Qué detecta | Si el mes cierra a favor o en contra | En qué semana se puede poner roja la caja |
+| Con qué se arma | A menudo, un presupuesto o un promedio | Vencimientos concretos: cobros, pagos, sueldos, impuestos |
+| Cómo se actualiza | Al cierre, o cuando alguien se acuerda | Cada semana: entra lo real y se corre la ventana |
+
+## El aguinaldo de diciembre: qué dice la ley (y qué no)
+
+La **fecha** sale del art. 122 de la Ley 20.744, en el texto sustituido por la [Ley 27.073](https://servicios.infoleg.gob.ar/infolegInternet/anexos/240000-244999/241014/norma.htm) (Boletín Oficial del 20/1/2015). El **cálculo** sale de la [Ley 23.041](https://servicios.infoleg.gob.ar/infolegInternet/anexos/25000-29999/28165/norma.htm) y del [Decreto 1078/1984](https://servicios.infoleg.gob.ar/infolegInternet/anexos/105000-109999/105143/norma.htm). Los arts. 122 y 128: [texto actualizado de la LCT en InfoLEG](https://servicios.infoleg.gob.ar/infolegInternet/anexos/25000-29999/25552/texact.htm).
+
+| Tema | Qué dice la norma | Qué no hay que afirmar | Fuente |
+| --- | --- | --- | --- |
+| Vencimiento de la 2.ª cuota | El 18 de diciembre de cada año (en 2026, viernes 18) | Que la Ley 23.041 o el Decreto 1078/1984 fijen esa fecha | Art. 122 LCT, texto de la Ley 27.073 |
+| Vencimiento de la 1.ª cuota | El 30 de junio | — | El mismo art. 122 |
+| Cómo se calcula | 50% de la mayor remuneración mensual devengada por todo concepto en el semestre | Un promedio de los seis sueldos | Ley 23.041, art. 1; el art. 122 reitera el criterio |
+| Si no se trabajó el semestre completo | La liquidación es proporcional al tiempo trabajado | Un porcentaje inventado | Decreto 1078/1984, arts. 1 y 2 |
+| Si la estimación de diciembre no cierra | El empleador estima el sueldo de diciembre; si no coincide, se recalcula la 2.ª cuota y la diferencia se integra al sueldo de diciembre | — | Art. 122 LCT |
+| «Cuatro días hábiles» | El art. 128 da hasta 4 días hábiles, vencido el período, para pagar la remuneración mensual o quincenal | Que ese plazo esté en el artículo del aguinaldo, o que el límite legal sea el 24/12 | Art. 128 LCT |
+
+Para la caja, anotá la salida el **18/12** (o antes, si tu pyme paga antes). Infobae, en una nota del 4/12/2026, presenta un margen de cuatro días hábiles que llevaría el pago hasta el jueves 24. Es una nota periodística: ese margen no figura en el art. 122 y no encontramos una fuente oficial que lo confirme para el aguinaldo. Si contás con él, que lo confirme tu contador.
+
+Lo que sale de tu caja no es solo lo que cobra la persona: las cargas las calcula tu estudio contable. Este post no liquida recibos ni interpreta convenios, y no cubre casas particulares, empleo público ni jubilaciones.
+
+## Qué datos tiene que juntar el tablero
+
+Tres bloques, todos con fecha:
+
+1. **El saldo de partida**: caja, bancos y, si aplica, Mercado Pago, conciliado y no copiado a mano hace diez días. Cómo se concilia: [conciliación bancaria automática con IA](/blog/conciliacion-bancaria-automatica-ia-pyme).
+2. **Lo que hay que cobrar**, con fecha de vencimiento, sacado del sistema y no de la memoria. Para consultarlo en castellano: [preguntarles a tus ventas, stock y cobranzas](/blog/preguntarle-a-tus-datos-con-ia-ventas-stock-cobranzas).
+3. **Lo que hay que pagar**: proveedores, sueldos, aguinaldo e impuestos. La agenda y el lote que aprueba una persona: [pago a proveedores automatizado con IA](/blog/pago-a-proveedores-automatizado-ia-lote-de-pagos). Acá interesa en qué semana cae cada vencimiento.
+
+El aguinaldo va como **una línea con su día**, no como un doceavo de cada mes. Lo que no esté en el sistema (un plan de pagos de ARCA, por ejemplo) se carga a mano con su fecha: Xubio lo llama «movimiento personalizado».
+
+## Un ejemplo ilustrativo: una semana en rojo
+
+**Ejemplo ilustrativo, no es un caso real ni un cliente de Nimbo.** Números redondos, con un saldo inicial ilustrativo de $2.000.000.
+
+| Semana | Cobros previstos | Pagos (proveedores e impuestos) | Sueldos / aguinaldo | Saldo al cierre de la semana |
+| --- | --- | --- | --- | --- |
+| 30/11–6/12 | $3.200.000 | $1.400.000 | Sueldos de noviembre: $1.600.000 | $2.200.000 |
+| 7/12–13/12 | $2.400.000 | $1.100.000 | — | $3.500.000 |
+| 14/12–20/12 | $1.800.000 | $1.200.000 | Aguinaldo (bruto + cargas, estimado): $4.400.000 | −$300.000 |
+| 21/12–27/12 | $2.600.000 | $900.000 | — | $1.400.000 |
+
+*Ejemplo ilustrativo, no es un caso real ni un cliente de Nimbo. El aguinaldo de esa semana es un estimado: el monto exacto y las cargas los calcula el contador.*
+
+Al 27/12 la caja cierra en $1.400.000: mirando solo ese número, el tramo parece aceptable. Pero la semana del 14 al 20/12 cierra en rojo, porque el aguinaldo cae cuando los cobros no alcanzan. Y si un cobro de $1.000.000 previsto para esa semana se corre a la siguiente, cierra en −$1.300.000. Por eso la proyección se actualiza cada semana con lo que realmente entró y salió.
+
+## Qué ya cubren Signos, Xubio, Tango y otros
+
+Antes de armar algo nuevo, mirá qué trae lo que ya tenés (fuentes públicas, consultadas el 4 de diciembre de 2026):
+
+- **Signos Agency** enseña la previsión de diciembre a mano: cuatro semanas, tres renglones (cobros, pagos y lo que queda), actualizada cada lunes.
+- **Xubio**, en su [ayuda oficial](https://ayuda.xubio.com/es-ar/como-veo-flujo-de-fondos/), documenta un flujo de fondos que se arma solo con los comprobantes y cheques cargados. Tiene vista semanal (de lunes a domingo, con saldo al inicio, ingresos, egresos y saldo final) y movimientos personalizados. En esa página no figura un aviso por WhatsApp ni el aguinaldo como concepto aparte.
+- **Tango (Axoft)** publica un módulo de [Cash Flow](https://www.axoft.com/tango/software-de-gestion/soluciones/cashflow.php): proyección de ingresos y egresos, varios escenarios e integración con pedidos de venta y órdenes de compra. Las funciones dependen de la edición.
+- **Fonder** vende [proyección de caja](https://fonder.la/es/productos/flujo-de-caja) conectada a bancos, ERP y Mercado Pago, con vista semanal y un aviso cuando la proyección se desvía. **Agicap** ofrece su software de tesorería y explica el método de las 13 semanas.
+
+Esta guía está escrita para el dueño de una pyme argentina: junta las 13 semanas, el aguinaldo con su fecha legal, el cruce con bancos y Mercado Pago, y un aviso cuando una semana viene en rojo. Si ya tenés Xubio o Tango, arrancá por lo que el sistema trae.
+
+## El aviso cuando una semana viene en rojo
+
+El aviso puede salir solo cuando el saldo proyectado de una semana queda por debajo de cero o de un umbral que definas (un piso de seguridad, no necesariamente $0). El WhatsApp tiene que traer:
+
+- la semana (fechas);
+- el saldo proyectado al cierre y el umbral;
+- las dos o tres salidas más grandes (por ejemplo, el aguinaldo el 18/12);
+- si un cobro importante está vencido o se corrió;
+- una pregunta concreta: «¿reprogramamos el pago a este proveedor o apuramos este cobro?».
+
+El aviso sale solo; reprogramar un pago, apurar un cobro o usar una línea de crédito lo decide una persona. La lógica es la de [qué puede hacer solo un agente de IA y qué aprueba una persona](/blog/que-puede-hacer-solo-un-agente-de-ia-y-que-aprueba-una-persona).
+
+## Cómo arrancar con lo que ya tenés
+
+**Para arrancar un flujo de caja proyectado en tu pyme**
+
+1. Un saldo de partida confiable: caja, bancos y, si aplica, Mercado Pago, conciliado.
+2. Las cuentas a cobrar con fecha de vencimiento, sacadas del sistema.
+3. Las cuentas a pagar, los sueldos y los impuestos con fecha. El aguinaldo va con su día (el 18 como referencia) y con las cargas que calcule tu contador.
+4. Un horizonte de 13 semanas que se corra cada semana, no solo una planilla de diciembre.
+5. Un umbral («rojo») y una persona que recibe el aviso y decide.
+6. Una rutina de actualización: lo que entró y salió se refleja en la semana que pasó, y los cobros que se corrieron se mueven a la siguiente.
+
+No hace falta conectar todas las cuentas el primer día. Cuando los datos ya entran con regularidad, un [tablero](/datos-y-tableros) permite verlos juntos: en Nimbo armamos tableros que juntan las fuentes que ya usa la pyme y avisan cuando algo se sale de lo normal. El [diagnóstico](/diagnostico) es de 20 minutos y no tiene cargo.
+
+## En resumen
+
+Un flujo de caja proyectado para tu pyme es mirar la caja semana a semana, 13 semanas hacia adelante, con el aguinaldo en su fecha: el 18/12/2026 es la referencia (art. 122 de la LCT) y cualquier margen posterior lo confirma tu contador. Si una semana viene en rojo, un aviso por WhatsApp le llega a una persona, que decide. Para revisar cómo proyectás hoy la caja, **[agendá un diagnóstico de 20 minutos, sin cargo](/diagnostico)**.
+
+*Información verificada el 4 de diciembre de 2026. Este post no es asesoramiento laboral, impositivo ni financiero. Si cambiara la normativa o las páginas citadas, priman las fuentes oficiales.*
+
+## Preguntas frecuentes
+
+### ¿Qué es un flujo de caja proyectado para una pyme?
+
+Es una vista semana a semana de lo que la empresa va a cobrar, lo que tiene que pagar y el saldo con el que llega, armada con vencimientos concretos y no con un promedio del mes. Sirve para ver en qué semana puede faltar plata.
+
+### ¿Por qué conviene mirarlo a 13 semanas y no solo el mes?
+
+Porque un total a fin de mes esconde las semanas críticas del medio. Según la guía de Agicap, trece semanas es un horizonte en el que la mayoría de los compromisos de pago ya están identificados. No es una regla legal.
+
+### ¿Cómo proyecto la caja de mi pyme para pagar el aguinaldo?
+
+Anotá el aguinaldo como una salida con fecha (en diciembre, el vencimiento legal es el 18) y sumale las cargas que calcule tu contador, junto con sueldos, proveedores e impuestos de esas semanas.
+
+### ¿Hasta qué día se paga el aguinaldo de diciembre de 2026?
+
+El art. 122 de la LCT, en el texto de la Ley 27.073, fija el vencimiento de la segunda cuota el 18 de diciembre; en 2026 es viernes. Los cuatro días hábiles del art. 128 son para el sueldo mensual o quincenal, no están en el artículo del aguinaldo. Infobae (4/12/2026) presenta un margen hasta el jueves 24, pero es una nota periodística y no encontramos una fuente oficial que lo confirme. Planificá con el 18; el margen, si existe, lo confirma tu contador.
+
+### ¿Se puede armar la proyección en automático? ¿Xubio o Tango ya lo hacen?
+
+En parte. Según su documentación oficial, Xubio arma un flujo de fondos con los comprobantes cargados y lo muestra por semana, y Tango publica un módulo de Cash Flow. En las páginas de Xubio y Tango consultadas el 4/12/2026 no figura un aviso por WhatsApp ni el aguinaldo como concepto aparte. Las funciones dependen del plan.
+
+### ¿Qué hace el aviso por WhatsApp y qué decide una persona?
+
+Avisa la semana, el saldo proyectado, el umbral, las salidas más grandes y una pregunta concreta. No paga, no cobra y no mueve la plata: reprogramar un pago o apurar un cobro lo decide una persona.
+`,
+  },
+  {
+    slug: 'politica-de-uso-de-ia-para-pymes-plantilla',
+    title: 'Política de uso de IA para pymes: plantilla lista para adaptar',
+    description:
+      'Una plantilla para copiar y adaptar: qué herramientas se usan, qué datos no se cargan, quién aprueba, qué puede hacer un agente de IA solo y cómo queda registrado. Con el marco de la Ley 25.326.',
+    date: '2026-12-03',
+    category: 'Inteligencia Artificial',
+    readTime: '10 min',
+    content: `
+## Respuesta corta
+
+Una política de uso de IA para una pyme es un documento interno de una o dos páginas que dice qué herramientas se usan y con qué cuenta, qué datos no se cargan nunca, quién aprueba, qué puede hacer un agente solo y qué tiene que aprobar una persona, y cómo queda registrado. Más abajo hay una plantilla de política de uso de IA para empresas, en cinco bloques, para copiar y completar. Es orientativa y no reemplaza el asesoramiento legal.
+
+**Puntos clave**
+
+- Hace falta aunque seas poca gente, y no hace falta un comité: alcanza con una persona responsable.
+- En la encuesta nadIA (CEPE Di Tella y Fundar), de las pymes relevadas que ya usan IA, apenas el 3,3% tiene una política formal escrita. Son 402 empresas manufactureras y de software: no es un dato de todas las pymes del país.
+- Un agente puede consultar o armar un borrador; lo que mueve plata, precios o un compromiso lo aprueba una persona.
+- La Ley 25.326 sigue vigente. La Res. AAIP 188/2026 trata solo transferencias internacionales de datos, no agentes de IA.
+
+Si querés ordenar las reglas de uso y ver qué tareas pasar a un agente oficial, lo vemos en un **[diagnóstico de 20 minutos, sin cargo](/diagnostico)**.
+
+## Una política corta, para compartirla esta semana (no un reglamento)
+
+Es probable que tu equipo ya use ChatGPT, Gemini o Claude, a veces desde una cuenta personal, y que nadie lo haya escrito en ningún lado. La política no frena eso: le dice a la gente qué puede hacer, con qué cuenta y a quién preguntarle. Por qué pasa y por qué prohibirlo no suele funcionar está en **[De la IA en las sombras a un agente oficial](/blog/ia-en-las-sombras-empleados-chatgpt-agente-oficial-pyme)**, que además trae una política de una página. Acá no repetimos ese diagnóstico: desarrollamos la política en cinco bloques, dos de los cuales (agente y registro) allá quedan apenas nombrados.
+
+## Qué dicen los números (y qué no dicen)
+
+La referencia local es la *Encuesta nacional sobre adopción de IA en Pequeñas y Medianas Empresas de la Argentina* de nadIA (CEPE Di Tella y Fundar, abril de 2026):
+
+| Dato | % | Sobre quién | Dónde |
+| --- | --- | --- | --- |
+| Usan al menos una tecnología de IA | 41,6% (170 de 402) | Todas las encuestadas | Resultados generales |
+| Lo mismo, sin software e IT | 36,4% | Muestra sin ese sector | Resultados generales |
+| Áreas y empleados adoptan IA por su cuenta, sin coordinación central | 44,4% | Las que usan IA | p. 22 |
+| Sin ninguna pauta ni política sobre el uso de IA | 72,5% | Las que usan IA | p. 23 |
+| Con pautas informales, no documentadas | 17,9% | Las que usan IA | p. 23 |
+| Con una política formal escrita | 3,3% | Las que usan IA | p. 23 |
+
+*Fuente: [nadIA, encuesta nacional sobre adopción de IA en pymes de la Argentina](https://nadia.ar/extras/nadia_encuesta_pymesARG2026.pdf), abril de 2026. Relevamiento de la Fundación Observatorio PyME, con apoyo del BID.*
+
+Para leerlos bien:
+
+- **El universo es acotado.** Son 402 empresas manufactureras y de software y servicios informáticos, de 10 a 249 ocupados, relevadas en noviembre y diciembre de 2025. No incluye comercio ni servicios en general, ni empresas de menos de 10 personas.
+- **El 72,5%, el 17,9% y el 3,3% son de las que ya usan IA:** las preguntas de gobernanza se hicieron solo a las que adoptaron.
+- **Las tres cifras no suman 100.** Suman 93,7%: quedan 6,3 puntos que el texto no describe y que no vamos a inventar.
+
+Con esos límites, la conclusión es modesta: entre las que ya usan IA, casi ninguna tiene reglas por escrito.
+
+## Qué ya cubren otras plantillas y el post que ya publicamos
+
+No arrancamos de cero: nuestro post de la [IA en las sombras](/blog/ia-en-las-sombras-empleados-chatgpt-agente-oficial-pyme) ya incluye una política de una página. Coderhouse publicó el 26 de noviembre de 2026 una [guía con plantilla](https://www.coderhouse.com/coderlibrary/politica-de-uso-de-ia-para-pymes-plantilla) para pymes que nombra la Ley 25.326. Diego Ceredi explica en [«IA sin regular» en Argentina](https://www.diegoceredi.com/blog/ia-sin-regular-argentina-pymes) por qué sin ley específica de IA igual hay obligaciones. En español hay otros modelos, varios con foco en España o en el marco europeo, que acá no rige. Lo que sumamos es una versión para el dueño de una pyme argentina, con el agente y el registro como bloques propios.
+
+## La plantilla de política de uso de IA para empresas: 5 bloques para adaptar
+
+Copiá esto, reemplazá lo que está entre corchetes y borrá lo que no te sirva.
+
+---
+
+**Política de uso de inteligencia artificial — [Empresa] — versión [fecha]**
+
+**Objetivo y alcance.** Aprovechar la IA para trabajar mejor, protegiendo los datos de clientes, del equipo y de la empresa. Aplica a todas las personas que trabajan para [empresa], incluidos contratados, freelancers y proveedores con acceso a nuestros sistemas o a información de clientes.
+
+**1. Herramientas que se usan.** Herramientas aprobadas: [herramienta 1 — para qué], [herramienta 2 — para qué]. Se usan con la cuenta de la empresa, nunca con una cuenta personal, cuando la tarea involucra datos de la empresa, de clientes o del equipo. Para sumar otra herramienta, se pide aprobación a [responsable] antes de cargarle esos datos.
+
+**2. Datos que nunca se cargan** en una herramienta no aprobada ni en una cuenta personal: datos personales de clientes o empleados (DNI, CUIT, teléfonos, domicilios, mails, datos de salud, CV), datos bancarios y de tarjetas, contraseñas y accesos, contratos, precios internos y márgenes. Si hace falta trabajar con información de clientes, se usa solo la herramienta aprobada y, cuando se pueda, con datos anonimizados.
+
+**3. Quién aprueba.** Esta política la aprueba [dueño / dirección]. [Nombre y apellido, rol] autoriza herramientas nuevas, excepciones y responde dudas. Todo lo que sale a un cliente, un proveedor o un organismo (presupuestos, mails, respuestas, cotizaciones) lo revisa una persona antes de mandarse. Quien usa la IA es responsable del resultado que firma o envía.
+
+**4. Qué puede hacer un agente solo y qué tiene que aprobar una persona.** Un agente de IA de la empresa puede consultar información permitida, clasificar pedidos o consultas y armar borradores. No envía solo un precio, un plazo, un crédito, un cambio de datos de un proveedor (CBU, alias o titular) ni un compromiso con un cliente. Eso lo aprueba [rol / nombre] antes de salir. Si el agente no sabe o el caso no está en las reglas, deriva a una persona.
+
+**5. Cómo queda registrado.** De cada acción relevante queda asentado: quién pidió o disparó la acción, qué propuso la herramienta o el agente, quién aprobó, cuándo, y qué se envió o se escribió en el sistema. El registro se guarda en [historial de la cuenta de empresa / log del agente / planilla]. Si se cargó un dato que no correspondía o hay una duda, se avisa a [responsable] el mismo día, sin castigo por avisar.
+
+**Revisión.** Esta política se revisa cada seis meses, o antes si se suma una herramienta o un agente. Última actualización: [fecha]. Aprobada por: [nombre y cargo].
+
+*Modelo orientativo. Adaptalo con tu abogado (datos personales y aspectos laborales).*
+
+---
+
+### 1. Qué herramientas se usan (y con qué cuenta)
+
+Cada herramienta, para qué tarea y con qué cuenta; la que más protege es la de la empresa. Según la [página de privacidad empresarial de OpenAI](https://openai.com/enterprise-privacy/), en ChatGPT Business, Enterprise y la API los datos de la empresa no se usan para entrenar modelos por defecto, y las cuentas personales tienen otras condiciones. No es una garantía absoluta: leé las condiciones de cada herramienta.
+
+### 2. Qué datos nunca se cargan
+
+Una lista concreta sirve más que «información sensible». *Ejemplo:* un párrafo de la web, sí; la planilla de clientes, no. El semáforo de datos está en la [IA en las sombras](/blog/ia-en-las-sombras-empleados-chatgpt-agente-oficial-pyme).
+
+### 3. Quién aprueba
+
+Sin comité: aprueba el dueño o la dirección, y una persona con nombre y apellido autoriza herramientas nuevas y excepciones. Usar IA no traslada la responsabilidad: quien envía el resultado responde por él.
+
+### 4. Qué puede hacer un agente solo y qué tiene que aprobar una persona
+
+Este bloque pesa cuando conectás un agente a tu sistema de gestión: ahí la IA no solo redacta, también consulta y puede escribir en tus datos. *Ejemplo ilustrativo, no un caso real:* un cliente pregunta de noche si hay un producto. El agente mira el stock y deja el pedido como borrador; confirmarlo, con precio y fecha, lo decide una persona a la mañana.
+
+Para clasificar tareas está el semáforo de **[qué puede hacer solo un agente de IA y qué tiene que aprobar una persona](/blog/que-puede-hacer-solo-un-agente-de-ia-y-que-aprueba-una-persona)**: tomás el criterio y lo bajás a una línea de tu política. El «cómo se arma» está en [Agentes de IA para pymes](/blog/agentes-de-ia-para-pymes-como-implementarlos).
+
+### 5. Cómo queda registrado
+
+El registro te permite corregir un error y responderle a un cliente que pregunta qué hiciste con sus datos. No hace falta un software caro: alcanza con el historial de la cuenta, el log del agente o una planilla, siempre en el mismo lugar y con alguien que lo mire.
+
+## Cómo comunicarla (y cada cuánto se revisa)
+
+Explicala en una reunión corta con un ejemplo de «esto sí / esto no»; dejala a mano, en un PDF de una página o en el canal interno; nombrá a quién se le pregunta; y revisala cada seis meses o cuando sumes una herramienta o un agente. Si alguien cargó un dato que no correspondía, avisa el mismo día y no hay castigo por avisar: si tiene miedo de decirlo, te enterás tarde.
+
+## La Ley 25.326 y las transferencias, en corto
+
+Cargar datos de clientes o empleados en una IA es tratar datos personales. La norma vigente es la [Ley 25.326](https://servicios.infoleg.gob.ar/infolegInternet/anexos/60000-64999/64790/texact.htm), reglamentada por el Decreto 1558/2001. Se habla de reformarla o de una ley de IA, pero hasta que algo se sancione y se publique, rige esa. Esto no es asesoramiento legal: es para saber qué preguntarle a tu abogado.
+
+| Punto | Qué dice la norma (en corto) |
+| --- | --- |
+| Dato personal | Información de cualquier tipo referida a personas físicas o de existencia ideal determinadas o determinables (art. 2) |
+| Seguridad y secreto | Medidas técnicas y organizativas y deber de confidencialidad (arts. 9 y 10) |
+| Transferencia internacional | Como principio, no se transfieren datos a países que no ofrezcan protección adecuada, con las excepciones del art. 12 |
+| Responsabilidad | La empresa que trata los datos sigue siendo responsable; el proveedor o el agente no se la «llevan» |
+
+La [Res. AAIP 188/2026](https://www.boletinoficial.gob.ar/detalleAviso/primera/350736/20261125), publicada en el Boletín Oficial el 25 de noviembre de 2026, no regula agentes de IA: aprueba cláusulas contractuales modelo del Convenio 108 para las transferencias internacionales. Importa porque muchos proveedores tratan datos fuera del país: te toca saber si el tuyo lo hace y con qué contrato, y eso se ve con tu asesor.
+
+Ninguna plantilla te deja «cumplido» por sí sola: ordena el uso, y qué aplica a tu empresa lo define tu asesor.
+
+## Conclusión
+
+La política no frena el uso de la IA: lo ordena. Si ya tenés tareas repetidas con datos de la empresa, el paso siguiente es un agente con permisos, aprobación humana y registro, como vimos en la [IA en las sombras](/blog/ia-en-las-sombras-empleados-chatgpt-agente-oficial-pyme) y en [qué puede hacer solo un agente](/blog/que-puede-hacer-solo-un-agente-de-ia-y-que-aprueba-una-persona).
+
+En Nimbo armamos agentes de IA conectados a los sistemas de la pyme, con reglas de qué hace solo el agente, qué aprueba una persona y registro de lo que se hizo. Si querés ver qué reglas te convienen, lo hacemos en un **[diagnóstico de 20 minutos, sin cargo](/diagnostico)**.
+
+*Información verificada el 3 de diciembre de 2026.*
+
+## Preguntas frecuentes
+
+### ¿Qué es una política de uso de IA para una pyme?
+
+Es un documento interno, de una o dos páginas, que dice qué herramientas de inteligencia artificial se pueden usar y con qué cuenta, qué datos no se cargan nunca, quién aprueba lo que sale a un cliente, qué puede hacer un agente solo y qué autoriza una persona, y cómo queda registrado. No reemplaza el asesoramiento legal.
+
+### ¿Qué tiene que incluir una política de uso de IA para empresas?
+
+Cinco bloques: las herramientas aprobadas y la cuenta con la que se usan; los datos que no se cargan (personales, bancarios, contraseñas, contratos, precios internos); quién aprueba herramientas nuevas y lo que se envía afuera; qué puede hacer un agente solo y qué queda para una persona (precios, plazos, plata, compromisos); y un registro de quién pidió, qué se propuso, quién aprobó y cuándo.
+
+### ¿Hace falta una política de uso de IA si mi pyme es chica?
+
+Sí, aunque entre en una página. En la encuesta nadIA (CEPE Di Tella y Fundar, 402 pymes manufactureras y de software de 10 a 249 ocupados, fines de 2025), de las que ya usan IA apenas el 3,3% tiene una política formal escrita y el 72,5% opera sin ninguna pauta. Cuanto más chica la empresa, más se nota un error con el dato de un cliente. La aprueba el dueño; no hace falta un comité.
+
+### ¿Qué datos no se pueden cargar en ChatGPT u otra IA?
+
+En una herramienta no aprobada o en una cuenta personal: datos personales de clientes o empleados, datos bancarios y de tarjetas, contraseñas, contratos y precios internos.
+
+### ¿Cómo tiene que quedar registrado lo que hace la IA?
+
+Quién pidió la acción, qué propuso la herramienta o el agente, quién aprobó, cuándo y qué se envió. Alcanza con el historial de la cuenta, el log del agente o una planilla.
+
+### ¿Esta plantilla me hace cumplir la Ley 25.326?
+
+No por sí sola: ordena el uso, pero qué obligaciones tiene tu empresa con los datos personales lo define tu asesor. La Res. AAIP 188/2026 se refiere a las transferencias internacionales de datos; no es una norma sobre agentes de IA.
+    `.trim(),
+  },
+  {
+    slug: 'del-chatbot-al-agente-ia-checklist-pyme',
+    title: 'Del chatbot al agente de IA: una checklist de 5 puntos para saber si tu pyme está lista',
+    description:
+      'Una checklist de 5 puntos para saber si tu pyme puede pasar de un chatbot a un agente de IA: proceso definido, datos ordenados, un responsable interno, cuándo deriva a una persona y cómo medir si de verdad ahorra.',
+    date: '2026-12-02',
+    category: 'Inteligencia Artificial',
+    readTime: '10 min',
+    content: `
+## Respuesta corta
+
+Tu pyme está lista para pasar de un chatbot a un agente de IA si puede marcar cinco casillas: el proceso que querés delegar está escrito, los datos de ese proceso están ordenados en un sistema, hay un responsable interno, está definido cuándo el agente deriva a una persona y anotaste cómo vas a medir si de verdad ahorra. Si falta una, se ordena esa pieza primero y recién después se conecta el agente.
+
+**Puntos clave**
+
+- Un chatbot responde con lo que le cargaste o con un menú. Un agente, además, consulta o escribe en un sistema (stock, precios, un pedido) dentro de reglas que ponés vos.
+- Las cinco casillas son: proceso definido, datos ordenados, responsable interno, reglas de derivación y una forma de medir el ahorro.
+- No hace falta «estar 100% digital». Hace falta que *ese* proceso esté definido y que sus datos no vivan solo en chats o en la cabeza de alguien.
+- Según el Banco Mundial (figura 4.2 del WDR 2026), en las empresas pequeñas de seis países en desarrollo el 17% usa un chatbot de IA y el 8% usa un agente o automatización de procesos. El estudio mide adopción, no resultados, y no incluye a Argentina.
+
+¿Querés ver cuáles de las cinco casillas ya tenés y cuáles no? Lo vemos en un **[diagnóstico de 20 minutos, sin cargo](/diagnostico)**.
+
+## Chatbot o agente: la diferencia, en un párrafo
+
+El chatbot responde: horarios, medios de pago, preguntas frecuentes. El agente hace eso y además actúa en un sistema. *Ejemplo:* un comercio que hoy contesta «horario y medios de pago» con un chatbot quiere que, cuando un cliente pregunta si hay un producto, el sistema mire el stock de hoy y deje el pedido cargado para que lo armen a la mañana. Eso ya no es solo conversar: es leer y escribir en tu sistema.
+
+La definición completa, la tabla comparativa y las señales de cuándo conviene están en **[Agentes de IA vs. Chatbots](/blog/agentes-de-ia-vs-chatbots)**. Acá no las repetimos. Si la duda es si te alcanza el agente de Meta en WhatsApp o si necesitás uno conectado a tu sistema, eso está en **[Agente de IA de Meta en WhatsApp o uno conectado a tu sistema](/blog/agente-de-ia-de-meta-whatsapp-vs-agente-integrado)**. Acá la pregunta es otra: si querés dar el salto, ¿estás en condiciones de darlo?
+
+## Qué dicen los números (y qué no dicen)
+
+El *World Development Report 2026* del Banco Mundial mide cuántas empresas usan IA. En la [figura 4.2, panel a](https://documents1.worldbank.org/curated/en/099090426145520570/pdf/P512385-e172c7e3-217d-489e-a2c0-d8d0b2eedcfa.pdf), para los países en desarrollo relevados, los porcentajes son:
+
+| Grupo de empresas | Usa un chatbot de IA | Usa un agente o automatización de procesos |
+| --- | --- | --- |
+| Todas las formales (5 o más trabajadores) | 20% | 10% |
+| Pequeñas (5 a 19 trabajadores) | 17% | 8% |
+| Medianas y grandes (20 o más) | 27% | 14% |
+
+Para leerlos bien:
+
+- **Mide adopción, no resultados.** Dice cuántas empresas usan la herramienta, no si les rinde ni si ahorran. Que haya más chatbots que agentes no prueba que el agente rinda más: muestra que el salto es menos frecuente.
+- **No incluye a Argentina.** Los países son India, Jordania, Kenia, México, Nigeria y Tailandia (de la región, solo México), con el mismo peso para cada uno. Estados Unidos entra como comparación. El universo son empresas formales de manufactura, construcción y servicios con 5 o más empleados. No son datos de las pymes argentinas.
+- **«Chatbot» no es un bot de WhatsApp.** En la nota de la figura, chatbot son chatbots de IA interactivos; el ejemplo del informe es ChatGPT.
+- **«Agente o automatización de procesos» es una categoría del informe, no solo agentes.** Incluye agentes de IA que hacen tareas de forma independiente *o* IA usada para automatizar flujos o procesos. Por eso el 8% no equivale a «tienen agentes».
+- **El uso suele ser superficial.** El propio capítulo dice que estas empresas usan la IA para resumir información, redactar, traducir e interactuar con clientes, más que para cambiar la operación de fondo.
+
+El informe es anterior: el 1 de diciembre de 2026, una economista de su equipo presentó hallazgos en el AWS re:Invent y la [prensa lo cubrió](https://revistapegn.globo.com/gestao/noticia/2026/12/agentes-de-ia-podem-transformar-pequenas-e-medias-desde-que-as-empresas-estruturem-dados-e-lideranca.ghtml). Si viste una nota con otros porcentajes para las pequeñas, el dato que vale es el de la figura publicada.
+
+## Cómo se diferencia de lo que ya publicamos
+
+Este artículo no reemplaza lo que ya está en el blog. La guía para **[implementar agentes de IA en una pyme](/blog/agentes-de-ia-para-pymes-como-implementarlos)** explica cómo se arma y con qué controles. El post sobre **[qué puede hacer solo un agente y qué aprueba una persona](/blog/que-puede-hacer-solo-un-agente-de-ia-y-que-aprueba-una-persona)** tiene el semáforo. Acá hacemos la pregunta anterior: ¿estás listo para empezar?
+
+Tampoco es la única mirada. [Signos](https://signos.agency/post/agentes-de-ia-para-empresas) publicó el 22 de noviembre de 2026 una guía sobre agentes de IA para vender más, con la diferencia con un chatbot y cinco pasos con foco en ventas y CRM; y con razón dice que un agente no ordena un proceso que no existe. Lo que sigue es una checklist de preparación para un agente conectado al sistema de gestión, que suma el responsable interno y la medición del ahorro.
+
+## La checklist: 5 puntos para saber si tu pyme está lista
+
+Cada punto tiene un «listo» y un «todavía no». Los ejemplos son ilustrativos, no casos de clientes.
+
+### 1. El proceso está definido
+
+**Listo:** podés escribir en una página qué pasa, en qué orden y qué cuenta como «terminado», con las excepciones comunes. **Todavía no:** el circuito vive en la cabeza de una persona o cambia según quién atiende. Sin un procedimiento, el agente no tiene qué ejecutar.
+
+*Ejemplo:* «el cliente pregunta si hay un producto → se mira el stock y el precio de su lista → si hay, se toma el pedido y queda cargado; si no hay, se ofrece un equivalente o se deriva». La guía de implementación también arranca por elegir una tarea concreta y ordenar la información que necesita.
+
+### 2. Los datos están ordenados
+
+**Listo:** lo que el agente tiene que leer (stock, precios, horarios, fichas, turnos) está en un sistema, actualizado y accesible. **Todavía no:** esa información está repartida entre planillas, chats y cuadernos, o desactualizada. Con datos viejos, el agente responde mal.
+
+No hace falta que toda la empresa esté perfecta. Hace falta que *los datos de ese proceso* estén digitalizados y al día. Si tu lista de precios vive en un archivo que circula por WhatsApp, ese es el primer trabajo.
+
+### 3. Hay un responsable interno
+
+**Listo:** una persona de la empresa (no el proveedor, ni «el que sabe de computadoras» de vez en cuando) mira las conversaciones, actualiza la información y decide cuándo aflojar o apretar los límites. **Todavía no:** nadie tiene esa tarea y el agente queda como un piloto que nadie revisa.
+
+Si tu equipo ya usa ChatGPT por su cuenta, el salto es a un agente oficial con un dueño. Eso lo desarrollamos en [de la IA en las sombras a un agente oficial](/blog/ia-en-las-sombras-empleados-chatgpt-agente-oficial-pyme).
+
+### 4. Está escrito cuándo deriva a una persona
+
+**Listo:** las reglas están escritas antes de prender el agente. Como mínimo: si no sabe, si el cliente se enoja o pide hablar con una persona, y si hay un precio especial, un reclamo, un dato sensible o una acción que compromete plata o stock. **Todavía no:** «lo vemos sobre la marcha».
+
+El detalle de qué hace solo, qué prepara y qué nunca hace solo está en el post del semáforo, que no repetimos. Una cosa más: la política de WhatsApp Business pide que, si automatizás respuestas, ofrezcas una vía clara para hablar con una persona.
+
+### 5. Sabés cómo vas a medir si de verdad ahorra
+
+**Listo:** antes de prenderlo anotaste las cifras de hoy: cuánto tarda la primera respuesta, cuántas horas dedica quien atiende, qué parte de las consultas se resuelve sin una persona y cuántos errores o pedidos mal cargados hay. Después comparás las mismas cifras. **Todavía no:** el plan es «ver si anda».
+
+Tener el agente prendido no prueba que ahorre: adoptar no es lo mismo que obtener resultados. Cómo armar la cuenta está en **[Cómo medir el ROI de una automatización](/blog/como-medir-el-roi-de-una-automatizacion)**.
+
+### Las cinco casillas, en una tabla
+
+| Casilla | Lo que tenés que poder decir | Si no está |
+| --- | --- | --- |
+| 1. Proceso | «Esto pasa, en este orden, y esto es terminado» | Escribilo, con las excepciones |
+| 2. Datos | «Stock, precios y fichas están en un sistema, al día» | Ordená los datos de ese proceso |
+| 3. Responsable | «Esta persona lo mira y lo actualiza» | Nombrá a alguien antes de prender nada |
+| 4. Derivación | «Si pasa esto, lo atiende una persona» | Definí las reglas por escrito |
+| 5. Medición | «Hoy estamos en estas cifras» | Anotalas antes de empezar |
+
+## Qué hacer si te falta una casilla
+
+No es un fracaso: es el orden. Si el proceso no está escrito, se escribe. Si los datos viven en chats y planillas, se ordenan para ese proceso, no para «toda la empresa». Si no hay responsable, no se prende el agente «a ver qué pasa». Y si no tenés cifras de antes, se anotan antes de empezar.
+
+Mientras ordenás, un chatbot acotado, con horarios y preguntas fijas, puede seguir cubriendo lo básico. Cuando las cinco estén, el paso siguiente es la guía de [cómo implementar agentes de IA en una pyme](/blog/agentes-de-ia-para-pymes-como-implementarlos).
+
+## En resumen
+
+La checklist, para guardar:
+
+- [ ] El proceso que querés delegar está escrito: pasos, excepciones y qué cuenta como listo.
+- [ ] Los datos de ese proceso (stock, precios, horarios, fichas) están en un sistema actualizado, no solo en chats o en la cabeza de alguien.
+- [ ] Hay un responsable interno que revisa lo que hace el agente y actualiza la información.
+- [ ] Está definido cuándo deriva a una persona (si no sabe, si hay un reclamo, un precio especial o una acción que compromete plata o stock).
+- [ ] Antes de prenderlo, anotaste las cifras de hoy (tiempo, horas, consultas resueltas, errores) para comparar después.
+- [ ] Si alguna casilla no está, primero se ordena esa; un chatbot acotado puede seguir cubriendo lo básico mientras tanto.
+
+En Nimbo trabajamos con [agentes de IA para pymes](/agentes-de-ia). Si querés mirar el proceso que pensás delegar y ver cuáles de estas casillas ya tenés, lo hacemos en un **[diagnóstico de 20 minutos, sin cargo](/diagnostico)**.
+
+*Información verificada el 2 de diciembre de 2026.*
+
+## Preguntas frecuentes
+
+### ¿Cuál es la diferencia entre un chatbot y un agente de IA?
+
+Un chatbot responde con la información que le cargaste o con un menú. Un agente de IA, además, puede consultar o escribir en un sistema (por ejemplo stock, precios o un pedido) dentro de las reglas que vos definís. Si no sabe o la acción es delicada, deriva a una persona.
+
+### ¿Qué necesita mi pyme para implementar un agente de IA?
+
+Cinco cosas: un proceso escrito, datos de ese proceso en un sistema actualizado, alguien adentro que revise al agente, reglas de cuándo pasa a una persona y las cifras de hoy para medir si ahorra tiempo o errores. Si falta una, primero se ordena esa.
+
+### ¿Mi empresa está preparada para la IA?
+
+Para pasar de un chatbot a un agente, sí, si podés marcar esas cinco casillas. No hace falta tener todo digitalizado: hace falta que el proceso que querés delegar esté definido y que sus datos no vivan solo en chats o en la cabeza de alguien. Tener un chatbot o haber «probado ChatGPT» no alcanza para dar el salto.
+
+### ¿Cuántas empresas usan chatbots y agentes de IA?
+
+Según la figura 4.2 del *World Development Report 2026*, el 17% de las empresas pequeñas (5 a 19 trabajadores) de seis países en desarrollo usa un chatbot de IA y el 8% usa un agente o automatización de procesos. Mide adopción, no resultados, y no incluye a Argentina (de la región solo está México). «Chatbot» son chatbots de IA interactivos, como ChatGPT, no un bot de WhatsApp; y «agente o automatización de procesos» no es solo agentes.
+
+### ¿Cuándo tiene que derivar a una persona un agente de IA?
+
+Cuando no sabe, cuando el cliente pide una persona y cuando la tarea compromete plata, stock, un precio especial o un dato sensible. Las reglas se escriben antes de prenderlo; el detalle está en [qué puede hacer solo un agente](/blog/que-puede-hacer-solo-un-agente-de-ia-y-que-aprueba-una-persona).
+
+### ¿Cómo mido si el agente de verdad me ahorra trabajo?
+
+Antes de prenderlo, anotá tiempo de respuesta, horas de quien atiende, qué parte se resuelve sin una persona y errores. Después comparás las mismas cifras. Adoptar no es lo mismo que ahorrar; la cuenta está en [Cómo medir el ROI de una automatización](/blog/como-medir-el-roi-de-una-automatizacion).
+
+### ¿Puedo empezar aunque me falte alguna casilla?
+
+Conviene no forzarlo. Ordená esa pieza (el proceso, los datos o el responsable) y recién ahí conectá el agente. Un chatbot bien acotado sigue siendo útil mientras tanto.
+    `.trim(),
+  },
+  {
+    slug: 'capacitacion-ia-equipo-pyme-taller-proceso-automatizado',
+    title: 'Capacitación en IA para el equipo de tu pyme: cómo armar un taller que termine en un proceso automatizado (y no en un curso más)',
+    description:
+      'Cómo armar una capacitación en IA para el equipo de una pyme argentina con tus procesos, reglas de qué no compartir con ChatGPT, un responsable interno y un primer caso para automatizar.',
+    date: '2026-12-02',
+    category: 'Automatización & IA',
+    readTime: '11 min',
+    content: `
+## Respuesta corta
+
+Un taller de IA para el equipo de una pyme rinde cuando se arma con los procesos reales de la empresa, deja por escrito qué no se pega en la IA, nombra a un responsable interno y termina eligiendo un primer proceso para automatizar. Si solo queda un certificado y la explicación de qué es un prompt con ejemplos inventados, a la semana el trabajo suele volver a hacerse como antes.
+
+**Puntos clave**
+
+- Se diseña con tareas de la semana de tu pyme (un mail de proveedor, una consulta repetida, una planilla), anonimizadas si hace falta. No con ejemplos de otra industria.
+- Tiene reglas cortas de qué no se pega en ChatGPT u otra IA: contraseñas, datos personales de clientes o empleados, datos bancarios, sueldos, contratos y precios internos que no deban salir.
+- Tiene un responsable interno. Puede ser el dueño o quien ya arma la administración; no hace falta un cargo nuevo.
+- Cierra eligiendo un primer proceso: uno que se repite, con la información a mano, que una persona puede revisar y cuyo error no sale solo hacia un cliente o un pago.
+- El taller elige y acota. Implementar es otro paso.
+
+Esta guía es práctica. No es asesoramiento legal ni de cumplimiento: si tenés dudas sobre datos personales o sobre el contrato de una herramienta, que lo vea tu asesor.
+
+*Información verificada el 2 de diciembre de 2026.*
+
+¿Querés mirar qué está usando hoy tu equipo y cuál podría ser ese primer proceso? Lo vemos en un **[diagnóstico de 20 minutos, sin cargo](/diagnostico)**.
+
+## En qué se diferencia de la guía de la IA en las sombras
+
+Si tu equipo ya usa ChatGPT por su cuenta, el punto de partida es **[De la IA en las sombras a un agente oficial](/blog/ia-en-las-sombras-empleados-chatgpt-agente-oficial-pyme)**: ahí están los números de adopción, la política de una página, la lista de datos que no se cargan y el paso a un agente oficial. Este artículo no lo repite. Acá el tema es cómo armar el **taller** para que, al terminar, haya un primer proceso elegido y alguien adentro que lo siga.
+
+## Un curso más no alcanza: qué tiene que pasar el día después
+
+Un dato de contexto, bien recortado. El estudio *Software e IA en la gestión de personas*, que hizo Trendsity para Deel entre el 26 de junio y el 6 de julio de 2026, relevó a 218 responsables de pymes argentinas de hasta 1.000 empleados. Entre ellos, el 46% exige o valora conocimientos de IA al contratar, el 36% capacita hoy a su equipo y solo el 11% tiene un programa formal (otro 25% lo hace de manera informal u ocasional). Las cifras salen de la cobertura de [iProfesional](https://www.iprofesional.com/management/462595-el-46-de-las-pymes-argentinas-exige-saber-de-ia-como-requisito-para-entrar-a-trabajar) y de [Info Pymes](https://www.infopymes.com.ar/la-ia-gana-terreno-en-las-pymes-y-cambia-las-reglas-para-contratar/) (1 de septiembre); el estudio también figura en el [blog de Deel](https://www.deel.com/es/blog/inteligencia-artificial-recursos-humanos/).
+
+Dos aclaraciones: son cifras de esos 218 encuestados, no de todas las pymes del país, y «exige o valora» no es «requisito excluyente»; la propia cobertura dice que casi nunca se pide como condición obligatoria. Lo que muestran es una brecha: se valora la IA al contratar, pero pocas empresas tienen un programa formal adentro.
+
+Que un curso genérico falla no es un hallazgo nuestro. Duotach lo explica en [«Por qué fallan las capacitaciones de IA en empresas»](https://duotach.com/blog/por-que-fallan-capacitaciones-ia-empresas) (27 de junio de 2026), y Diego Ceredi contrapone las capacitaciones abiertas, con ejemplos genéricos, a las que se hacen puertas adentro. Así se ve la diferencia:
+
+| | Curso genérico | Taller que sirve |
+| --- | --- | --- |
+| Material | Ejemplos inventados o de otra industria | Procesos y documentos de tu pyme (rotulados, sin datos que no deban compartirse) |
+| Cierre | Certificado, apuntes, «ahora sabés pedir un resumen» | Un primer proceso elegido, escrito, con responsable |
+| Datos | Cada uno entra con su cuenta personal | Reglas de qué no pegar; cuenta de la empresa, si la hay |
+| Después | Cada uno vuelve a lo de siempre | Alguien adentro sigue el caso y decide el siguiente paso (un agente oficial, con aprobación) |
+
+La pregunta útil no es «¿les gustó?», sino «¿qué se hace distinto el lunes?».
+
+## El taller se arma con tus procesos y tus datos (no con ejemplos de manual)
+
+Esto se prepara **antes**:
+
+1. **Elegí tres o cuatro tareas reales de la semana.** Un mail de proveedor que siempre se contesta parecido, una consulta diaria, una planilla que se arma siempre igual, un reclamo.
+2. **Anonimizalas si hace falta.** Sacá nombres, CUIT, montos y datos de contacto. 
+3. **Armá cada bloque sobre esos casos**, con poco tiempo para la historia de la IA y ninguno para casarse con una sola marca de chat.
+4. **Dedicá un bloque corto a pedir bien**: qué querés, para quién es, con qué información y en qué formato. Para profundizar está la [guía para escribir buenos prompts para ChatGPT](/blog/como-escribir-prompts-chatgpt).
+
+Puede ser una mañana o un par de encuentros; importa que se trabaje sobre lo propio. No es una idea exclusiva de nadie. Duotach contó el 30 de noviembre de 2026, en [«Lo que preguntaron 45 personas de una constructora en su primer taller de IA»](https://duotach.com/blog/primer-taller-claude-construccion), una primera sesión de un programa, con reglas de datos y criterios para decidir qué automatizar primero. Diego Ceredi ofrece [capacitación in-company](https://www.diegoceredi.com/capacitaciones-corporativas) sobre los datos y procesos reales de cada empresa, y Fundación Empretec terminó el 11 de noviembre de 2026 la primera edición presencial de su [Bootcamp IA para PyMEs](https://empretec.org.ar/noticias/finalizo-la-primera-edicion-presencial-del-bootcamp-ia-para-pymes), con trabajo sobre procesos reales.
+
+Esta guía es el paso a paso para que **vos** lo armes adentro, lo dicte alguien de tu equipo o un tercero. Si evaluás contratar afuera, [esta guía para elegir a quién contratar](/blog/a-quien-contratar-para-automatizar-tu-pyme-argentina) ayuda a comparar. Y no inventes casos: un ejemplo rotulado como tal vale más que una historia armada.
+
+## Qué no compartir con ChatGPT (ni con otra IA) en la empresa
+
+El detalle está en la [política de una página](/blog/ia-en-las-sombras-empleados-chatgpt-agente-oficial-pyme) de la guía de la IA en las sombras, que también explica por qué prohibir el uso de un día para el otro suele fallar. Para el taller alcanza con una versión corta: no se pegan contraseñas, datos personales de clientes o empleados, datos bancarios, sueldos, contratos sensibles ni precios internos que no deban salir; y una cuenta personal no se conecta al correo, al Drive ni al sistema de la empresa.
+
+La diferencia entre cuenta personal y cuenta de la empresa importa porque las condiciones son otras. Según la [página oficial de privacidad empresarial de OpenAI](https://openai.com/enterprise-privacy/) (actualizada el 8 de enero de 2026), en ChatGPT Business, ChatGPT Enterprise, ChatGPT Edu y en la API **no se entrenan los modelos con los datos de la empresa por defecto**. Ojo con el matiz: eso no significa que los datos no se guarden. Si tu equipo usa Claude, Gemini u otra herramienta, la regla es la misma: leé los términos oficiales del plan de la empresa y no asumas que «como es de pago, no se entrena». Este post no dictamina el contrato de cada plan: para eso, tu asesor y la página del proveedor.
+
+## Un responsable interno (aunque la pyme sea chica)
+
+Un taller sin responsable es un evento. No hace falta un «director de IA»: hace falta un nombre propio, escrito.
+
+- **Qué hace:** cuida las reglas de datos y atiende las dudas («¿esto lo puedo pegar?»), anota el primer proceso elegido y hace el seguimiento: ¿se usó la semana siguiente?, ¿hay que ajustar algo?
+- **Qué no hace:** no programa, no «aprueba toda la IA de la compañía» y no reemplaza a quien firma un pago o define un precio.
+
+En una pyme chica puede ser el dueño, quien ya arma la administración o quien más usa la herramienta con criterio. Que figure por escrito, aunque sea en un párrafo.
+
+## Cómo se elige el primer proceso a automatizar
+
+Este es el cierre del taller y lo que lo separa de un curso. Se elige con criterios que cualquiera de tu equipo puede aplicar, no con un ranking.
+
+| Criterio | Conviene mirar primero (ejemplos) | Mejor dejar para después (ejemplos) |
+| --- | --- | --- |
+| Se repite | Consultas que llegan todas las semanas, una planilla que se arma siempre igual | Un caso único o una decisión que se toma una vez al año |
+| La información está a mano | Datos que ya están en el sistema, en una carpeta o en un buzón de la empresa | Algo que «está en la cabeza de una sola persona» y nadie documentó |
+| Se puede revisar | Un borrador de respuesta, un resumen, una carga que alguien controla | Un envío o un pago que saldría solo |
+| Qué pasa si sale mal | El error se corrige adentro, antes de llegar al cliente o al banco | Un precio, un compromiso o una transferencia que se manda sin visto bueno |
+
+*Los ejemplos de la tabla son ilustrativos; no son de un cliente.*
+
+Una vez elegido, el taller cierra cuando queda **por escrito**:
+
+1. El proceso elegido.
+2. Quién es el responsable.
+3. Qué datos se pueden usar y cuáles no.
+4. Qué tiene que aprobar una persona.
+5. El siguiente paso: pasarlo a un agente oficial y no dejarlo en el chat personal de cada uno.
+
+Para el punto 4 no hace falta inventar nada: el criterio de qué puede hacer solo un agente y qué queda con visto bueno está en [qué puede hacer solo un agente de IA y qué aprueba una persona](/blog/que-puede-hacer-solo-un-agente-de-ia-y-que-aprueba-una-persona). Y si más adelante querés saber si el primer proceso cambió algo, [cómo medir el ROI de una automatización](/blog/como-medir-el-roi-de-una-automatizacion) te da una forma de mirarlo sin planillas imposibles.
+
+Elegir el proceso no es implementarlo: el taller elige y acota, y conectarlo con tus sistemas es otro paso. Ese camino está en [Agentes de IA para pymes: qué hacen y cómo implementarlos](/blog/agentes-de-ia-para-pymes-como-implementarlos).
+
+## Checklist: cómo armar el taller para que no quede en un curso más
+
+- [ ] Antes del taller, se eligen 3 o 4 tareas reales de la semana y se anonimizan si hace falta.
+- [ ] Queda por escrito qué no se pega en la IA y que no se usa una cuenta personal conectada a los sistemas de la empresa.
+- [ ] Se nombra un responsable interno, aunque sea el dueño.
+- [ ] El material del taller usa esos casos, no ejemplos de otra industria.
+- [ ] Al terminar, hay un primer proceso elegido, que se repite, con datos a mano y revisión humana.
+- [ ] Queda anotado qué puede hacer solo un agente y qué aprueba una persona.
+- [ ] El siguiente paso es pasar ese caso a un camino oficial, no dejarlo en el chat personal de cada uno.
+
+## Conclusión
+
+Capacitar al equipo en IA es una buena decisión para el cierre de año. Pero el valor no está en el curso: está en lo que queda escrito cuando termina.
+
+En Nimbo trabajamos con pymes argentinas en [automatización e integración](/automatizacion-e-integracion), para pasar de un uso suelto de la IA a algo ordenado, con una persona que aprueba lo que importa. Si querés mirar qué está usando hoy tu equipo y cuál podría ser el primer proceso, lo conversamos en un **[diagnóstico de 20 minutos, sin cargo](/diagnostico)**.
+
+## Preguntas frecuentes
+
+### ¿Cómo armo una capacitación en IA para el equipo de mi pyme que no quede en un curso más?
+
+Armala como un taller con los procesos reales de la empresa, no como un curso con ejemplos inventados. Elegí tres o cuatro tareas de la semana (anonimizadas si hace falta), sumá reglas de qué no se pega en la IA, nombrá un responsable interno y, al terminar, dejá escrito el primer proceso que van a automatizar.
+
+### ¿Qué no hay que compartir con ChatGPT en la empresa?
+
+No pegues contraseñas, datos personales de clientes o empleados, datos bancarios, sueldos ni contratos o precios internos que no deban salir. Una cuenta personal no es lo mismo que una de la empresa: en ChatGPT Business, Enterprise y la API, OpenAI dice que por defecto no entrena con los datos de la empresa, pero eso no significa que no se guarden. La política de una página está en la [guía de la IA en las sombras](/blog/ia-en-las-sombras-empleados-chatgpt-agente-oficial-pyme).
+
+### ¿Hace falta un responsable interno? ¿Quién puede ser?
+
+Sí. Alguien adentro tiene que cuidar las reglas, recibir las dudas y seguir el primer caso. En una pyme chica puede ser el dueño o quien ya arma los procesos; no hace falta un cargo nuevo.
+
+### ¿Cómo se elige el primer proceso a automatizar después del taller?
+
+Conviene uno que se repita, cuya información ya esté a mano, que una persona pueda revisar y cuyo error no se vaya solo a un cliente o a un pago. Al cerrar el taller tiene que quedar escrito el proceso, el responsable, qué datos se pueden usar y qué aprueba una persona.
+
+### ¿Las empresas exigen saber IA para contratar?
+
+Según el estudio de Trendsity para Deel (218 responsables de pymes de hasta 1.000 empleados, junio y julio de 2026), el 46% exige o valora conocimientos de IA al contratar y el 36% capacita hoy a su equipo. «Exige o valora» no es «requisito excluyente», y son datos de esa muestra, no de todas las pymes del país.
+
+### ¿En qué se diferencia este post del de la IA en las sombras?
+
+Aquel explica el fenómeno, la política de una página y el paso a un agente oficial. Este explica cómo armar el taller para llegar a un primer proceso elegido, con un responsable interno.
+    `.trim(),
+  },
+  {
     slug: 'estafa-cambio-cbu-proveedor-controles-automaticos',
     title: '«Cambiamos el CBU»: cómo frenar con controles automáticos las estafas con mails falsos de proveedores y voces clonadas',
     description:
@@ -876,76 +1479,95 @@ Empezá por un banco (o un solo canal) y los vencimientos de una semana, con las
     slug: 'condicion-iva-receptor-arca-rg-5616',
     title: 'Desde el 1 de diciembre ARCA rechaza facturas sin la condición frente al IVA del cliente: qué revisar en tu sistema',
     description:
-      'Desde el 1/12/2026 ARCA no autoriza el comprobante si falta la condición frente al IVA del cliente. Qué dice la RG 5616, qué códigos devuelve el web service y qué revisar en tu sistema y tus automatizaciones.',
+      'Desde el 1/12/2026 ARCA no autoriza el comprobante si falta la condición IVA del cliente. El rechazo trae código (10246). Qué revisar en tu sistema y tus flujos.',
     date: '2026-11-23',
+    updated: '2026-12-04',
     category: 'Automatización & IA',
-    readTime: '13 min',
+    readTime: '10 min',
     content: `
 ## Respuesta corta
 
-Desde el 1° de diciembre de 2026, según el [Manual del Desarrollador WSFEv1 versión 4.8](https://www.afip.gob.ar/fe/ayuda/documentos/wsfev1-RG-4291.pdf) de ARCA, si facturás por web service y el pedido de autorización no informa la condición frente al IVA del cliente, ARCA no autoriza el comprobante: no hay CAE y la factura no se emite. La obligación está en el artículo 2° de la [RG 5616/2024](https://servicios.infoleg.gob.ar/infolegInternet/anexos/405000-409999/407369/norma.htm). Tenerlo en la ficha o en el PDF no alcanza: tiene que ir en la solicitud al web service.
+Desde el 1° de diciembre de 2026, según el [Manual del Desarrollador WSFEv1 versión 4.8](https://www.arca.gob.ar/fe/ayuda/documentos/wsfev1-RG-4291.pdf) de ARCA, si facturás por web service y el pedido de autorización no informa la condición frente al IVA del cliente, ARCA no autoriza el comprobante: no hay CAE y la factura no se emite. La obligación está en el artículo 2° de la [RG 5616/2024](https://servicios.infoleg.gob.ar/infolegInternet/anexos/405000-409999/407369/norma.htm). Tenerlo en la ficha o en el PDF no alcanza: tiene que ir en la solicitud al web service.
+
+*Publicado el 23 de noviembre de 2026. Actualizado el 4 de diciembre de 2026, con el rechazo ya vigente. Información verificada el 4 de diciembre de 2026.*
 
 **Puntos clave**
 
-- Si el campo va vacío, nulo o sin informar, a partir del 1/12/2026 el pedido se rechaza.
-- La obligación sale de la RG 5616/2024 ([Boletín Oficial](https://www.boletinoficial.gob.ar/detalleAviso/primera/318374/20241218) del 18/12/2024). El artículo 5° había fijado el 15/04/2025 como uso obligatorio de la nueva versión del web service. El manual v4.8 fija el **1° de diciembre de 2026** como la fecha en que el campo pasa a ser obligatorio y dejan de usarse las observaciones 10245 y 825.
-- En CAE, el **10246** es «no se informó el campo»; el **10242**, «no es un valor permitido»; el **10243**, «no es válido para la clase del comprobante». En los tres casos no hay autorización.
-- Los valores aceptados son los del método FEParamGetCondicionIvaReceptor. No todos sirven para todas las clases (A, B, C o tipo 49).
-- No hace falta, necesariamente, cambiar de sistema. Hay que confirmarlo con el proveedor, completar el maestro —también el de los consumidores finales— y probar en homologación antes del 1/12.
+- Si el campo va vacío, nulo o sin informar, el pedido se rechaza.
+- El rechazo **sí trae código**: en CAE, el **10246** (no se informó el campo), el **10242** (valor no permitido) o el **10243** (no válido para la clase del comprobante); en CAEA, el 826 y el 823. El 10245 y el 825 quedaron en desuso: eran el aviso de transición.
+- El tope de **$10 millones** es otra regla: identificar al consumidor final en operaciones **iguales o superiores a $10.000.000**. No te exime de informar la condición frente al IVA (código 5).
+- No hace falta, necesariamente, cambiar de sistema: hay que confirmarlo con el proveedor, completar el maestro y, si ya hay rechazos, leer el código y corregir antes de reintentar. La fecha de rechazo sale del manual v4.8, no de una resolución de prórroga.
 
 ¿Querés revisar si tu sistema, el maestro de clientes y los flujos que facturan solos mandan ese dato? Lo vemos en un **[diagnóstico de 20 minutos, sin cargo](/diagnostico)**.
 
-## Qué cambia el 1° de diciembre (y de dónde sale la fecha)
+## Qué cambió el 1° de diciembre (y de dónde sale la fecha)
 
-El riesgo es que el 1° de diciembre se corte la facturación si el sistema, la ficha del cliente o una automatización no mandan el dato en el pedido a ARCA. La regla está en la RG 5616; la fecha de rechazo, en el manual oficial v4.8, publicado en la [página de homologación de ARCA](https://www.afip.gob.ar/fe/ayuda/homologacion_externa.asp), con la portada «Revisión correspondiente al 1 de Diciembre de 2026».
-
-El historial de esa versión lo dice así: «Será obligatorio el campo Condición Frente al IVA del receptor, atento a la entrada en vigencia reglamentada por la Resolución General N° 5616.» A partir de entonces quedan en desuso los códigos 10245 (CAE) y 825 (CAEA), que eran el aviso de transición.
+Desde el 1° de diciembre, si el sistema, la ficha del cliente o una automatización no mandan el dato, la factura no sale. La regla está en la RG 5616; la fecha de rechazo, en el manual oficial v4.8, publicado en la [página de homologación de ARCA](https://www.arca.gob.ar/fe/ayuda/homologacion_externa.asp), con la portada «Revisión correspondiente al 1 de Diciembre de 2026». Su historial dice que el campo «será obligatorio» por la RG 5616.
 
 | Fecha | Qué dice la fuente | Fuente |
 | --- | --- | --- |
-| 18/12/2024 | Se publica la RG 5616/2024. El art. 2° exige identificar, en los comprobantes electrónicos de la RG 4291, la condición ante el IVA del cliente (comprador, locatario o prestatario) | [Boletín Oficial](https://www.boletinoficial.gob.ar/detalleAviso/primera/318374/20241218); [InfoLEG](https://servicios.infoleg.gob.ar/infolegInternet/anexos/405000-409999/407369/norma.htm) |
-| 15/01/2025 | Art. 5°: se publican los manuales y se habilita la homologación externa. Misma fecha para «Comprobantes en línea» | RG 5616, art. 5° inc. a) y b) |
-| 05/03/2025 | Art. 5°: «Facturador Móvil» y «Facturador» (tiques electrónicos, RG 5198) | RG 5616, art. 5° inc. c) y d) |
-| 06/04/2025 | El campo se puede enviar en forma opcional, hasta que entre en vigencia la obligatoriedad | Manual WSFEv1 v4.0 / texto conservado en la v4.8 |
-| 15/04/2025 | Fecha original de uso obligatorio de la nueva versión del web service | RG 5616, art. 5° inc. a) |
-| 01/12/2026 | El campo pasa a ser obligatorio. Quedan en desuso los códigos 10245 (CAE) y 825 (CAEA) | [Manual WSFEv1 v4.8](https://www.afip.gob.ar/fe/ayuda/documentos/wsfev1-RG-4291.pdf); [página de homologación](https://www.afip.gob.ar/fe/ayuda/homologacion_externa.asp) |
+| 18/12/2024 | Se publica la RG 5616/2024. El art. 2° exige identificar, en los comprobantes electrónicos de la RG 4291, la condición ante el IVA del cliente | [Boletín Oficial](https://www.boletinoficial.gob.ar/detalleAviso/primera/318374/20241218) |
+| 15/01/2025 | Art. 5°: manuales y homologación externa; misma fecha para «Comprobantes en línea» | RG 5616, art. 5° |
+| 05/03/2025 | Art. 5°: «Facturador Móvil» y «Facturador» | RG 5616, art. 5° |
+| 06/04/2025 | El campo se puede enviar en forma opcional | Manual WSFEv1, historial |
+| 15/04/2025 | Uso obligatorio de la nueva versión del web service | RG 5616, art. 5° |
+| 01/12/2026 | El campo pasa a ser obligatorio; quedan en desuso el 10245 y el 825 | Manual WSFEv1 v4.8 |
 
-Colegios profesionales, por ejemplo el [CPBA (20/11/2026)](https://www.cpba.com.ar/noticias/item/16065-arca-sera-obligatorio-informar-la-condicion-frente-al-iva-del-receptor), y la prensa tributaria vienen advirtiendo lo mismo. [iProfesional (9/09/2026)](https://www.iprofesional.com/impuestos/464104-nuevo-requisito-arca-puede-trabar-emision-facturas) relató que ARCA habría enviado avisos a emisores en los que detectó comprobantes sin el dato. Eso es contexto: la fuente de la fecha es el manual.
+Colegios profesionales como el [CPBA (20/11/2026)](https://www.cpba.com.ar/noticias/item/16065-arca-sera-obligatorio-informar-la-condicion-frente-al-iva-del-receptor) venían advirtiendo el cambio, y ya hay otras guías, como las de [The Automation Partner](https://theautomationpartner.com/es/resources/arca-condicion-iva-receptor/) y [QFactura](https://qfactura.com.ar/condicion-iva-receptor). Acá nos enfocamos en el rechazo vigente, el código y los flujos que facturan solos. La fuente de la fecha es el manual; si ARCA publicara una versión posterior, prima esa.
 
-*Información verificada el 23 de noviembre de 2026. Si ARCA publicara una versión posterior del manual, priman esa versión y el catálogo vigente del método oficial.*
+## Si te rechazan la factura: el rechazo sí trae código
+
+Algunas notas del 30/11 y del 1/12 escribieron que ARCA rechaza «sin consignar un código de error». El manual oficial no dice eso. Lo que quedó en desuso son dos avisos de transición (10245 y 825); el campo faltante tiene su propio código: **10246** en CAE y **826** en CAEA.
+
+El **CAE** es la autorización de cada comprobante; el **CAEA**, una autorización anticipada, de contingencia. Textos parafraseados del manual.
+
+| Código | Modalidad | Tipo | Qué significa |
+| --- | --- | --- | --- |
+| 10246 | CAE | Error: rechaza | No se informó el campo, obligatorio según la RG 5616 |
+| 10242 | CAE | Error: rechaza | El valor no es un valor permitido |
+| 10243 | CAE | Error: rechaza | El valor existe, pero no combina con la clase del comprobante |
+| 10245 | CAE | Observación, en desuso desde la v4.8 | Aviso de transición: el campo *resultará* obligatorio |
+| 826 | CAEA | Error: rechaza | Equivalente al 10246 |
+| 823 | CAEA | Error: rechaza | Equivalente al 10242 |
+| 824 | CAEA | Observación | Equivalente al 10243: en CAEA observa, no necesariamente rechaza |
+| 825 | CAEA | Observación, en desuso desde la v4.8 | Equivalente al 10245 |
+
+El manual aclara además que si el valor informado no es válido, en CAE se rechaza y en CAEA se observa; si el valor no existe, se rechaza en ambos casos.
+
+## Qué hacer ahora si el flujo ya está trabado
+
+Si la facturación ya se frenó, este es el orden.
+
+| Paso | Qué hacer | Qué no hacer |
+| --- | --- | --- |
+| 1. Validar al dar de alta al cliente | Exigir la condición frente al IVA cuando el cliente entra, venga de la tienda, el CRM, WhatsApp o un flujo automático. | Completar un código «por las dudas» ni mandar el pedido sin el campo |
+| 2. Completar los clientes viejos | Revisar fichas sin dato o con un código que no está en la tabla, incluidos consumidores finales y quienes cambiaron de régimen. Los casos dudosos los define el contador | Dar por buena una ficha porque «ya facturó antes» |
+| 3. Detectar el rechazo por el código | Leer el código de la respuesta: 10246, 10242 o 10243 en CAE; 826 o 823 en CAEA; 190, 191 o 198 en WSMTXCA. Anotar el código completo y el pedido | Tratarlo como un fallo «sin explicación» |
+| 4. Corregir y reintentar sin duplicar | Corregir la ficha o el mapeo del flujo y recién entonces volver a pedir la autorización. Si no hubo una respuesta clara, antes de reintentar consultá si el comprobante ya se autorizó (el manual tiene los métodos FECompUltimoAutorizado y FECompConsultar) | Reemitir a ciegas: se puede duplicar un comprobante |
+| 5. Avisarle a una persona | Que cada rechazo o dato faltante llegue a un responsable de administración, con el código y el cliente | Un reintento silencioso en un loop |
+
+## El tope de $10 millones no te exime de informar la condición
+
+El tope de $10 millones aparece en las notas sobre el cambio y se lo lee como un alivio. Son dos reglas distintas:
+
+| Regla | Qué exige | Cuándo | Fuente |
+| --- | --- | --- | --- |
+| Condición frente al IVA del receptor | El campo CondicionIVAReceptorId en cada pedido al web service (código 5 si es consumidor final). Sin excepción por monto | Desde el 1/12/2026, en las solicitudes por web service de la RG 4291 | RG 5616, art. 2°; manual v4.8 |
+| Identificación del consumidor final | DNI, CUIL o CDI (en extranjeros, documento del país de origen o pasaporte). Apellido, nombre y domicilio pueden completarse con «NR» o ceros si el sistema lo requiere | Cuando el importe es **igual o superior a $10.000.000** | [RG 5700/2025](https://servicios.infoleg.gob.ar/infolegInternet/anexos/410000-414999/413219/norma.htm); reiterado en la [RG 5866/2026](https://servicios.infoleg.gob.ar/infolegInternet/anexos/425000-429999/427092/texact.htm) |
+
+En criollo: en una venta a consumidor final de menos de $10 millones podés no pedir el DNI; igual tenés que mandar que es consumidor final. La fórmula oficial es «igual o superior»: en exactamente $10.000.000 ya corresponde identificar. Y, sin mirar el importe, hay que identificar al comprador con su CUIT si lo pide para deducir en Ganancias (RG 5866). Lo dudoso lo ve tu contador; esto no es asesoramiento impositivo.
 
 ## A quién alcanza y qué comprobantes
 
-El artículo 2° de la RG 5616 aplica a los comprobantes electrónicos de la [RG 4291](https://www.afip.gob.ar/ws/documentacion/ws-factura-electronica.asp): quienes facturan con un sistema propio o una aplicación conectada a los web services, sean responsables inscriptos o monotributistas que emiten factura C por ese régimen. El CPBA lo señala especialmente para sistemas propios e integraciones.
+El artículo 2° de la RG 5616 aplica a los comprobantes electrónicos de la [RG 4291](https://www.afip.gob.ar/ws/documentacion/ws-factura-electronica.asp): quienes facturan con un sistema propio o una aplicación conectada a los web services, sean responsables inscriptos o monotributistas que emiten factura C por ese régimen. El WSFEv1 cubre comprobantes A, B, C y M sin detalle de ítem, incluidas notas de crédito y de débito, y el dato va en cada solicitud.
 
-El WSFEv1 cubre comprobantes A, B, C y M sin detalle de ítem (facturas, notas de crédito y de débito, entre otros). El dato va en cada solicitud, en el campo CondicionIVAReceptorId. La factura C también entra: figura en la tabla oficial, en la columna C.
+Si tu sistema usa WSMTXCA (comprobantes con detalle de ítem), el campo se llama condicionIVAReceptor y los códigos son otros: **190** (no se informó), **191** (combinación inválida) y **198** (condición no contemplada). Según el [manual WSMTXCA v0.25.10](https://www.arca.gob.ar/fe/ayuda/documentos/Web-Service-MTXCA-Homo-Externa.pdf), los tres rechazan. No los mezcles con los del WSFEv1.
 
-Si tu sistema usa WSMTXCA (comprobantes con detalle de ítem), el campo se llama condicionIVAReceptor y los códigos son otros: **190** (no se informó), **191** (combinación inválida) y **198** (condición no contemplada). El [manual WSMTXCA v0.25.10](https://www.afip.gob.ar/fe/ayuda/documentos/Web-Service-MTXCA-Homo-Externa.pdf) (9/10/2026) ya trata esos casos como rechazo. No los mezcles con los del WSFEv1.
-
-No está confirmado, al 23 de noviembre de 2026, que el mismo campo sea obligatorio en comprobantes de exportación (factura E / WSFEX) ni en controladores fiscales. El artículo 3° de la RG 5616, sobre controladores, habla de moneda extranjera, no de este dato. Si facturás en esos circuitos, consultalo con tu contador.
-
-Tampoco está confirmado el comportamiento actual de «Comprobantes en línea» o del «Facturador». El artículo 5° ya había fijado fechas de 2025 para esas herramientas (15 de enero y 5 de marzo). No afirmamos que recién el 1/12 empiecen a pedir el dato. Si facturás solo con las herramientas de ARCA, revisá que el campo aparezca y esté completo, y confirmalo con tu contador.
-
-## Qué códigos devuelve ARCA
-
-En WSFEv1 hay dos modalidades. El **CAE** es la autorización de cada comprobante. El **CAEA** es una autorización anticipada, de contingencia. Los códigos no son los mismos, y no todos rechazan. Los textos se parafrasean del manual (el original tiene erratas del tipo «consular»; acá va «consultar»).
-
-| Código | Modalidad | Tipo | Qué significa | Qué hacer |
-| --- | --- | --- | --- | --- |
-| 10246 | CAE | Error excluyente | No se informó el campo, y es obligatorio según la RG 5616 | Mandar el campo con un valor del catálogo oficial |
-| 10242 | CAE | Error excluyente | El valor no es un valor permitido | Usar un código vigente de FEParamGetCondicionIvaReceptor |
-| 10243 | CAE | Error excluyente | El valor existe, pero no combina con la clase del comprobante (A, B o C) | Corregir la condición o la clase, con el criterio del contador |
-| 10245 | CAE | Observación (en desuso desde la v4.8) | Aviso de transición: el campo *resultará* obligatorio. Antes, el comprobante se podía autorizar igual | No lo esperes a partir del 1/12: si falta el dato, ahora corresponde el 10246 |
-| 826 | CAEA | Error excluyente | Equivalente al 10246 (campo obligatorio) | Igual que el 10246 |
-| 823 | CAEA | Error excluyente | Equivalente al 10242 (valor no permitido) | Igual que el 10242 |
-| 824 | CAEA | Observación | Equivalente al 10243 (no válido para la clase) | Revisar la combinación; en CAEA esta validación observa, no necesariamente rechaza |
-| 825 | CAEA | Observación (en desuso desde la v4.8) | Equivalente al 10245 | Igual que el 10245 |
-
-El propio manual aclara: si el valor informado no es válido, en CAE se rechaza y en CAEA se observa; si el valor no existe, se rechaza en ambos casos. En CAE, 10246, 10242 y 10243 son validaciones excluyentes: el comprobante no se autoriza.
+Al 4 de diciembre de 2026 no está confirmado que el mismo campo sea obligatorio en exportación (factura E / WSFEX) ni en controladores fiscales, ni cómo se comportan hoy «Comprobantes en línea» y el «Facturador», que ya tenían fechas de 2025. Si facturás por ahí, confirmalo con tu contador.
 
 ## Qué valores admite el campo, según la clase del comprobante
 
-Los valores aceptados son los del método oficial [FEParamGetCondicionIvaReceptor](https://servicios1.afip.gov.ar/wsfev1/service.asmx?op=FEParamGetCondicionIvaReceptor). Esta es la tabla del manual WSFEv1 v4.8. Si al consultarlo el método devolviera un alta o una baja, prima esa respuesta.
+Los valores aceptados son los del método oficial [FEParamGetCondicionIvaReceptor](https://servicios1.afip.gov.ar/wsfev1/service.asmx?op=FEParamGetCondicionIvaReceptor). Esta es la tabla del manual v4.8; si el método devolviera un alta o una baja, prima esa respuesta.
 
 | Código | Descripción (texto del manual) | A / ALEY* | B | C | Tipo 49 (bienes usados) |
 | --- | --- | --- | --- | --- | --- |
@@ -961,106 +1583,53 @@ Los valores aceptados son los del método oficial [FEParamGetCondicionIvaRecepto
 | 15 | IVA No Alcanzado |  | Sí | Sí |  |
 | 16 | Monotributo Trabajador Independiente Promovido | Sí |  | Sí |  |
 
-ALEY es «A con leyenda “operación sujeta a retención”».
-
-Esta tabla no te dice qué factura tenés que emitir. Te dice qué códigos acepta ARCA para cada clase. La clase (A, B o C) y la condición correcta de cada cliente las confirma tu contador. Un error típico de una automatización es mandar «consumidor final» (código 5) en una factura A, o no cargar condición en un cliente nuevo que entró por la tienda o el CRM: eso puede disparar el 10243 o el 10246.
+ALEY es «A con leyenda “operación sujeta a retención”». Esta tabla no te dice qué factura emitir, sino qué códigos acepta ARCA para cada clase; la clase y la condición de cada cliente las confirma tu contador. Un error típico de una automatización es mandar «consumidor final» (código 5) en una factura A (10243), o no cargar condición en un cliente nuevo de la tienda o el CRM (10246).
 
 ## Qué revisar en tu sistema, en el maestro de clientes y en las automatizaciones
 
-Falla cualquiera de estos tres frentes y el 1/12 se corta la emisión.
+**El sistema o la integración.** Preguntale por escrito a tu proveedor si la versión que usás ya manda el campo en cada pedido de CAE o CAEA. Si es a medida o un conector propio, revisá el armado del pedido: ahí suele faltar el dato. El [entorno de homologación de ARCA](https://www.arca.gob.ar/fe/ayuda/homologacion_externa.asp) sigue disponible para probar un arreglo.
 
-| Frente | Qué controlar | Si falla el 1/12 |
-| --- | --- | --- |
-| Sistema o desarrollo que pide el CAE | Que la solicitud al web service incluya el campo (CondicionIVAReceptorId, o condicionIVAReceptor si es WSMTXCA), con un valor del catálogo, en facturas, notas de crédito y notas de débito | Rechazo 10246 (o 190 en WSMTXCA) |
-| Maestro de clientes | Cada cliente tiene condición cargada y vigente, también los consumidores finales; no hay códigos viejos o vacíos; si alguien cambió de régimen, la ficha se actualizó | Rechazo 10242 o 10243 |
-| Automatizaciones que emiten | Tienda, Mercado Libre, CRM, n8n/Zapier, un agente de IA o cualquier flujo que arme el comprobante sin que una persona lo mire: de dónde sale la condición, qué pasa si falta, y que no se «adivine» un código | El flujo factura mal en silencio o no puede facturar |
+Al 4 de diciembre de 2026 no encontramos un comunicado oficial público *nuevo* de Tango, [Xubio, Colppy, Contabilium, Alegra](/blog/conectar-xubio-colppy-contabilium-alegra-con-whatsapp-e-ia), Mercado Pago o Tiendanube sobre este rechazo. No podemos decirte que tu sistema «ya lo manda» o «no lo manda»: pedíselo por escrito. Tango dio un [vivo oficial el 26 de junio de 2025](https://www.youtube.com/watch?v=Zge1e2FHDFE) sobre la RG 5616, pero eso no dice cómo está tu instalación.
 
-:::flow
-{ "title": "Qué revisar antes del 1° de diciembre", "steps": [
-  { "title": "1. Listá lo que factura", "text": "Sistema de gestión, facturador aparte, tienda, punto de venta, flujos automáticos o un agente." },
-  { "title": "2. Preguntale al proveedor", "text": "Si la versión en uso ya manda la condición frente al IVA del cliente en cada pedido de autorización a ARCA." },
-  { "title": "3. Completá el maestro", "text": "Cada cliente tiene condición cargada y vigente, también los consumidores finales y quienes cambiaron de régimen." },
-  { "title": "4. Revisá las automatizaciones", "text": "Tienda, CRM o un flujo que emite solo: de dónde sale la condición y qué pasa si falta." },
-  { "title": "5. Probá en homologación", "text": "Emití comprobantes de prueba de cada tipo, con clientes de distintas condiciones, y anotá el código completo si algo se rechaza." }
-] }
-:::
+**El maestro de clientes.** Completá las fichas vacías, revisá códigos que no estén en la tabla y no dejes clientes de e-commerce o de mostrador sin condición. Qué código le corresponde a un caso dudoso (no categorizado, no alcanzado, cliente del exterior) lo define tu contador.
 
-### El sistema o la integración
+**Las automatizaciones que facturan solas.** Si un checkout, un CRM o un escenario de n8n o Zapier da de alta el cliente y [dispara la factura](/blog/automatiza-tu-negocio-con-ia), hay que mapear la condición (o pedírsela al comprador cuando corresponde) y frenar el envío a ARCA si falta, en lugar de rellenar con un 5 «por las dudas». Un [agente de IA](/blog/agentes-de-ia-para-pymes-como-implementarlos) que emita comprobantes entra en la misma regla: puede armar el pedido, no inventar la condición. Lo dudoso lo ve una persona: [qué puede hacer solo un agente y qué aprueba una persona](/blog/que-puede-hacer-solo-un-agente-de-ia-y-que-aprueba-una-persona).
 
-Preguntale por escrito a tu proveedor si la versión que usás ya manda el campo en cada pedido de CAE o CAEA, desde qué versión y si lo probaron en el [entorno de homologación de ARCA](https://www.afip.gob.ar/fe/ayuda/homologacion_externa.asp). Si el sistema es a medida o un conector propio, revisá el armado del pedido: es el lugar donde más suele faltar el dato. No alcanza un valor que solo se imprime en el PDF.
-
-Al 23 de noviembre de 2026 no encontramos un comunicado oficial público de Tango, [Xubio, Colppy, Contabilium, Alegra](/blog/conectar-xubio-colppy-contabilium-alegra-con-whatsapp-e-ia), Mercado Pago o Tiendanube sobre este rechazo del 1/12. No podemos decirte que tu sistema «ya lo manda» o que «no lo manda»: pedíselo por escrito y pedí respuesta antes de esa fecha. Como antecedente, no como garantía del estado de tu instalación, Tango Software dedicó un [vivo oficial el 26 de junio de 2025](https://www.youtube.com/watch?v=Zge1e2FHDFE) a la implementación de la RG 5616.
-
-### El maestro de clientes
-
-Completá las fichas vacías, revisá códigos que no estén en la tabla y no dejes clientes de e-commerce o de mostrador como «sin condición». Si un cliente cambió de régimen en el año, la ficha tiene que estar actualizada. Qué código le corresponde a un caso dudoso (sujeto no categorizado, no alcanzado, cliente del exterior) lo define tu contador: no lo resuelve este post ni un flujo automático.
-
-### Las automatizaciones que facturan solas
-
-Si un checkout, un CRM o un escenario de n8n o Zapier da de alta el cliente y [dispara la factura](/blog/automatiza-tu-negocio-con-ia), hay que mapear la condición (o pedírsela al comprador cuando corresponde) y frenar el envío a ARCA si el dato falta, en lugar de rellenar con un 5 «por las dudas». Un [agente de IA](/blog/agentes-de-ia-para-pymes-como-implementarlos) que emita o desarme comprobantes entra en la misma regla: puede armar el pedido, no inventar la condición ni mandar a autorizar un comprobante sin ese campo. Lo dudoso lo ve una persona.
-
-Antes del 1/12, emití en homologación comprobantes de prueba de cada tipo que usen (factura, nota de crédito, nota de débito) con clientes de distintas condiciones. Si algo se rechaza, anotá el código completo. El 1/12, no reemitas a ciegas: se puede duplicar un comprobante.
+Si facturás desde un sistema a medida, un conector o un [flujo automático](/automatizacion-e-integracion) y no sabés si el campo viaja en el pedido, o ya ves rechazos, en Nimbo podemos revisar esa integración, el maestro y las [automatizaciones](/automatizaciones) que emiten solas, y dejar armado un control para lo que no tiene que salir sin una persona. Si es un desarrollo propio, también está [software a medida](/software-a-medida).
 
 ## Qué pedirle al proveedor y al contador
 
-**Al proveedor del sistema o a quien mantiene la integración** (por escrito, y con respuesta antes del 1/12):
+**Al proveedor del sistema o a quien mantiene la integración** (por escrito):
 
-1. ¿La versión que estamos usando ya envía la condición frente al IVA del cliente en cada pedido de CAE o CAEA?
-2. ¿Desde qué versión, y lo probaron en el entorno de homologación de ARCA?
-3. ¿Cubre facturas, notas de crédito y notas de débito, de las clases que emitimos (A, B, C, M u otras)?
-4. ¿Qué hace el sistema si la ficha del cliente no tiene condición o tiene un código que ARCA no acepta para esa clase? ¿Frena o manda igual?
-5. ¿Se puede probar en homologación, con un caso de cada condición?
-6. Si facturamos también desde la tienda, el CRM u otro flujo, ¿esos caminos usan la misma integración o hay otro pedido al web service que hay que revisar?
+1. ¿La versión que usamos envía la condición frente al IVA del cliente en cada pedido de CAE o CAEA, y desde qué versión?
+2. ¿Cubre facturas, notas de crédito y de débito? ¿Qué hace si la ficha no tiene condición o tiene un código que ARCA no acepta para esa clase: frena o manda igual?
+3. Si facturamos también desde la tienda u otro flujo, ¿usan la misma integración?
 
-**Al contador o al estudio:**
-
-1. Revisar el maestro: condición frente al IVA de cada cliente, incluidos consumidores finales y los que cambiaron de régimen en el año.
-2. Definir qué código corresponde en los casos dudosos (sujeto no categorizado, no alcanzado, cliente del exterior, etc.): eso no lo resuelve el post ni un flujo automático.
-3. Confirmar la clase de comprobante (A, B o C) que se está emitiendo a cada tipo de cliente, para no chocar con la tabla oficial (error 10243).
-
-**En la empresa, esta semana:** listar todo lo que factura (sistema de gestión, facturador aparte, tienda, punto de venta, flujos automáticos, un agente); completar fichas vacías y corregir códigos que no estén en la tabla; probar en homologación; y dejar un responsable por si el 1/12 aparece un rechazo.
-
-Si facturás desde un sistema a medida, un conector o un [flujo automático](/automatizacion-e-integracion) y no tenés claro si el campo viaja en el pedido, en Nimbo podemos revisar esa integración, el maestro y las [automatizaciones](/automatizaciones) que emiten solos, y dejar armado un control para lo que no tiene que salir sin una persona. Si el caso es un desarrollo o un conector propio, también se puede ver por el lado de [software a medida](/software-a-medida). Lo vemos en un **[diagnóstico de 20 minutos, sin cargo](/diagnostico)**. Este post no es asesoramiento impositivo: qué código le corresponde a un cliente y qué clase de comprobante emitir lo define tu contador.
+**Al contador o al estudio:** que revise el maestro (incluidos consumidores finales y quienes cambiaron de régimen), que defina los casos dudosos y que confirme la clase de comprobante de cada tipo de cliente, para no chocar con la tabla oficial (error 10243).
 
 ## En resumen
 
-El 1° de diciembre no perdona un campo vacío: si el pedido al web service no lleva la condición frente al IVA del cliente, ARCA no autoriza el comprobante. La obligación viene de la RG 5616/2024; la fecha de rechazo, del manual oficial WSFEv1 v4.8. En muchos casos se puede ajustar la integración y completar el maestro, sin cambiar de sistema. Lo impositivo —qué código le corresponde a cada cliente y qué clase de factura emitir— lo ve tu contador. Para las facturas que te llegan, está la guía de [carga de facturas de proveedores](/blog/cargar-facturas-de-proveedores-con-ia-erp-sircip).
+El 1° de diciembre ya no es un aviso: si el pedido al web service no lleva la condición frente al IVA del cliente, ARCA no autoriza el comprobante, y el rechazo viene con código (10246 en CAE, 826 en CAEA). La obligación viene de la RG 5616/2024; la fecha, del manual WSFEv1 v4.8. Los $10 millones son otra regla y no sacan ese campo. Lo impositivo lo ve tu contador. Para las facturas que te llegan, está la guía de [carga de facturas de proveedores](/blog/cargar-facturas-de-proveedores-con-ia-erp-sircip).
 
-Si querés revisar tu sistema, el maestro y los flujos que facturan solos antes del 1/12, **[agendá un diagnóstico de 20 minutos, sin cargo](/diagnostico)**. Lo vemos con lo que tengas hoy.
+Para revisar tu sistema, el maestro y los flujos que facturan solos, **[agendá un diagnóstico de 20 minutos, sin cargo](/diagnostico)**.
 
 ## Preguntas frecuentes
 
 ### ¿Qué pasa si mi factura no informa la condición frente al IVA del cliente?
 
-Desde el 1° de diciembre de 2026, según el Manual del Desarrollador WSFEv1 versión 4.8 de ARCA, la solicitud de autorización que no informe ese dato se rechaza: no hay CAE y la factura no se emite. El dato tiene que ir en el pedido al web service, en el campo CondicionIVAReceptorId. Tenerlo en la ficha del cliente o impreso en el PDF no alcanza.
+Se rechaza: según el manual WSFEv1 v4.8 de ARCA, no hay CAE y la factura no se emite. El dato tiene que ir en el pedido al web service, en el campo CondicionIVAReceptorId.
 
-### ¿Desde cuándo es obligatorio y de qué norma sale?
+### ¿ARCA rechaza sin código de error? ¿Qué significan el 10246, el 10242 y el 10243?
 
-La obligación de identificar la condición ante el IVA del cliente está en el artículo 2° de la Resolución General 5616/2024, publicada en el Boletín Oficial el 18 de diciembre de 2024, y alcanza a los comprobantes electrónicos emitidos en los términos de la RG 4291. El artículo 5° había fijado el 15 de abril de 2025 como fecha de uso obligatorio de la nueva versión del web service. El manual oficial v4.8 establece que a partir del 1° de diciembre de 2026 el campo es obligatorio y dejan de usarse las observaciones de transición (códigos 10245 y 825).
+No, el rechazo trae código. En CAE, el 10246 indica que no se informó el campo; el 10242, que el valor no es un valor permitido; el 10243, que el valor existe pero no es válido para la clase del comprobante (A, B o C). En CAEA, el campo faltante es el 826. El 10245 y el 825, avisos de transición, quedaron en desuso.
 
-### ¿Qué significa el error 10246, el 10242 o el 10243?
+### ¿Puedo omitir el dato si vendo a un consumidor final por menos de $10 millones?
 
-Son validaciones excluyentes del web service WSFEv1, en la modalidad CAE. El 10246 indica que no se informó el campo CondicionIVAReceptorId. El 10242, que el valor enviado no es un valor permitido (hay que usar un código del método FEParamGetCondicionIvaReceptor). El 10243, que el valor existe pero no es válido para la clase del comprobante (A, B o C). En los tres casos el comprobante no se autoriza. El código 10245 era solo un aviso previo y, en la versión 4.8 del manual, queda en desuso.
+No. Los $10 millones son el importe desde el cual hay que identificar al consumidor final (DNI, CUIL o CDI), según la RG 5700/2025, reiterada en la RG 5866/2026. La condición frente al IVA es otra regla: el campo va en cada solicitud y, para un consumidor final, es el código 5.
 
-### ¿Qué valores acepta el campo CondicionIVAReceptorId?
+### ¿También aplica a monotributistas, facturas C, exportación o controladores?
 
-Los del método oficial FEParamGetCondicionIvaReceptor. El manual v4.8 publica una tabla con los códigos 1, 4, 5, 6, 7, 8, 9, 10, 13, 15 y 16, y no todos combinan con todas las clases (A, B, C o tipo 49). Un valor que existe pero no corresponde a la clase dispara el error 10243. Qué código le corresponde a un cliente y qué clase de comprobante emitir lo confirma tu contador.
-
-### ¿Tengo que cambiar de sistema o alcanza con ajustar la integración?
-
-No necesariamente. En muchos casos alcanza con que el sistema o la integración ya manden el campo, y con tener completa y correcta la condición de cada cliente, también la de los consumidores finales. Confirmáselo por escrito al proveedor y probá en homologación antes del 1/12. Al 23 de noviembre de 2026 no hay un aviso oficial público de los sistemas de gestión más usados sobre este rechazo: no asumas que «ya está».
-
-### ¿También aplica si soy monotributista o si emito facturas C?
-
-Sí, entra en el recorte de la RG 4291 y en la tabla oficial del manual (columna C). No es un requisito solo para responsables inscriptos. El campo va en cada solicitud, también en las facturas C y en las notas de crédito y de débito de ese régimen.
-
-### ¿Aplica a facturas de exportación o a controladores fiscales?
-
-No está confirmado, al 23 de noviembre de 2026, que el mismo campo sea obligatorio en comprobantes de exportación (factura E / WSFEX) ni en controladores fiscales. El artículo 3° de la RG 5616, sobre controladores, habla de moneda extranjera, no de este dato. Si facturás en esos circuitos, consultalo con tu contador.
-
-### ¿Qué le pregunto a mi proveedor y a mi contador?
-
-Al proveedor, por escrito: si la versión en uso ya envía el campo en cada pedido, si lo probaron en homologación, si cubre todas las clases que emitís y qué hace el sistema cuando la ficha está vacía o el código no combina. Al contador: que revise el maestro, que defina los casos dudosos y que confirme la clase de comprobante de cada tipo de cliente. Este post no reemplaza ese criterio.
+A monotributistas y facturas C, sí: entran en el recorte de la RG 4291 y en la tabla oficial (columna C). Para exportación (factura E) y controladores fiscales no está confirmado, al 4 de diciembre de 2026: consultalo con tu contador.
     `.trim(),
   },
   {
@@ -1814,6 +2383,7 @@ Al 23 de noviembre de 2026, según la Disposición 13/2026, el arranque del 1 de
     description:
       'El 72,5% de las pymes encuestadas no tiene pautas para usar IA. Política de una página, qué datos no cargar y cómo pasar a un agente oficial.',
     date: '2026-11-23',
+    updated: '2026-12-04',
     category: 'Inteligencia Artificial',
     readTime: '10 min',
     content: `
@@ -1832,8 +2402,8 @@ En muchas pymes la IA ya entró por abajo: cada uno usa la herramienta que conoc
 | Pymes encuestadas que usan al menos una tecnología de IA | 41,6% | nadIA (CEPE Di Tella, Fundar; relevamiento Fundación Observatorio PyME) |
 | De las que usan IA, las que usan generación de texto y código (tipo ChatGPT) | 77,9% | nadIA |
 | De las que usan IA, en las que las áreas y empleados la adoptan por su cuenta, sin coordinación central | 44,4% | nadIA |
-| Operan sin ninguna pauta ni política sobre el uso de IA | 72,5% | nadIA |
-| Tienen una política formal escrita | 3,3% | nadIA |
+| Operan sin ninguna pauta ni política sobre el uso de IA, de las pymes que ya usan IA | 72,5% | nadIA |
+| Tienen una política formal escrita, de las pymes que ya usan IA | 3,3% | nadIA |
 | Empresas argentinas que incorporaron IA formalmente (2025) | 11,2% | UdeSA |
 | Medianas / pequeñas que la incorporaron formalmente | 16% / 8,5% | UdeSA |
 
@@ -3710,18 +4280,27 @@ En Nimbo diseñamos y optimizamos webs para pymes argentinas pensando desde el p
     slug: 'como-medir-el-roi-de-una-automatizacion',
     title: 'Cómo medir el ROI de una automatización (sin planillas imposibles)',
     description:
-      '¿Vale la pena automatizar? Te mostramos cómo calcular el retorno (ROI) de una automatización en tu pyme, paso a paso y con un ejemplo, para saber si te conviene antes de gastar un peso.',
+      '¿Vale la pena automatizar este proceso? Calculá el ROI en pesos: horas ahorradas, errores evitados, puesta en marcha, abono y APIs, en cuántos meses se paga y cómo medirlo después.',
     date: '2026-07-13',
+    updated: '2026-12-04',
     category: 'Automatización & IA',
-    readTime: '8 min',
+    readTime: '10 min',
     content: `
 ## "Che, ¿y esto se paga solo?"
 
-Es la pregunta que hace todo dueño de pyme antes de automatizar algo. Y está perfecta: nadie quiere gastar plata en una herramienta linda que no mueve la aguja.
+Es la pregunta que hace todo dueño de pyme antes de automatizar algo. Y está perfecta: nadie quiere gastar plata en una herramienta linda que no mueve la aguja. Muchos automatizan por moda, o no lo hacen por miedo: en los dos casos deciden a ojo.
 
-El problema es que muchos automatizan por moda, o directamente no automatizan por miedo a tirar la plata, y en los dos casos deciden a ojo. La buena noticia es que el retorno de una automatización se puede calcular con la matemática de la primaria y en una servilleta.
+*Publicado el 13 de julio de 2026. Actualizado el 3 de diciembre de 2026: abrimos el costo en tres líneas, sumamos los errores evitados y cómo medir después, y corregimos el punto de equilibrio.*
 
-En esta guía te muestro cómo medir el ROI (retorno de la inversión) de una automatización de forma simple, para que decidas con números y no con la intuición.
+**Respuesta corta:** ¿vale la pena automatizar este proceso? Se puede saber antes de contratar. Anotás las horas que te come, lo que vale esa hora, lo que te cuestan los errores y, solo con base real, el ingreso que hoy perdés. Le restás la puesta en marcha, el abono y las APIs. Si no cierra con *tus* números, no la cierra un porcentaje ajeno.
+
+**Puntos clave**
+
+- El costo tiene tres líneas separadas: puesta en marcha (una vez), abono mensual y APIs.
+- El punto de equilibrio se calcula con el beneficio neto, después de restar abono y APIs.
+- Después se mide contra la línea de base: encenderla no prueba que ahorra.
+
+¿Querés armar esta cuenta con tu proceso y tus horas? Lo miramos juntos en un **[diagnóstico de 20 minutos, sin cargo](/diagnostico)**.
 
 ---
 
@@ -3731,86 +4310,123 @@ ROI es cuánto te devuelve cada peso que ponés. La fórmula de toda la vida es:
 
 **ROI = (lo que ganás o ahorrás − lo que te costó) ÷ lo que te costó**
 
-Si te da 1, significa que por cada peso que pusiste, recuperaste ese peso y ganaste uno más (100% de retorno). Si te da 2, ganaste dos por cada uno. Si te da negativo, estás perdiendo.
+Si te da 1, por cada peso que pusiste recuperaste ese peso y ganaste uno más (100% de retorno). Si te da 2, ganaste dos por cada uno. Si te da negativo, estás perdiendo. Algunas guías, como la de [Signos sobre ROI en marketing](https://signos.agency/post/que-es-el-roi), multiplican por 100 y lo muestran como porcentaje: es la misma matemática en otro formato.
 
-Con las automatizaciones hay una ventaja: el costo suele ser fijo y mensual, mientras que el beneficio se repite mes a mes. Por eso una automatización que "empata" el primer mes, del segundo en adelante es casi todo ganancia.
+En una automatización, parte del costo se paga una vez y parte se repite todos los meses. Por eso, cuando des un ROI, decí sobre qué período.
 
 ---
 
-## Los 4 números que necesitás
+## El caso de negocio, antes de contratar: qué números anotar
 
-No hace falta un sistema contable. Con estos cuatro datos te alcanza:
+¿Se arma esta cuenta antes de aprobar un proyecto? No siempre. Según la cobertura de [Infobae del 29/10/2026](https://www.infobae.com/economia/2026/10/29/segun-un-estudio-privado-la-inteligencia-artificial-podria-aportar-usd-17700-millones-a-la-economia-argentina-hacia-2030/) y la [republicación de UdeSA](https://www.udesa.edu.ar/noticias/la-ia-podria-aportar-usd-17700-millones-la-economia-argentina-hacia-2030), el estudio de la Universidad de San Andrés estima que el 34,7% de las aproximadamente 4.000 **grandes** empresas del país adoptó alguna aplicación de IA. En entrevistas con ejecutivos de **30 compañías**, el 42,5% dijo tener una estrategia de IA estructurada y comunicada, pero apenas el 17,6% exige un caso de negocio con retorno financiero para aprobar proyectos. En las **pymes**, la adopción se estima en 16% entre las medianas y 8,5% entre las pequeñas.
+
+Ojo: el 34,7% es de grandes empresas y el 17,6% sale de esa muestra de 30, no de las 4.000. Ninguno mide si una automatización se paga: solo muestran que pedir la cuenta antes de aprobar no es lo habitual.
 
 :::flow
-{ "title": "Los datos para calcular tu retorno", "steps": [
-  { "title": "El costo de la automatización", "text": "Lo que pagás por armarla y mantenerla. Puede ser un plan mensual, un desarrollo a medida, o las dos cosas." },
-  { "title": "El tiempo que te ahorra", "text": "Cuántas horas por semana dejás de hacer esa tarea vos o tu equipo. Cronometralo una semana, no lo estimes de memoria." },
-  { "title": "Cuánto vale esa hora", "text": "El costo por hora de quien hoy hace la tarea. Si sos vos, usá lo que cobrás tu hora de trabajo productivo." },
-  { "title": "El ingreso extra que genera", "text": "Ventas que antes se perdían: consultas sin responder, turnos que nadie confirmaba, clientes que no volvían." }
+{ "title": "Los cuatro números de siempre", "steps": [
+  { "title": "El costo de la automatización", "text": "Ya no es un casillero: puesta en marcha, abono mensual y APIs." },
+  { "title": "El tiempo que te ahorra", "text": "Horas por semana que dejás de hacer esa tarea. Cronometralo." },
+  { "title": "Cuánto vale esa hora", "text": "El costo por hora de quien hoy hace la tarea." },
+  { "title": "El ingreso extra que genera", "text": "Ventas que antes se perdían. Solo con una base real." }
 ] }
 :::
 
-Los primeros tres miden el **ahorro**. El cuarto mide el **ingreso extra**, y suele ser el más grande, aunque también el más difícil de estimar. Empezá midiendo solo el ahorro de tiempo: si con eso ya se justifica, el ingreso extra es todo yapa.
+Los cuatro números quedan en una cuenta más completa: sumamos los errores evitados y abrimos el costo en tres.
+
+### Del lado del beneficio: horas, errores e ingreso extra
+
+- **Horas ahorradas.** Cronometrá una semana, pasala a mes (× 4,3) y multiplicá por lo que vale la hora. [Signos muestra un ejemplo de horas liberadas](https://signos.agency/post/automatizacion-de-procesos-con-ia); usá tus horas.
+- **Errores evitados.** Facturas mal hechas, pedidos con precio o stock equivocado, transferencias que hay que deshacer. Anotá cuántos hay en un mes típico y qué cuesta corregir uno. Sin historial, va en cero: es más honesto que inventar un ahorro. Lo que mueve plata o stock no se deja solo: mirá [qué puede hacer solo un agente y qué aprueba una persona](/blog/que-puede-hacer-solo-un-agente-de-ia-y-que-aprueba-una-persona).
+- **Ingreso extra.** Solo con base: consultas sin responder por la tasa de cierre que ya tenés por el ticket, no una tasa soñada. Sin base, empezá solo con el ahorro de tiempo.
+
+**Beneficio bruto mensual = (horas por mes × valor de la hora) + errores evitados + ingreso extra**
+
+### Del lado del costo: puesta en marcha, abono y APIs
+
+- **Puesta en marcha.** Lo que se paga una vez para armarla. No se suma a cada mes: se compara contra lo que ahorrás.
+- **Abono.** Lo que se paga todos los meses.
+- **APIs y licencias.** Mensajes de WhatsApp, consumo de modelos de IA (tokens) y otras suscripciones. Si la cotización las deja afuera del abono, van aparte. Sobre los mensajes: [WhatsApp Business API, cuánto le cuesta ahora a tu pyme](/blog/whatsapp-business-api-precio-2026-ventana-24-horas-agente-ia).
+
+Pedile a quien te cotiza que separe las tres líneas: con un «todo incluido» opaco no se puede hacer esta cuenta. Qué más pedir por escrito: [¿A quién contratar para automatizar tu pyme en Argentina?](/blog/a-quien-contratar-para-automatizar-tu-pyme-argentina).
+
+**Beneficio neto mensual = beneficio bruto mensual − (abono + APIs)**
 
 ---
 
-## Un ejemplo, paso a paso
+## Un ejemplo, paso a paso (números ilustrativos)
 
-Veamos un caso ilustrativo (números de ejemplo, para que veas la mecánica; poné los tuyos). Una pyme automatiza la respuesta a consultas frecuentes por WhatsApp:
+Un caso ilustrativo, con números de ejemplo: no es un cliente de Nimbo, ni un promedio del mercado, ni una tarifa vigente. Poné los tuyos. Una pyme automatiza la respuesta a consultas frecuentes por WhatsApp:
 
-| Concepto | Valor mensual |
+| Concepto | Valor |
 | --- | --- |
-| Costo de la automatización | $80.000 |
+| Puesta en marcha (una sola vez) | $240.000 |
+| Costo mensual (abono + APIs, que en tu cotización van por separado) | $80.000 |
 | Horas ahorradas por semana | 8 hs |
-| Horas ahorradas por mes (x4,3) | 34 hs |
+| Horas ahorradas por mes (× 4,3) | 34,4 hs |
 | Valor de la hora | $6.000 |
-| Ahorro por tiempo (34 × $6.000) | $206.000 |
+| Ahorro por tiempo (34,4 × $6.000 = $206.400, redondeado) | $206.000 |
+| Errores evitados (sin historial, en cero) | $0 |
 | Ingreso extra por consultas respondidas a tiempo | $120.000 |
+| Beneficio bruto mensual | $326.000 |
+| Beneficio neto mensual ($326.000 − $80.000) | $246.000 |
 
-Con esos números:
+- **ROI mensual** (sin la puesta en marcha): (326.000 − 80.000) ÷ 80.000 = **3,075**. Por cada peso que se paga por mes, la pyme recupera ese peso y **gana tres más**.
+- **ROI del primer año** (con la puesta en marcha): costo = $240.000 + 12 × $80.000 = $1.200.000; beneficio = 12 × $326.000 = $3.912.000. ROI = (3.912.000 − 1.200.000) ÷ 1.200.000 = **2,26**.
 
-- **Beneficio total:** $206.000 + $120.000 = **$326.000 por mes**
-- **Costo:** $80.000 por mes
-- **ROI = (326.000 − 80.000) ÷ 80.000 = 3,07**
-
-Un ROI de 3 quiere decir que por cada peso invertido, la pyme recupera ese peso y **gana tres más**. Y ojo: si sacás el ingreso extra y mirás solo el ahorro de tiempo, el ROI sigue siendo positivo (más de 1,5). O sea, se justifica aunque no vendas ni un peso de más.
+Si sacás el ingreso extra y mirás solo el ahorro de tiempo, el ROI mensual da 1,575 y el del primer año 1,06: acá se justifica aunque no vendas un peso de más. En tu caso depende de tus números.
 
 ---
 
 ## El número que casi nadie mira: el punto de equilibrio
 
-Más útil todavía que el ROI es el **punto de equilibrio**: en cuánto tiempo la automatización se paga sola.
+Más útil que el ROI es el **punto de equilibrio**: en cuántos meses se paga la puesta en marcha.
 
-Es una cuenta sola: costo total inicial dividido por el beneficio mensual. Si armar una automatización te costó $240.000 una vez y te deja $326.000 por mes, se paga sola en menos de un mes. De ahí en adelante, es ganancia neta que se repite sin que hagas nada.
+**Meses para pagarla = puesta en marcha ÷ beneficio neto mensual**
 
-Este es el número que conviene tener a mano cuando dudás si vale la pena: no "cuánto cuesta", sino **en cuántas semanas se paga solo**.
+En el ejemplo: $240.000 ÷ $246.000 = 0,98, menos de un mes. Solo con el ahorro de tiempo, el neto es $126.000 y $240.000 ÷ $126.000 = 1,9: poco menos de dos meses. Son números de ejemplo, no una promesa de plazo.
+
+Una aclaración sobre la versión de julio: ahí dividíamos por el beneficio bruto ($326.000), sin descontar abono y APIs. El número de abajo tiene que ser el **neto**. Acá la conclusión no cambia, pero en otros casos pesa. Si el neto da cero o negativo, no se paga sola: revisá el proceso o no contrates.
+
+---
+
+## Cómo medirlo después (no alcanza con prenderlo)
+
+La cuenta de antes es una estimación. Para saber si ahorra, medí después:
+
+1. **Fijá la línea de base antes de prender nada.** Una semana o un mes de horas, errores, consultas sin responder y tiempo de respuesta.
+2. **Dejá pasar unas semanas de ajuste.** No midas el día uno.
+3. **Volvé a medir con el mismo método** y recalculá con lo real, incluido lo que pagaste de abono y APIs. Si el neto cierra, seguís; si no, ajustás o cortás.
+
+No cuenta como prueba haberla «implementado», una sensación o un porcentaje de otra nota. Cuando la cuenta cierra, el cómo se arma está en [agentes de IA para pymes: qué hacen y cómo implementarlos](/blog/agentes-de-ia-para-pymes-como-implementarlos).
 
 ---
 
 ## El costo invisible: lo que perdés por NO automatizar
 
-Cuando calculás el retorno, es fácil ver el costo de automatizar. Lo difícil es ver el costo de **no** hacerlo, porque no aparece en ninguna factura. Pero está, y suele ser más caro:
+El costo de automatizar se ve. El de **no** hacerlo no aparece en ninguna factura, pero está:
 
-- Las consultas que llegan a la noche o el finde y nadie responde hasta el lunes (para entonces el cliente ya compró en otro lado).
-- Los turnos que se pisan o quedan libres porque nadie confirmó.
-- Los clientes que no volvieron porque nadie les hizo seguimiento.
-- Tus horas —o las de tu equipo— gastadas en tareas repetitivas en vez de en vender o mejorar el negocio.
+- Consultas que llegan a la noche o el finde y nadie responde hasta el lunes.
+- Turnos que se pisan o quedan libres porque nadie confirmó.
+- Clientes que no volvieron porque nadie les hizo seguimiento.
+- Tus horas en tareas repetitivas en vez de vender.
 
-Eso es lo que se llama costo de oportunidad, y aunque no lo veas en el banco, te lo está sacando igual. Cuando lo sumás al cálculo, el retorno de automatizar casi siempre crece.
+Sumalo solo si lo apoyás en datos, como las consultas que hoy no se responden, no en una cifra que te imaginás.
 
 ---
 
 ## Errores comunes al medir el retorno
 
-Para que tu cálculo no te mienta, evitá estas trampas:
+Hay notas con casos y cifras en dólares: no usan tus horas ni tu cotización. Evitá estas trampas:
 
 | Error | Por qué te confunde |
 | --- | --- |
-| Mirar solo el costo, no el beneficio | La automatización parece "un gasto" cuando en realidad es una inversión que se repite. |
-| Estimar las horas de memoria | Casi siempre subestimás cuánto tiempo te come una tarea. Cronometrala una semana. |
-| Esperar resultados el día uno | Una automatización necesita un par de semanas de ajuste antes de rendir a full. |
-| Olvidar el ingreso extra | El ahorro de tiempo es solo la mitad; las ventas rescatadas suelen ser la otra mitad. |
-| Automatizar algo que casi no usás | Un proceso que pasa dos veces por mes no mueve la aguja, por más lindo que quede. |
+| Mirar solo el costo, no el beneficio | Parece «un gasto» cuando es una inversión que se repite. |
+| Estimar las horas de memoria | Casi siempre subestimás cuánto tiempo te come una tarea. |
+| Esperar resultados el día uno | Necesita un par de semanas de ajuste. |
+| Olvidar el ingreso extra, o inventarlo | Con base real, dejarlo afuera subestima el retorno. Sin base, dejalo en cero. |
+| Automatizar algo que casi no usás | Si pasa dos veces por mes, no mueve la aguja. |
+| Dejar afuera abono y APIs | El punto de equilibrio te da demasiado optimista. Usá el neto. |
+| Copiar el «ROI típico» de otra nota o proveedor | Un porcentaje sin método no es tu caso. |
 
 ---
 
@@ -3818,21 +4434,67 @@ Para que tu cálculo no te mienta, evitá estas trampas:
 
 La forma más segura de tener un buen ROI es no jugarte todo de una:
 
-1. **Elegí la tarea que más tiempo te come.** Suele ser responder consultas o coordinar turnos. Ahí el retorno aparece rápido.
-2. **Medí una semana antes de automatizar.** Anotá horas reales y consultas perdidas. Ese es tu punto de partida.
-3. **Automatizá esa sola tarea y medí de nuevo.** Compará contra el punto de partida. Si el número cierra, escalás a la siguiente.
+1. **Elegí la tarea que más tiempo te come.**
+2. **Medí una semana antes de automatizar.** Es tu punto de partida.
+3. **Automatizá esa sola tarea y medí de nuevo.** Si el número cierra, escalás.
 
-Este orden lo desarrollamos en la guía de **[cómo automatizar tu negocio con IA](/blog/automatiza-tu-negocio-con-ia)**, que te sirve para elegir por dónde arrancar antes de sacar la calculadora.
+Este orden lo desarrollamos en **[cómo automatizar tu negocio con IA](/blog/automatiza-tu-negocio-con-ia)**.
+
+---
+
+## La cuenta en una página (para copiar a tu planilla)
+
+Copiala a una hoja y completá tus números. Si una línea no tiene base real, dejala en cero.
+
+| Línea | Cómo se calcula |
+| --- | --- |
+| Ahorro por tiempo | Horas de una semana cronometrada × 4,3 × valor de la hora |
+| Errores evitados | Errores de un mes típico × costo de corregir uno (sin historial, cero) |
+| Ingreso extra | Consultas × tasa de cierre actual × ticket (solo con base real) |
+| Beneficio bruto mensual | Ahorro por tiempo + errores evitados + ingreso extra |
+| Puesta en marcha | Pago único, como figura en la cotización |
+| Abono mensual y APIs | Separados, como figuran en la cotización |
+| Beneficio neto mensual | Beneficio bruto − (abono + APIs) |
+| Meses para pagar la puesta en marcha | Puesta en marcha ÷ beneficio neto mensual (si el neto es cero o negativo, no se paga sola) |
+| Línea de base | Las mismas cifras antes de prender, para volver a medir |
+
+---
+
+## Preguntas frecuentes
+
+### ¿Cómo se calcula el ROI de una automatización?
+
+ROI = (lo que ganás o ahorrás − lo que te costó) ÷ lo que te costó. Lo que ganás son las horas ahorradas por su valor, más los errores evitados y, con base real, el ingreso que hoy se pierde. Lo que te costó es la puesta en marcha, el abono y las APIs. Si da 1, recuperaste cada peso y ganaste uno más.
+
+### ¿Vale la pena automatizar este proceso?
+
+Se puede saber antes de firmar. Si el beneficio neto mensual (ahorro e ingreso extra, menos abono y APIs) no alcanza para pagar la puesta en marcha en un plazo que te cierre, no cierra. Un porcentaje «típico» de otra nota no reemplaza tus números.
+
+### ¿En cuánto tiempo se paga una automatización?
+
+En los meses que resulten de dividir la puesta en marcha por el beneficio neto mensual. Si el neto es cero o negativo, no se paga sola. Después, comparás contra la línea de base: encenderla no prueba que ahorra.
+
+### ¿Es lo mismo el ROI que el punto de equilibrio?
+
+No. El ROI dice cuánto devuelve cada peso; el punto de equilibrio, en cuántos meses vuelve la plata de arranque.
+
+### ¿Cómo mido después si de verdad ahorró?
+
+Con las mismas cifras de la línea de base, tras unas semanas de ajuste.
+
+### ¿Puedo usar un «ROI típico» que vi en otra nota?
+
+No. Un porcentaje en dólares y sin método no es tu caso: la cuenta se arma con tus horas y tu cotización.
 
 ---
 
 ## En resumen
 
-Medir el ROI de una automatización no requiere una planilla imposible ni un contador: necesitás cuatro números (costo, horas ahorradas, valor de la hora e ingreso extra) y una división. Con eso sabés si te conviene antes de gastar un peso, y sobre todo, en cuántas semanas se paga sola.
+Medir el ROI de una automatización no requiere una planilla imposible ni un contador: necesitás las horas y lo que valen, los errores evitados, el ingreso extra solo con base y el costo en tres líneas. Con eso sabés si te conviene y en cuántos meses se paga. Después lo comprobás.
 
-En Nimbo automatizamos negocios argentinos con IA a medida y te ayudamos a hacer justamente este cálculo para tu caso, con tus números reales, antes de arrancar. Sin humo y sin comprometerte a nada.
+En Nimbo automatizamos procesos de pymes argentinas con IA a medida: mirá [Automatización e integración](/automatizacion-e-integracion). Si querés armar esta cuenta con tu proceso y tus horas, lo vemos juntos, sin cargo: **[agendá un diagnóstico de 20 minutos](/diagnostico)**.
 
-**[Escribinos y calculamos juntos el retorno de automatizar tu negocio](https://wa.me/5491124036836?text=Hola,%20quiero%20saber%20si%20me%20conviene%20automatizar%20mi%20negocio)** — te decimos con números si te conviene.
+*Fuentes: Infobae (Mariano Zalazar, 29/10/2026) y su republicación en UdeSA; los porcentajes se citan de esa nota, no del informe completo. Los números del ejemplo son ilustrativos. Información verificada el 3 de diciembre de 2026.*
     `.trim(),
   },
   {
