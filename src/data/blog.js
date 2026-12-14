@@ -1,5 +1,3067 @@
 export const posts = [
   {
+    slug: 'varios-agentes-de-ia-en-la-empresa',
+    title: 'Tenés un bot en WhatsApp, el agente de Tiendanube y el del CRM: cómo evitar que tus agentes de IA se contradigan',
+    description:
+      'Si tu bot de WhatsApp, el agente de la tienda y el CRM dan respuestas distintas al cliente, suele ser un problema de datos. Cuatro acuerdos para ordenarlo.',
+    date: '2026-12-14',
+    category: 'Automatización & IA',
+    readTime: '10 min',
+    content: `
+## Respuesta corta
+
+Tus agentes de IA se contradicen casi siempre porque cada uno lee su propia copia de los precios, el stock, las promociones o las políticas, cargada en otro momento. Se ordena con cuatro acuerdos: una sola fuente de verdad por dato, un historial del cliente compartido, una sola regla para pasar a una persona y un registro único de qué respondió cada agente.
+
+**Puntos clave**
+
+- El problema suele estar en los datos que leyó cada agente, no en la IA.
+- Cada dato se corrige en un solo lugar y todos lo leen de ahí.
+- Si el cliente ya habló con otro bot o con un vendedor, el siguiente tiene que verlo.
+- Los mismos casos pasan a una persona en todos los canales.
+- Sin un registro común no se sabe por qué dos respuestas no coinciden.
+
+¿Querés saber qué agentes tenés y de dónde lee cada uno? Lo revisamos en un **[diagnóstico de 20 minutos, sin cargo](/diagnostico)**.
+
+*Información verificada el 14 de diciembre de 2026.*
+
+## Por qué una pyme termina con varios agentes (y por qué se contradicen)
+
+Muchas veces nadie planifica tener varios. Primero un bot en WhatsApp, después la tienda online suma su asistente, más tarde el CRM trae respuestas automáticas y, además, hay vendedores que contestan a mano. Cada pieza se configuró por separado, con su propia copia de precios, promociones y políticas.
+
+[Implementa](https://implementahq.com/es-es/blog/dos-agentes-un-cliente-cuando-se-contradicen) (España, 26 de octubre de 2026) plantea que, cuando dos agentes se contradicen, el fallo casi nunca es del modelo: cada uno leyó una verdad distinta y nadie era dueño de la decisión.
+
+Ariel Jadzinsky, de Paradigma, lo plantea en [iProfesional](https://www.iprofesional.com/management/471643-las-empresas-ya-incorporaron-agentes-de-ia-ahora-el-desafio-es-que-trabajen-juntos) (10 de diciembre de 2026), pensando en empresas grandes: la pregunta ya no es solo qué puede hacer cada agente sino cómo lograr que trabajen como parte de una misma organización. Aclara que, aunque los agentes de distintos proveedores puedan comunicarse, eso no significa que compartan criterios. Para una pyme, eso se traduce en ponerse de acuerdo en los datos.
+
+### Qué es el agente de Meta y qué es Chat Nube
+
+**Meta Business Agent** es el agente de IA de Meta para WhatsApp. Según [su página](https://whatsappbusiness.com/es-la/products/business-app-ai-agent/), aprende de tus chats anteriores, tu página de Facebook y tu sitio web, y podés subirle catálogos o listas de precios. La [ayuda de WhatsApp](https://faq.whatsapp.com/1153795669452207/?cms_platform=web&locale=es_LA) dice que solo está disponible en algunos países para empresas seleccionadas, sin lista de países: no podemos decirte si lo tenés en Argentina.
+
+**Chat Nube** es la IA de Tiendanube para WhatsApp e Instagram. Según [Tiendanube](https://www.tiendanube.com/soluciones/chat-nube), responde sobre productos, precios, variantes, disponibilidad y estado del pedido con información del catálogo y del panel administrador de la tienda. La [ayuda](https://ayuda.tiendanube.com/es_ES/activar-chat-nube/que-es-chat-nube) agrega que se lo entrena con información de tu negocio y que definís cuándo deriva a una persona. Lo documentado es que lee los datos de la tienda; no verificamos si lee el sistema de gestión, Mercado Libre o el CRM.
+
+## Señales de que tus agentes se contradicen
+
+Una guía general, no un diagnóstico de tu caso.
+
+| Síntoma | Causa probable | Arreglo |
+| --- | --- | --- |
+| El bot de WhatsApp da un precio y el vendedor otro | El bot usa una lista cargada a mano | Corregir el precio en un solo lugar y que el bot lo consulte ahí |
+| El asistente de la tienda dice que hay stock y en el local no hay | El stock no está sincronizado con el sistema ni con otros canales | Una sola fuente de stock y sincronización entre canales |
+| Un agente ofrece una promo que otro dice que terminó | La promo quedó en la base de conocimientos de un bot | Un solo documento vigente de promociones, con fecha |
+| El cliente cuenta su problema por Instagram y el bot de WhatsApp le pide todo de nuevo | Cada canal guarda su historial | Historial compartido entre canales, bots y personas |
+| Un bot deriva un reclamo y otro lo resuelve solo | Cada agente tiene su propia regla de derivación | Una sola regla para todos los canales |
+| Dos respuestas distintas y nadie sabe cuál dio cada uno | No hay registro común | Registro único: quién respondió, qué, con qué dato |
+| El cliente recibe dos respuestas seguidas a la misma consulta | Contestan a la vez dos automatismos, o una persona y un bot | Definir quién responde en cada canal y cuándo |
+
+Tres ejemplos armados, no conversaciones reales. Un precio que depende de con quién hablás:
+
+> Cliente al bot de WhatsApp: «¿Cuánto sale la caja x12?». Bot: «$[precio de lista]». El mismo cliente le hace la misma pregunta al vendedor por Instagram y recibe: «$[precio mayorista]».
+
+Una promo vencida:
+
+> Asistente de la tienda: «Tenés un descuento si pagás por transferencia». Otro bot de WhatsApp: «No hay descuentos vigentes».
+
+Un historial perdido:
+
+> El cliente reclamó un faltante con un vendedor. Al día siguiente, el bot le pregunta: «¿Te ayudo a armar otro pedido?», sin mencionar el reclamo.
+
+## Acuerdo 1: una sola fuente de verdad por dato
+
+Una fuente de verdad es el lugar donde se corrige un dato, como el precio o el stock. Los demás leen de ahí en vez de guardar su propia copia. Es la idea que explicamos para el stock en [cómo sincronizar Tiendanube y Mercado Libre con tu sistema de gestión](/blog/sincronizar-stock-tiendanube-mercado-libre-sistema-de-gestion), extendida a todo lo que un agente puede decir.
+
+| Dato | Fuente habitual en una pyme | Qué evitar |
+| --- | --- | --- |
+| Precio de lista | Lista del sistema de gestión o de la tienda, según dónde se cargue | Precios copiados en cada bot |
+| Precio por cliente (mayoristas, cuentas corrientes) | Sistema de gestión, con listas por cliente | Dar a un mayorista el precio minorista sin aclararlo |
+| Stock | Sistema de gestión o la fuente elegida para sincronizar canales | Corregirlo a mano en dos lugares |
+| Estado del pedido o envío | Tienda online o sistema donde se registra el despacho | Respuestas genéricas sin mirar el estado real |
+| Promociones | Un documento vigente, con fecha de inicio y fin | Promos viejas en las bases de conocimiento |
+| Cambios, devoluciones y políticas | Un documento único aprobado por el negocio | Dos versiones de la política en dos bots |
+| Lo que se le prometió al cliente | Historial del cliente (CRM o registro compartido) | Promesas que quedan solo en un chat |
+
+Todos los agentes y las personas leen de esas fuentes. Cada pyme define su fuente según dónde corrige cada dato; la tabla no dice que una herramienta se conecte con otra.
+
+Para precio y stock, lo ideal es que el agente los consulte en el sistema y no los recuerde de un texto cargado a mano; donde no se pueda, esa copia necesita fecha y un responsable. Para promociones y políticas, [Global Agenttic](https://globalagenttic.com/blog/asistentes-ia-fuentes-contradictorias/) (30 de octubre de 2026) sugiere definir qué fuente tiene autoridad: quién es su dueño, desde cuándo rige y a quién aplica.
+
+## Acuerdo 2: un historial del cliente compartido
+
+Si el cliente escribió por Instagram y después por WhatsApp, o habló con un vendedor, el agente que lo atiende ahora tiene que saberlo. Si no, le pide todo de nuevo o contradice lo que ya se le dijo. Cognition, la empresa detrás de Devin, plantea que las decisiones que chocan dan malos resultados cuando cada agente trabaja con contexto aislado ([Don't Build Multi-Agents](https://cognition.com/blog/dont-build-multi-agents), junio de 2025). La idea es la misma: compartir el contexto.
+
+Conviene que todos vean lo que se le prometió (precio, descuento, plazo), el estado de su pedido y si tiene un reclamo abierto. Un CRM de WhatsApp puede ser ese lugar: según [CRM de WhatsApp o agente conectado a tu sistema](/blog/crm-whatsapp-kommo-bitrix24-o-agente-ia), aporta bandeja compartida, historial y asignación. Qué bot puede leer ese historial es otra cosa: chequealo en cada herramienta antes de darlo por hecho.
+
+## Acuerdo 3: una sola regla para pasar a una persona
+
+Cada herramienta deriva a su manera. Chat Nube te deja definir los casos en que pasa la conversación a una persona. Meta Business Agent, según sus páginas oficiales, te avisa cuando hace falta tu atención y te deja elegir en qué chats responde. Si cada una se configura por su lado, los mismos casos se tratan distinto.
+
+La regla la define el negocio, una vez, y se carga igual en todos los canales. Para arrancar: el cliente pide una persona, reclamos, cambios y devoluciones, descuentos fuera de lo autorizado, dos fuentes que no coinciden y lo que el agente no sabe. Para decidir qué hace solo un agente y qué aprueba una persona, mirá [qué puede hacer solo un agente de IA y qué aprueba una persona](/blog/que-puede-hacer-solo-un-agente-de-ia-y-que-aprueba-una-persona).
+
+Definí también quién responde en cada canal: si una persona toma el chat, el agente tiene que dejar de contestar. No verificamos si dos agentes de distintos proveedores pueden estar activos a la vez en el mismo número de WhatsApp: preguntale a cada uno.
+
+### Si el cliente ya recibió dos respuestas distintas
+
+Según Implementa, una persona lo contacta con las dos versiones a la vista y le confirma cuál vale. Después se corrige el origen: arreglar una conversación no sirve si la causa sigue ahí. Global Agenttic recomienda anotar la pregunta original, las fuentes consultadas y la diferencia.
+
+## Acuerdo 4: un registro único de qué respondió cada agente
+
+Sin registro común, nadie puede reconstruir por qué dos respuestas no coinciden. Conviene guardar fecha y hora, canal, quién respondió (agente o persona), pregunta y respuesta, el dato consultado y de qué sistema salió, y si la conversación pasó a una persona.
+
+[TIC System](https://ticsystem.co/blog/que-hacer-si-dos-agentes-de-ia-toman-decisiones-distintas) (Colombia, 6 de octubre de 2026) recomienda, antes de comparar respuestas, comparar qué recibió cada agente: datos, fecha y hora de la consulta, permisos, fuentes e instrucciones. [ENTA](https://entaconsulting.com/blog/sin-categoria/de-automatizar-tareas-a-orquestar-procesos-adaptativos/) (6 de noviembre de 2026) pide poder reconstruir quién intervino, con qué información y qué decidió. Y [PIMETIC](https://pimetic.com/blog/varios-agentes-ia-coordinacion-micropyme) (España, 24 de noviembre de 2026) cuenta que con varios agentes los fallos se mudan a la frontera entre ellos y se arreglan con estado compartido, no con mejores instrucciones.
+
+En una pyme puede ser una planilla o el propio CRM, mientras sea uno solo y alguien lo revise.
+
+### ¿Hace falta un agente supervisor?
+
+No necesariamente. Según Implementa, un supervisor sirve para detectar que dos respuestas no cuadran, pero decidir cuál vale es una decisión del negocio: la toma una regla escrita o una persona. Si lee las mismas copias desactualizadas, es una voz más.
+
+## ¿Conviene tener un solo agente en vez de varios?
+
+A veces sí. La guía de [OpenAI sobre orquestación](https://developers.openai.com/api/docs/guides/agents/orchestration), escrita para quienes construyen agentes, dice que conviene empezar con uno siempre que se pueda y sumar especialistas solo si mejoran algo concreto: dividir demasiado pronto crea más instrucciones y más puntos de aprobación.
+
+Para una pyme: antes de sumar otro agente, revisá si uno de los que ya tenés puede cubrir esa tarea leyendo la misma fuente. Si dudás entre el agente de Meta y uno conectado a tu sistema, mirá [agente de IA de Meta o uno conectado a tu sistema](/blog/agente-de-ia-de-meta-whatsapp-vs-agente-integrado).
+
+## Qué ya explican otros
+
+El tema ya tiene buenas notas en español: **Paradigma**, **ENTA**, **Implementa**, **TIC System** (también sobre la [automatización desordenada en pymes](https://ticsystem.co/blog/evita-la-automatizacion-desordenada-con-ia-en-tu-pyme)), **PIMETIC**, **Global Agenttic** y [Agentiza](https://agentiza.ai/insights/multiagentes-ia-atencion-cliente) (multiagente para atención al cliente), cada uno desde su ángulo. Acá armamos el mapa de una pyme argentina con bot de WhatsApp, asistente de la tienda, agente de Meta y CRM.
+
+## Checklist y resumen
+
+- Listaste los bots, agentes y respuestas automáticas que hablan con tus clientes y los datos que pueden decir.
+- Cada dato tiene un solo lugar donde se corrige, y todos leen de ahí.
+- Sacaste precios, promos y políticas viejas de las bases de cada bot.
+- Agentes y personas ven el mismo historial del cliente.
+- Hay una sola regla escrita para pasar a una persona, y está definido quién responde en cada canal.
+- Hay un registro de qué respondió cada agente, con qué dato y cuándo.
+- Alguien revisa las contradicciones y corrige el origen.
+
+Nimbo arma agentes de WhatsApp e Instagram y automatizaciones que conectan las herramientas de la pyme: más en [agentes de IA](/agentes-de-ia) y [automatización e integración](/automatizacion-e-integracion). Para ver qué agentes tenés y qué ordenar primero, pedí un **[diagnóstico de 20 minutos, sin cargo](/diagnostico)**.
+
+## Preguntas frecuentes
+
+### ¿Por qué mi bot de WhatsApp y el agente de mi tienda le dicen precios distintos al cliente?
+
+Porque cada uno suele leer su propia copia de la lista de precios, cargada en otro momento. El arreglo es corregir el precio en un solo lugar y que los dos lo lean de ahí.
+
+### ¿Cómo coordino varios agentes de IA en mi pyme?
+
+Con una fuente de verdad por dato, un historial compartido, la misma regla para pasar a una persona en todos los canales y un registro común de qué respondió cada agente.
+
+### ¿Qué es una fuente de verdad para un agente de IA?
+
+El sistema o documento donde se corrige un dato, como el precio o el stock. Los demás agentes leen de ahí en vez de guardar su copia.
+
+### ¿Hace falta un agente supervisor para evitar contradicciones?
+
+No necesariamente. Puede detectar que dos respuestas no coinciden, pero decidir cuál vale es del negocio: una regla escrita o una persona.
+
+### ¿Conviene tener un solo agente de IA o varios?
+
+OpenAI recomienda, para quienes construyen agentes, empezar con uno cuando se pueda y sumar especialistas solo si aportan algo claro. Antes de sumar otro, revisá si el que ya tenés puede cubrir esa tarea.
+
+### ¿El agente de Meta y Chat Nube pueden trabajar juntos?
+
+No verificamos que se conecten entre sí ni que puedan estar activos a la vez en el mismo número, así que no lo afirmamos. Definí quién responde en cada canal y que los dos lean la misma información.
+
+### ¿Qué hago si el cliente ya recibió dos respuestas distintas?
+
+Que una persona lo contacte y le confirme cuál vale. Después buscá el dato o el documento desactualizado y corregilo en el origen.
+    `.trim(),
+  },
+
+  {
+    slug: 'agente-de-gemini-google-workspace-pymes',
+    title: 'Llegó el agente de Gemini a Google Workspace: qué puede hacer solo en tu pyme y cuándo necesitás conectarlo a tu sistema',
+    description:
+      'Qué hace solo el agente de Gemini en Google Workspace, qué son los minis, qué no ve de tu sistema, Mercado Libre o WhatsApp y qué preparar antes de usarlo.',
+    date: '2026-12-14',
+    category: 'Automatización & IA',
+    readTime: '10 min',
+    content: `
+## Respuesta corta
+
+El agente de Gemini es un asistente de Google que recibe un objetivo, en vez de instrucciones paso a paso, y hace trabajo de varios pasos entre Gmail, Drive, Docs, Sheets, Slides y Calendar. Google amplió su acceso el 9 de diciembre de 2026, junto con los **minis**, agentes especializados personales o de equipo. Lo que no ve solo es lo que vive afuera de Workspace: tu sistema de gestión, Tango, Mercado Libre o WhatsApp. Para eso hace falta un conector, un MCP propio o un agente a medida.
+
+**Puntos clave**
+
+- Llega por fases y según el plan: clientes nuevos de Business Standard y Plus dentro de las apps, Business Starter solo como agente independiente, y clientes existentes en las próximas semanas.
+- Antes de enviar un correo, compartir un archivo o cambiar datos en una app conectada, muestra una tarjeta con botones. Los pagos los rechaza por diseño.
+- Los minis están en vista previa y empiezan los de equipo, según Google Workspace.
+- No encontramos conectores de Tango, Mercado Libre, Tiendanube ni WhatsApp.
+- Google no publicó un precio aparte ni una lista de países.
+
+¿Querés saber qué conviene delegarle a una IA en tu pyme y qué tiene que quedar conectado a tu sistema? Lo vemos en un **[diagnóstico de 20 minutos, sin cargo](/diagnostico)**.
+
+*Información verificada el 14 de diciembre de 2026.*
+
+## Qué anunció Google el 9 de diciembre
+
+Google lo contó el mismo día en el [blog de Google Workspace](https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace), en el [blog de Google Cloud](https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent) y en la [carta de Sundar Pichai](https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/). El agente se presentó en octubre para clientes enterprise; el 9 de diciembre se amplió.
+
+- **Trabaja por objetivos**: le pedís el resultado y resuelve los pasos entre las apps.
+- **Corre en la nube**: las tareas largas o programadas siguen aunque cierres la computadora.
+- **Aparece donde ya trabajás**, por ejemplo en la bandeja de IA de Gmail, o como agente independiente en web y celular.
+
+## ¿Cuándo llega y a qué planes?
+
+El despliegue es gradual y depende del plan y de si la organización es nueva o ya existía:
+
+| Plan o situación | Qué recibe | Cuándo, según Google |
+| --- | --- | --- |
+| Business Standard y Business Plus, clientes nuevos de autoservicio | El agente dentro de las apps y como agente independiente en web y móvil | Gradual, desde el 9 de diciembre |
+| Business Starter, clientes nuevos | Solo el agente independiente en web y móvil | Gradual, desde el 9 de diciembre |
+| Clientes existentes de planes Business y Enterprise elegibles | Despliegue por fases; se puede pedir acceso anticipado con Gemini Beta, empezando por los planes Plus | «En las próximas semanas» |
+| Enterprise Starter, Workspace for Education y cuentas personales de Google One | Fuera del despliegue inicial | Sin fecha |
+
+Google habla de acceso «global» en web y móvil, pero **no publicó una lista de países ni de idiomas**. No podemos decirte que ya esté en tu cuenta argentina: preguntale a quien administra tu Workspace si te aparece.
+
+## Qué puede hacer solo dentro de Workspace
+
+El agente usa tu cuenta: lee lo que tu usuario ya puede ver en Gmail, Drive, Docs, Calendar y Chat. Estos ejemplos los publicó Google; son ilustrativos, no casos de clientes:
+
+- Armar la respuesta a un cliente con el cronograma de Drive, para que la revises y la mandes.
+- Juntar un mes de correos de proveedores en una planilla de presupuesto en Sheets.
+- Coordinar la visita de un cliente: armar el correo, esperar tu aprobación, seguir las respuestas y consultarte otra vez antes de la invitación.
+
+### Aprobaciones: qué te pide confirmar
+
+Según la [ayuda oficial de agentes](https://support.google.com/workspace-studio/answer/18991145?hl=en), antes de **enviar un correo, compartir un archivo, actualizar un evento con invitados o modificar datos en una app externa conectada**, el agente se frena y muestra una tarjeta de aprobación.
+
+- **Se aprueba con los botones**: permitir una vez, permitir para esa tarea, permitir siempre o denegar. Escribir «sí» en el chat no aprueba nada. Nuestra recomendación: no uses «permitir siempre» para lo que sale hacia afuera sin hablarlo en el equipo.
+- **Rechaza por diseño** los pagos y las transacciones financieras, crear cuentas externas, borrar archivos de forma permanente y las acciones con consecuencias legales, como firmar contratos o aceptar términos.
+
+La ayuda también advierte que los correos y documentos que lee el agente pueden traer instrucciones ocultas: leé cada tarjeta antes de aprobar. Sobre qué se resuelve solo y qué aprueba una persona: [qué puede hacer solo un agente de IA y qué aprueba una persona](/blog/que-puede-hacer-solo-un-agente-de-ia-y-que-aprueba-una-persona).
+
+## Qué son los minis de Gemini
+
+Los minis son agentes especializados en una función, un rol o un proyecto.
+
+| | Mini personal | Mini de equipo |
+| --- | --- | --- |
+| Identidad | La de tu cuenta de Workspace | Cuenta propia, con correo (el ejemplo de Google es nombre@agents.tuempresa.com), Drive y Calendar |
+| Acceso | Solo lo que le habilitás | Arranca sin acceso a datos privados; ve solo lo que le compartís |
+| Para quién trabaja | Para vos | Para un equipo, un rol o un proyecto |
+| Conectores externos | Las notas de lanzamiento no lo aclaran | No admitidos, según la ayuda |
+| Estado | Vista previa; llegan después | Vista previa; empiezan primero |
+
+Cada mini lleva una insignia de agente y un responsable humano. Se pueden crear **hasta 8 minis de equipo**, y se los incorpora como a una persona nueva: les compartís carpetas, hilos o un espacio de Chat, y ven solo eso.
+
+Las fuentes no coinciden en el orden: [Softzone](https://www.softzone.es/noticias/metabits/agente-gemini-minis-workspace/) cuenta que llegan primero los personales, y nos quedamos con el blog de Google Workspace, que empieza por los de equipo. La ayuda de agentes todavía los marca como «próximamente», y en organizaciones enterprise crearlos viene desactivado hasta que el administrador lo habilita por grupo.
+
+## Habilidades y rutinas: un proceso que el equipo repite
+
+Un equipo puede convertir un proceso probado en una **habilidad** («skill»): una instrucción en lenguaje natural que los demás ejecutan con sus propios permisos. Hay un límite: según la [nota de Google del 10 de noviembre](https://workspaceupdates.googleblog.com/2026/11/skills-in-workspace.html), admiten por ahora solo instrucciones en inglés, y la página lo sigue diciendo al 14 de diciembre. Del agente en sí no encontramos lista de idiomas: probalo en castellano con tareas chicas.
+
+Las **rutinas** son otra cosa: tareas recurrentes que el agente corre según un horario o un evento, como un resumen semanal. No son los flujos de Workspace Studio, que automatizan pasos fijos por reglas. Sus acciones sensibles siguen pidiendo aprobación.
+
+## Qué no resuelve solo: Tango, Mercado Libre, WhatsApp y tu sistema de gestión
+
+Un **conector** enlaza al agente con otra aplicación: el administrador aprueba cuáles se permiten y cada usuario inicia sesión con su cuenta. Google nombra Jira, Microsoft 365, Salesforce, ServiceNow y Slack, y el [catálogo del Marketplace](https://workspace.google.com/marketplace/category/connectors) suma HubSpot, Stripe, QuickBooks e Intercom. Al 14 de diciembre de 2026 **no encontramos conectores de Tango, Xubio, Mercado Libre, Tiendanube ni WhatsApp**. Decimos «no encontramos» y no «no existen»: el catálogo cambia.
+
+| Tarea en tu pyme | ¿Lo hace solo el agente? | Qué hace falta |
+| --- | --- | --- |
+| Preparar la respuesta a un cliente con datos de un documento en Drive | Sí, dentro de Workspace; el envío lo aprobás vos | Revisar el borrador y aprobar |
+| Juntar correos de proveedores en una planilla de presupuesto | Sí, si los datos están en Gmail o Drive | Revisar las cifras |
+| Coordinar una reunión con alguien de afuera | Sí, con aprobación antes del correo y de la invitación | Aprobar |
+| Un informe semanal recurrente | Sí, con una rutina | Definir qué revisa una persona |
+| Consultar stock, cuentas corrientes o ventas en Tango u otro sistema | No por sí solo | Conector disponible, MCP propio o integración a medida |
+| Ver pedidos o stock de Mercado Libre o de tu Tiendanube | No por sí solo; no encontramos conector | Integración con la API de la plataforma |
+| Responder consultas de clientes por WhatsApp | No: trabaja dentro de Workspace | Un agente conectado a WhatsApp y a tu sistema |
+| Pagar a proveedores o hacer transferencias | No: rechaza por diseño los pagos | Un proceso de pagos con aprobación humana, fuera del agente |
+
+Si tu sistema es Xubio, Colppy, Contabilium o Alegra, mirá [cómo conectarlo con un agente de IA](/blog/conectar-xubio-colppy-contabilium-alegra-con-whatsapp-e-ia). Para el stock entre canales: [sincronizar Tiendanube y Mercado Libre con tu sistema de gestión](/blog/sincronizar-stock-tiendanube-mercado-libre-sistema-de-gestion).
+
+## Qué preparar antes de usarlo en tu pyme
+
+[Zeroazul](https://zeroazul.com/blog/gemini-agent-minis-google-workspace-pymes) advierte que muchas pymes compartieron carpetas «con cualquiera que tenga el enlace» durante años, y [Computerworld](https://www.computerworld.com/article/4259866/google-unveils-gemini-mini-agents-for-personal-and-team-tasks.html) cita a un analista según el cual los minis de equipo dejan a la vista las carpetas mal compartidas. Para revisar con quien administra tu Workspace:
+
+- ¿Qué plan tenemos y el agente ya aparece?
+- ¿Qué carpetas están compartidas por enlace o con personas que ya no trabajan acá?
+- ¿Quién aprueba los correos, las invitaciones y los cambios que proponga el agente?
+- ¿Quién puede crear minis de equipo, quién responde por cada uno y qué le compartimos, y nada más?
+- ¿Qué conectores permitimos? ¿Alguno toca datos de clientes o plata?
+- ¿Qué proceso repetido conviene convertir en habilidad (hoy, en inglés)?
+- ¿Qué tarea piloto probamos, revisada por una persona, antes de sumar otras?
+
+Para las reglas del equipo, una política de una página alcanza: [tus empleados ya usan ChatGPT por su cuenta](/blog/ia-en-las-sombras-empleados-chatgpt-agente-oficial-pyme).
+
+## ¿Cuándo conviene un MCP propio o un agente a medida?
+
+**MCP** (Model Context Protocol) es un estándar abierto para que un asistente de IA consulte y use otra herramienta. Pensalo como un enchufe común: si tu sistema lo expone, el agente puede leer datos o, con aprobación, registrar algo. La [consola de administración](https://knowledge.workspace.google.com/admin/generative-ai/gemini-for-business/about-the-gemini-admin-console) permite sumar servidores MCP propios, con [requisitos técnicos](https://docs.cloud.google.com/gemini-enterprise/client/team/admin/custom-mcp-server) (endpoint HTTPS público, transporte StreamableHTTP y, si hay login, OAuth 2.0). Llega primero a las organizaciones Business creadas después del 7 de diciembre y al resto «en los próximos meses».
+
+- **Si el trabajo vive en Workspace** (correo, documentos, planillas), el agente de Gemini puede alcanzar: empezá por un piloto.
+- **Si la IA tiene que consultar o registrar en tu sistema, tu tienda o Mercado Libre**, hace falta una conexión: un conector, un MCP propio o una integración a medida sobre la API. Para empezar por tus datos: [cómo preguntarles a tus ventas, stock y cobranzas](/blog/preguntarle-a-tus-datos-con-ia-ventas-stock-cobranzas).
+- **Si tenés que atender por WhatsApp o Instagram con datos de tu sistema**, es otro tipo de agente, conectado a esos canales y al sistema. Mismo criterio que [agente de Meta en WhatsApp o uno conectado a tu sistema](/blog/agente-de-ia-de-meta-whatsapp-vs-agente-integrado).
+- **En todos los casos**: permisos mínimos, aprobación en lo que toca plata y registro de lo que hizo.
+
+Nimbo trabaja con [automatización e integración](/automatizacion-e-integracion) entre las herramientas que ya usás (WhatsApp, Gmail, planillas, CRM, facturación) y con [agentes de IA](/agentes-de-ia) que atienden por WhatsApp e Instagram.
+
+## Qué ya explican otros
+
+Hay buenas notas en español. [Zeroazul](https://zeroazul.com/blog/gemini-agent-minis-google-workspace-pymes) (Colombia) publicó una guía para pymes el mismo 9 de diciembre. [MITS Group](https://mitsgroup.com.ar/google-gemini-minis-agentes-workspace), de Córdoba, resumió ejemplos y permisos. [NextIdea4U](https://www.nextidea4u.com/news/547-agente-de-gemini-en-google-workspace-que-hace-en-una-pyme-y-en-que-planes-entra) cubre qué hace en una pyme y en qué planes entra, y [pymesyemprendedores.com](https://pymesyemprendedores.com/google-gemini-agente-empresas-expansion-global/) planes y piloto. [Softzone](https://www.softzone.es/noticias/metabits/agente-gemini-minis-workspace/) e [Infobae](https://www.infobae.com/tecno/2026/12/10/google-lanzo-en-todo-el-mundo-su-agente-de-ia-para-el-trabajo-y-sumara-modelos-de-anthropic-y-openai/) lo cubrieron como noticia. Acá sumamos qué queda afuera para una pyme argentina y cuándo hace falta una conexión.
+
+## En resumen
+
+El agente de Gemini te saca trabajo de oficina dentro de Workspace, con aprobación en lo que sale hacia afuera y sin tocar pagos. Lo que vive afuera necesita una conexión. Ordená los permisos de Drive, definí quién aprueba y probá con un piloto. Para ver qué delegar y qué conectar, pedí un **[diagnóstico de 20 minutos, sin cargo](/diagnostico)**.
+
+## Preguntas frecuentes
+
+### ¿Qué es el agente de Gemini de Google Workspace?
+
+Un agente de Google que recibe un objetivo y hace trabajo de varios pasos entre Gmail, Drive, Docs, Sheets, Slides y Calendar. Google amplió su acceso el 9 de diciembre de 2026, junto con los minis.
+
+### ¿Cuándo llega y a qué planes?
+
+Desde el 9 de diciembre, de forma gradual, a clientes nuevos de Business Standard y Plus (dentro de las apps) y de Business Starter (solo como agente independiente). Los existentes, en las próximas semanas.
+
+### ¿Qué son los minis de Gemini?
+
+Agentes especializados en una función, un rol o un proyecto. Los personales actúan con tu identidad; los de equipo tienen cuenta y correo propios y ven solo lo que se les comparte. Están en vista previa.
+
+### ¿El agente de Gemini manda correos solo?
+
+No sin tu aprobación. Antes de enviar un correo, compartir un archivo, actualizar un evento con invitados o cambiar datos en una app externa, muestra una tarjeta con botones para aprobar o rechazar.
+
+### ¿Gemini puede entrar a Tango, a Mercado Libre, a WhatsApp o a mi sistema de gestión?
+
+No por sí solo. Trabaja con lo que hay en Workspace y con los conectores que apruebe quien administra, y no encontramos conectores de Tango, Mercado Libre, Tiendanube ni WhatsApp Hace falta un conector disponible, un MCP propio o una integración a medida.
+
+### ¿Cuánto cuesta el agente de Gemini?
+
+Google no publicó un precio aparte. Según Google Cloud, los clientes nuevos de Workspace Business lo reciben sin implementación ni complemento aparte, con límites de uso por usuario. No aclaró cómo se cobrarán los minis.
+
+### ¿Qué tengo que preparar antes de usar el agente de Gemini?
+
+Ordená las carpetas compartidas por enlace, definí quién aprueba y quién crea minis, elegí los conectores permitidos y probá con una tarea piloto revisada por una persona.
+
+### ¿Cuándo necesito un MCP propio o un agente a medida?
+
+Cuando el trabajo depende de datos que viven afuera de Workspace, como tu sistema de gestión o Mercado Libre, o querés atender por WhatsApp con datos de tu sistema. Si todo pasa por Gmail, Drive y Sheets, el agente puede alcanzar.
+    `.trim(),
+  },
+
+  {
+    slug: 'recordatorios-de-pago-por-whatsapp-sin-parecer-estafa',
+    title: 'Recordatorios de pago por WhatsApp sin que parezcan estafa: cómo escribir el primer mensaje y los avisos de cobro para que tu cliente no te bloquee',
+    description:
+      'Cómo mandar recordatorios de pago por WhatsApp sin que parezcan estafa: qué es la Alerta de estafas, qué reglas pide Meta y cómo escribir el primer mensaje.',
+    date: '2026-12-14',
+    category: 'Automatización & IA',
+    readTime: '10 min',
+    content: `
+## Respuesta corta
+
+Un recordatorio de pago por WhatsApp se parece a una estafa cuando llega de un número que el cliente no tiene guardado, no dice quién escribe ni por qué, y combina un monto, un enlace y apuro. El primer mensaje tiene que decir quién sos, qué se debe, cuánto y cómo responder, y tiene que ir solo a quien aceptó recibirlo.
+
+Eso vale con o sin la **Alerta de estafas** que WhatsApp empezó a desplegar en diciembre: es opcional, arranca en países de habla inglesa, no tiene fecha para Argentina y Meta no dijo si alcanza a mensajes de empresas. No es urgente, pero sirve para revisar tus avisos de cobro.
+
+**Puntos clave**
+
+- La alerta mira en el teléfono los mensajes de remitentes que no están en los contactos y, si ve un patrón de estafa, pausa el chat para que la persona decida.
+- Meta no aclaró si se aplica a mensajes de empresas o de la API.
+- Un aviso limpio dice quién escribe, qué se debe y cómo responder, sin amenazas ni datos sensibles.
+- Los mensajes programados anunciados el 25 de noviembre de 2026 no están disponibles en WhatsApp Business, según la ayuda oficial.
+
+¿Querés revisar cómo salen hoy tus avisos de cobro? Lo vemos en un **[diagnóstico de 20 minutos, sin cargo](/diagnostico)**.
+
+*Información verificada el 11 de diciembre de 2026.*
+
+## Qué es la Alerta de estafas de WhatsApp y qué dijo Meta
+
+Meta la presentó el [7 de diciembre de 2026](https://about.fb.com/news/2026/12/introducing-scam-alert-on-whatsapp/) (el [blog de WhatsApp en español](https://blog.whatsapp.com/scam-alert-your-new-scam-spotting-sidekick?lang=es) la publicó el 8) y en agosto ya la había descripto en su [blog de ingeniería](https://engineering.fb.com/2026/08/12/security/how-were-building-scam-alert-whatsapp/) como una beta limitada. Lo que dice:
+
+- **Es opcional**: se activa en Ajustes, Cuenta, Alerta de estafas.
+- **Corre en el teléfono** y mira a quien no tenés en tus contactos, con un modelo entrenado en patrones de estafas que reportaron usuarios.
+- **Pausa el chat y da contexto** (desde dónde escribe el remitente, grupos en común). La persona elige entre bloquear y reportar o marcar el chat como confiable.
+- **Puede equivocarse**: Meta reconoce que a veces avisa sobre un chat inofensivo.
+- **Empieza donde el inglés es muy hablado**, con más idiomas «el año próximo».
+
+Según [iProfesional](https://www.iprofesional.com/tecnologia/471463-whatsapp-scam-alert-frena-estafas-y-llega-en-espanol-en-2027) y ADNSUR, el español llegaría en 2027 y no hay fecha para Argentina.
+
+## ¿La alerta puede marcar mensajes de tu empresa?
+
+Meta no lo dijo. [SendSeven](https://sendseven.com/en/blog/whatsapp-business-news-meta-updates), un registro de novedades de WhatsApp para empresas, lo señala: Meta no aclara si la advertencia aplica a mensajes de negocios, de la app Business o de la plataforma. No hay respuesta oficial, así que no afirmamos ni que sí ni que no.
+
+Lo que sí se sabe es que mira mensajes de remitentes que no están en los contactos, y el primer mensaje de un número que tu cliente no guardó cae en ese grupo. iProfesional menciona como posibles falsos positivos el primer contacto de un servicio técnico, un repartidor o un cliente nuevo. Igual, un cliente que desconfía no necesita la alerta para bloquearte: lo útil es que el mensaje se reconozca.
+
+## Por qué un recordatorio de pago puede parecer una estafa
+
+El ejemplo que usa Meta es el clásico: un número desconocido que dice que hay un paquete retenido hasta que pagues una tarifa. Un cobro mal armado tiene la misma forma. La tabla es una guía basada en la política de WhatsApp Business y en buenas prácticas, no una lista oficial de Meta.
+
+| Elemento | Se parece a una estafa o spam | Mensaje limpio |
+| --- | --- | --- |
+| Remitente | Número sin guardar, sin nombre ni perfil | Nombre del negocio que el cliente conoce y perfil con datos de contacto |
+| Primera línea | «Tenés un pago pendiente», sin decir de quién | «Hola, te escribimos de [nombre del negocio] por la factura [número]» |
+| Contexto | Sin factura ni servicio identificable | Factura o cuota concreta, con importe y vencimiento |
+| Enlace | Acortador genérico o dominio raro | Dominio propio o reconocible, o «respondé este mensaje» |
+| Tono | Urgencia, amenazas, «último aviso» en el primer mensaje | Informativo y cordial |
+| Datos | Pide número de tarjeta, de cuenta o de documento completo | No pide datos sensibles |
+| Permiso | A alguien que nunca aceptó | A clientes que dieron su número y aceptaron |
+| Salida | Ninguna forma de responder ni de darse de baja | Hablar con una persona y pedir la baja |
+| Momento | El cliente ya pagó o ya pidió plazo | Solo si el saldo sigue pendiente y actualizado |
+
+## Cómo escribir el primer mensaje y los recordatorios
+
+Presentate en la primera línea con el nombre que tu cliente conoce, nombrá la factura, el importe y el vencimiento, usá un enlace propio o reconocible (sin acortadores), ofrecé una salida («si ya pagaste, avisanos») y no apures. La política de WhatsApp Business pide además no solicitar números completos de tarjeta, de cuenta ni de documento.
+
+Tres ejemplos **genéricos e ilustrativos**, no conversaciones reales. Primer mensaje, mal hecho:
+
+> URGENTE: tenés un pago pendiente. Pagá hoy en bit.ly/xxxx o se aplicarán recargos.
+
+Primer mensaje, bien hecho:
+
+> Hola, [nombre]. Te escribimos de [nombre del negocio] por la factura [número], de $[importe], que vence el [fecha]. Podés verla y pagarla acá: [enlace al sitio del negocio]. Si ya pagaste o tenés alguna duda, respondé este mensaje y te contestamos.
+
+Recordatorio después del vencimiento, bien hecho:
+
+> Hola, [nombre]. Te recordamos de [nombre del negocio] que la factura [número] venció el [fecha]. El saldo es $[importe]. Si ya lo pagaste, avisanos así lo revisamos. Si preferís no recibir estos recordatorios por WhatsApp, escribinos «baja».
+
+En la API, el texto va en una plantilla que Meta revisa, y nadie puede prometerte que la aprueben.
+
+### El nombre que ve el cliente
+
+Según la [ayuda de WhatsApp](https://faq.whatsapp.com/793641088597363), con una cuenta oficial de empresa el cliente ve el nombre del negocio aunque no haya guardado el contacto; con una cuenta común, si no guardó el número, ve solo el número. No te prometemos la cuenta oficial, pero sí podés completar el perfil con datos de contacto y pedirle al cliente que guarde tu número.
+
+## Las reglas de Meta que tenés que cumplir
+
+Salen de la [política de mensajes de WhatsApp Business](https://whatsappbusiness.com/policy/) (actualizada el 23 de septiembre de 2026) y de la documentación de Meta; no es asesoramiento legal.
+
+- **Permiso previo.** Solo podés escribirle a quien te dio su número y aceptó recibir tus mensajes. La [guía de consentimiento de Meta](https://developers.facebook.com/documentation/business-messaging/whatsapp/getting-opt-in) pide que quede claro que acepta mensajes de tu negocio, con su nombre; sirve SMS, web, teléfono o papel. Guardar cómo y cuándo aceptó es una buena práctica.
+- **Bajas respetadas**, sin confundir, engañar ni sorprender.
+- **Plantillas aprobadas.** En la API, para iniciar una conversación o escribir pasadas 24 horas del último mensaje del cliente, solo se usan plantillas aprobadas.
+- **Utilidad o marketing.** Según la [guía de categorías](https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/template-categorization), una plantilla de utilidad no es promocional y es específica del cliente; su ejemplo es el recordatorio del pago mensual de una suscripción. Un aviso de una factura del cliente, sin promociones, va en esa dirección, pero la categoría la decide Meta al revisar. Con una oferta, es marketing.
+- **Límite por usuario.** Meta puede limitar cuántas plantillas [de marketing](https://developers.facebook.com/documentation/business-messaging/whatsapp/templates/marketing-templates/per-user-limits) recibe una persona; no aplica a las de utilidad.
+- **Tarifas distintas.** Las cifras están en [cuánto cuesta cada tipo de mensaje en la API de WhatsApp](/blog/whatsapp-business-api-precio-2026-ventana-24-horas-agente-ia).
+
+### Recordarle una factura a tu cliente no es «cobrar deudas»
+
+La política incluye entre las actividades prohibidas el cobro de deudas, junto con préstamos de día de pago y fianzas. La restricción apunta al **cobro de deudas como actividad**, por ejemplo un estudio que reclama carteras de terceros. Recordarle una factura a tus propios clientes es otra situación, y es lo que Meta contempla con las plantillas de utilidad, según explican [Recaudo](https://recaudo.app/blog/como-cobrar-por-whatsapp-sin-que-bloqueen-tu-numero) y la [guía de Cliengo](https://guiawabusiness.cliengo.com/plantillas-cobranza-whatsapp). Si tu caso no es claro, consultalo con un asesor.
+
+## App de WhatsApp Business o API: cómo mandar recordatorios de pago
+
+| | App de WhatsApp Business | WhatsApp Business Platform (API) |
+| --- | --- | --- |
+| Cómo se manda | A mano, desde el teléfono | Desde el sistema o una plataforma conectada |
+| Plantillas aprobadas por Meta | No aplica igual: la app tiene mensajes rápidos y difusiones | Fuera de las 24 horas, solo plantillas aprobadas |
+| Programar | Mensaje de ausencia y difusiones comerciales; los mensajes programados nuevos no están | Se programa en la plataforma o integración |
+| Conexión con facturas y pagos | Manual | Se puede conectar al sistema para frenar el aviso cuando se paga |
+| Calidad del número | — | Visible en el administrador de WhatsApp (verde, amarillo, rojo) |
+| Para quién | Pocos clientes, envíos a mano | Muchos clientes o recordatorios recurrentes |
+
+[Recaudo](https://recaudo.app/blog/como-cobrar-por-whatsapp-sin-que-bloqueen-tu-numero) y [Link Colombia IT](https://linkcolombia-it.com/blog/automatizar-cobros-recordatorios-whatsapp/) advierten que las herramientas no oficiales que automatizan la app van contra las condiciones del servicio y ponen el número en riesgo.
+
+### ¿Se pueden programar mensajes en WhatsApp Business?
+
+No los nuevos. WhatsApp anunció los mensajes programados el 25 de noviembre de 2026, pero la [ayuda oficial](https://faq.whatsapp.com/26520821867570209/) dice que la función no está disponible por ahora en WhatsApp Business. En la app Business se programan el **mensaje de ausencia** y las **difusiones comerciales**; según la [ayuda de difusiones](https://faq.whatsapp.com/1711086883148106/), Meta las revisa, se pagan y están en algunos países. Esa página no menciona que el texto lleve la factura de cada cliente, así que no parece la herramienta para un cobro personalizado.
+
+## Recordatorios automáticos: cuándo frenarlos y qué pasa si te reportan
+
+Un recordatorio bien escrito sale mal si el cliente ya pagó: molesta y empuja a bloquear. [Duotach](https://duotach.com/blog/automatizar-seguimiento-cobranzas) explica en español cuándo frenarlos: pago informado, disputa, pago parcial, promesa de pago vigente, datos desactualizados o envío duplicado. Una regla práctica:
+
+- **Frená** si el cliente pagó, pidió plazo o se dio de baja, o si el saldo no está actualizado.
+- **Que lo tome una persona** si responde «ya pagué» o discute el importe. Qué se resuelve solo y qué se aprueba a mano: [qué puede hacer solo un agente de IA y qué aprueba una persona](/blog/que-puede-hacer-solo-un-agente-de-ia-y-que-aprueba-una-persona).
+- **Revisá el saldo antes de cada envío**. Cómo se cruzan los pagos con el banco: [conciliación bancaria automática](/blog/conciliacion-bancaria-automatica-ia-pyme). Y para ver qué falta cobrar: [preguntarles a tus ventas, stock y cobranzas](/blog/preguntarle-a-tus-datos-con-ia-ventas-stock-cobranzas).
+
+Si te bloquean o reportan, Meta puede limitar tus envíos según ese feedback. En la API, [la calidad del número](https://www.facebook.com/business/help/896873687365001) se calcula con cómo recibieron tus mensajes en los últimos siete días y se ve en verde, amarillo o rojo en el administrador de WhatsApp. Si sube el rechazo, revisá a quién le escribiste y cómo empieza el mensaje. Para conectar los envíos al sistema, mirá [CRM de WhatsApp o agente conectado a tu sistema](/blog/crm-whatsapp-kommo-bitrix24-o-agente-ia) y [automatización e integración](/automatizacion-e-integracion).
+
+## Qué ya explican otros
+
+**[Chateea](https://blog.chateea.com/scam-alert-whatsapp-alerta-de-estafas-empresas-de-paqueteria-crm/)** relacionó la alerta con los avisos de paquetería, **SendSeven** sigue las novedades para empresas y **Duotach** explica cuándo frenar. **Recaudo**, **Link Colombia IT** y [Zoye](https://www.zoye.io/es/blog/whatsapp-payment-reminders) cubren cobranzas sin bloqueos; **Cliengo** tiene una guía de plantillas de cobranza y [Wati](https://www.wati.io/geo-peru-es/como-automatizar-recordatorios-de-pago-por-whatsapp-sin-caer-e) otra sobre recordatorios que no parezcan spam.
+
+## Checklist y resumen
+
+- El cliente aceptó recibir mensajes de tu negocio (guardá cómo y cuándo).
+- El perfil está completo y con el nombre que tus clientes conocen.
+- La primera línea dice quién escribe y por qué.
+- Nombra la factura, el importe y el vencimiento.
+- El enlace es propio o reconocible.
+- No pide datos sensibles ni amenaza.
+- Ofrece hablar con una persona y darse de baja.
+- Se frena si el cliente pagó, pidió plazo o se dio de baja.
+- En la API, es una plantilla de utilidad sin promociones.
+- Revisás la calidad del número si suben los bloqueos.
+
+En resumen: presentate, decí qué se debe, facilitá responder, respetá permisos y bajas, y frená cuando ya pagó. Nimbo trabaja con automatizaciones e integraciones para pymes, incluidos agentes de WhatsApp conectados a los sistemas del negocio. Para revisar cómo se mandan hoy tus avisos de cobro, pedí un **[diagnóstico de 20 minutos, sin cargo](/diagnostico)**.
+
+## Preguntas frecuentes
+
+### ¿Qué es la Alerta de estafas de WhatsApp y ya está en Argentina?
+
+Es una función opcional que pausa el chat con un remitente desconocido si detecta un patrón de estafa, y la persona decide qué hacer. Al 11 de diciembre de 2026 no hay fecha confirmada para Argentina: Meta dijo que empieza donde el inglés es muy hablado y que sumará idiomas el año próximo.
+
+### ¿La alerta puede marcar mensajes de mi empresa?
+
+Meta no aclaró si se aplica a mensajes de empresas ni a los de la API. Conviene que el primer mensaje diga quién escribe y por qué.
+
+### ¿Cómo mando recordatorios de pago por WhatsApp sin que parezcan spam?
+
+Escribile solo a clientes que aceptaron, presentate con el nombre que conocen, nombrá la factura, el importe y el vencimiento, usá un enlace reconocible y ofrecé responder o darse de baja.
+
+### ¿Un recordatorio de pago es una plantilla de utilidad o de marketing?
+
+En la API, un aviso sobre una factura del cliente, sin promociones, apunta a utilidad; con una oferta, es marketing. La categoría final la decide Meta.
+
+### ¿Se pueden programar mensajes en WhatsApp Business?
+
+No los nuevos: según la ayuda oficial, no están disponibles en WhatsApp Business. En la app se programan el mensaje de ausencia y las difusiones comerciales; los recordatorios a hora fija, por la API.
+
+### ¿Qué pasa si mis clientes bloquean o reportan mi número?
+
+Meta puede limitar tus envíos según ese feedback. Revisá a quién le escribís y cómo empieza el mensaje.
+
+### ¿Puedo cobrar deudas de terceros por WhatsApp?
+
+La política prohíbe usar WhatsApp Business para el cobro de deudas como actividad; recordarle a tus propios clientes una factura es otra situación. No es asesoramiento legal: ante la duda, consultá con un asesor.
+    `.trim(),
+  },
+
+  {
+    slug: 'como-reclamar-tu-negocio-en-chatgpt-desde-argentina',
+    title: 'Cómo reclamar tu negocio en ChatGPT desde Argentina: paso a paso en el Business Hub (y por qué la ficha sola no alcanza)',
+    description:
+      'Cómo reclamar tu negocio en ChatGPT desde Argentina: pasos en el Business Hub, qué puede hacer cada tipo de pyme y por qué la ficha no garantiza aparecer.',
+    date: '2026-12-14',
+    category: 'SEO',
+    readTime: '10 min',
+    content: `
+## Respuesta corta
+
+Si tu negocio cumple los requisitos, sí: podés reclamarlo en ChatGPT desde Argentina. Se hace en el **Business Hub**, el panel de **Businesses in ChatGPT**, el programa que OpenAI lanzó en beta el 10 de noviembre de 2026. Buscás tu negocio, verificás que es tuyo y esperás la aprobación de OpenAI.
+
+Lo que no cambia: reclamar no garantiza que ChatGPT te recomiende más. Sirve para corregir tus datos, no reemplaza una web que las IA puedan leer.
+
+**Puntos clave**
+
+- Tiendas y servicios online con sitio web: pueden reclamar y, si cumplen los requisitos, armar un agente. Desde el 19 de noviembre de 2026 vale también para negocios de fuera de EE. UU.
+- Negocios con local: fuera de EE. UU., según OpenAI, algunas fichas se pueden reclamar con el teléfono o el dominio.
+- No hace falta una cuenta de anuncios ni ChatGPT Enterprise. Sí tenés que ser dueño o representante autorizado.
+- El logo no se puede actualizar por ahora, y un perfil publicado no se puede borrar.
+
+¿Querés saber si tu web está lista para que las IA entiendan tu negocio? Lo vemos en un **[diagnóstico de 20 minutos, sin cargo](/diagnostico)**.
+
+*Información verificada el 11 de diciembre de 2026.*
+
+## Qué es Businesses in ChatGPT y qué es el Business Hub
+
+Hay nombres parecidos. Conviene separarlos:
+
+| Nombre | Qué es |
+| --- | --- |
+| Businesses in ChatGPT («Negocios en ChatGPT») | El programa de OpenAI, en beta desde el 10 de noviembre de 2026 |
+| Business Hub («Centro de negocios») | El panel donde reclamás y gestionás el perfil: barra lateral de ChatGPT o chatgpt.com/business-hub |
+| Business Agent | El chat de tu marca dentro de ChatGPT, para negocios elegibles |
+| Sponsored Business Agent | El formato de anuncio que abre un chat con el agente de la marca |
+| ChatGPT Business | Otra cosa: el plan de ChatGPT para que los equipos de una organización trabajen en un espacio compartido |
+
+La confusión más común es con el último. Reclamar tu negocio no tiene nada que ver con contratar [ChatGPT Business](https://help.openai.com/en/articles/8792828-what-is-chatgpt-team), una herramienta de trabajo interna. Acá hablamos de cómo aparece tu negocio **hacia afuera**, cuando alguien le pregunta a ChatGPT por productos o servicios. Según la [ayuda de OpenAI](https://help.openai.com/en/articles/20001635-setting-up-your-business-on-chatgpt), el Business Hub sirve para reclamar el negocio, cargar datos, ver estadísticas y crear un agente si sos elegible.
+
+## ¿Puedo reclamar mi negocio en ChatGPT desde Argentina?
+
+Depende del tipo de negocio. OpenAI no publica una lista de países: en su [anuncio](https://openai.com/index/introducing-businesses-chatgpt/) dice que la elegibilidad depende del rubro, la ubicación y la verificación. Una nota del 19 de noviembre de 2026 suma a las tiendas y los servicios online de fuera de EE. UU. No nombra a Argentina, por eso escribimos «fuera de EE. UU.».
+
+| Tipo de negocio | Reclamar el perfil | Business Agent |
+| --- | --- | --- |
+| Tienda online elegible con sitio web | Sí, si ChatGPT y la verificación están disponibles donde estás. Podés reclamar un perfil existente o agregar uno | Sí, si cumplís los requisitos (desde el 19/11/2026 para negocios de fuera de EE. UU.) |
+| Servicio online elegible con sitio web | Igual que la tienda online | Sí, si cumplís los requisitos |
+| Tienda, restaurante u otro negocio con local | Buscás una ficha existente. Fuera de EE. UU., **algunas fichas** se pueden reclamar con el teléfono del negocio o el dominio | La ayuda reserva los agentes para comercio electrónico y servicios online |
+| Cualquier negocio | No hace falta cuenta de anuncios ni ChatGPT Enterprise. Tenés que ser dueño o representante autorizado | — |
+
+Para los negocios con local, la palabra clave es «algunas»: no podemos asegurarte que tu ficha esté entre ellas. Varias guías de noviembre y principios de diciembre dicen que los locales de fuera de EE. UU. todavía no pueden reclamar; la ayuda de OpenAI del 11 de diciembre es más matizada. Mirá qué te muestra el Business Hub para tu dirección. OpenAI tampoco publica plazos de aprobación.
+
+## Cómo reclamar tu negocio, paso a paso
+
+Antes de empezar, tené a mano: acceso al teléfono o correo del negocio, al DNS del dominio o a Shopify; el nombre legal como figura en ARCA y un documento; y una web publicada que diga lo mismo que vas a cargar. Usar una cuenta del negocio y no una personal es una recomendación de GG4 Digital y Morelemon, no de OpenAI. Este es el recorrido de la ayuda oficial, actualizada el 11 de diciembre de 2026:
+
+| Paso | Qué hacés | Detalle de la ayuda oficial |
+| --- | --- | --- |
+| 1 | Abrís el Business Hub en ChatGPT (web) | Buscás tu negocio por el nombre que conocen tus clientes |
+| 2 | Elegís el perfil correcto | Comparás el sitio web y, si es un local, la dirección y la ciudad |
+| 3 | Si no aparece, lo agregás (solo si el Business Hub lo ofrece) | Online: ingresás tu sitio web. Local: no lo cargues como online solo para poder seguir |
+| 4 | Verificás que el negocio es tuyo | Teléfono (SMS, WhatsApp o llamada), correo del negocio, dominio (registro TXT, metaetiqueta, archivo HTML o Cloudflare) o Shopify. Varían según la ficha |
+| 5 | Esperás la aprobación | OpenAI te avisa por mail o te pide más información |
+| 6 | Verificás tu identidad con Persona, si te lo piden | Puede pedir datos de registro, prueba de autorización o un documento de identidad |
+| 7 | Actualizás los datos | Sitio, descripción, categoría, políticas de entrega o devolución. El logo no se puede actualizar por ahora |
+| 8 | Si vendés productos, conectás tu catálogo (opcional) | CSV, URL con el archivo o catálogo de Shopify |
+| 9 | Si sos elegible, revisás tu Business Agent | Lo revisás, lo probás y lo publicás; podés desactivar la publicación automática |
+
+Persona es el servicio externo de verificación de identidad que usa OpenAI. El registro TXT lo carga quien administra tu DNS: si es tu proveedor o tu agencia, pedíselo con tiempo.
+
+### El error del nombre legal y el nombre comercial
+
+GG4 Digital marca una trampa frecuente en Argentina: muchos negocios usan un nombre comercial distinto del titular del CUIT, algo común en monotributistas. Según GG4, si cargás el nombre comercial como si fuera el legal, la verificación puede fallar. La ayuda de OpenAI va en la misma línea: el nombre legal sale de tus documentos oficiales de registro, y el comercial va en su propio campo.
+
+## Qué datos podés cargar y qué estadísticas vas a ver
+
+**Datos.** Según la ayuda, podés editar el sitio, la descripción, la categoría y las políticas de entrega o devolución. El logo no: varias guías dicen que sí, pero la ayuda actual dice que no se puede actualizar. Si vendés productos, podés conectar un catálogo con precios y disponibilidad; con Shopify se usa el que ya tenés. Conectarlo no publica un agente ni garantiza que ChatGPT recomiende tus productos.
+
+**Estadísticas.** En Insights ves menciones, clics al sitio y temas de descubrimiento, por períodos de 7 o 28 días. Tres límites:
+
+- Una **mención** cuenta si ChatGPT enlaza o cita tu sitio, o muestra una oferta de tu tienda. Nombrar la marca sin más no cuenta.
+- Los datos son **agregados**: no ves preguntas ni conversaciones individuales.
+- Un indicador en blanco **no significa cero actividad**.
+
+## Qué es un Business Agent y qué no hace
+
+Es un chat de tu marca, rotulado y separado de la conversación original y de las respuestas independientes de ChatGPT. Responde con la información de tu sitio y de tu catálogo. Explica productos y políticas y enlaza a tu web, pero **no** completa compras, toma reservas ni consulta pedidos.
+
+Al reclamar un negocio elegible, el Business Hub crea un agente desde tu web. Con «Publish automatically» activado, se programa para salir **tres días después** de estar listo; podés desactivarlo o cancelar el lanzamiento. Si sale antes de verificar con Persona, tenés **30 días** para completarlo. Antes de publicar, probalo con preguntas reales. Desde el 7 de diciembre de 2026 podés compartir un enlace directo al agente (Business Hub, Overview, «Share your business»); según [Search Engine Roundtable](https://www.seroundtable.com/chatgpt-ads-updates-42742.html), no hace falta tener una campaña de anuncios.
+
+## Anuncios con agente: qué son y qué falta confirmar
+
+Los anuncios pueden llevar un enlace para chatear con el agente de la marca: es el Sponsored Business Agent. No es un lanzamiento de los últimos días: según [PPC Land](https://ppc.land/chatgpt-ads-get-a-start-chat-button-but-advertisers-dont-see-the-chats/), OpenAI lo probaba desde septiembre, y desde principios de diciembre se activa con la opción «Enable agent chats» en campañas con objetivo de conversiones.
+
+- Los anuncios en ChatGPT están disponibles en Argentina: la [tabla de Ads Manager por país](https://help.openai.com/en/articles/20001245-ads-manager-availability-by-country) la marca como «Available» para el autoservicio.
+- El formato con agente es para cuentas publicitarias elegibles y OpenAI no publica países. **No podemos afirmar** que una pyme argentina ya pueda usarlo.
+- El anunciante no recibe los chats, y los anuncios no influyen en las respuestas.
+
+## ¿Reclamar hace que ChatGPT recomiende más tu negocio?
+
+No lo garantiza. En [su página del programa](https://openai.com/business/businesses-in-chatgpt/), OpenAI dice que ChatGPT sigue haciendo recomendaciones y comparaciones independientes, y que reclamar no garantiza mejor ubicación ni ventas.
+
+Un dato de contexto: el Radar IA eCommerce Argentina 2026, de Eleven y LLM Pulse (versión 1.2, del 30 de noviembre de 2026), analizó 59.532 respuestas de ChatGPT, Google AI Overviews y Gemini a 19.862 consultas de compra. De los 1.017 comercios que participaron de Hot Sale 2026 o CyberMonday 2025, **394 (el 38,7%) no aparecen en ninguna de esas respuestas** ([Eleven](https://eleven.agency/radar-ia/ecommerce-argentina-2026/hallazgos/), [iProUP](https://www.iproup.com/finanzas/73782-la-ia-cambia-las-reglas-del-ecommerce-y-expone-a-los-comercios-argentinos), [El Economista](https://eleconomista.com.ar/negocios/tu-marca-existe-pero-ia-entero-como-hacerte-amigo-robot-n100056)). No significa que hayan desaparecido de internet ni permite calcular ventas perdidas, como aclara El Economista, y tampoco mide si reclamaron una ficha. Solo muestra que aparecer en una IA no es automático.
+
+## Por qué la ficha sola no alcanza: tu web también tiene que poder leerse
+
+ChatGPT puede usar otras fuentes sobre tu negocio, y tu web es la que más controlás:
+
+1. ¿Tu web dice en texto qué vendés o qué servicio das, a quién, dónde, cuánto cuesta o cómo cotizás, y cómo son los envíos y las devoluciones?
+2. ¿Tus productos tienen datos estructurados de producto (el código que le explica a un buscador nombre, precio y disponibilidad)?
+3. ¿Tu robots.txt deja entrar a Googlebot y a OAI-SearchBot, el robot que usa ChatGPT para mostrar sitios en su búsqueda? [OpenAI recomienda permitirlo](https://platform.openai.com/docs/bots) si querés aparecer ahí.
+4. ¿Tu nombre, teléfono y dirección coinciden en tu web, tu Perfil de Empresa de Google y el Business Hub?
+5. ¿Le preguntaste a ChatGPT por tu negocio y anotaste qué dice mal?
+
+Cada «no» es un lugar para empezar, y ninguno promete que vayas a aparecer. Si tenés local, el paralelo es el Perfil de Empresa de Google, que explicamos en [cómo aparecer en Google cuando te buscan cerca](/blog/seo-local-argentina-como-aparecer-en-google). Si todavía no tenés web, empezá por [por qué tu negocio necesita una página web](/blog/por-que-tu-negocio-necesita-una-pagina-web).
+
+En Nimbo hacemos [desarrollo web para pymes](/desarrollo-web-pymes): páginas y tiendas online claras, que explican qué ofrece la empresa y facilitan el contacto.
+
+## Qué ya explican otros
+
+El tema ya está cubierto en español, también desde Argentina:
+
+- **GG4 Digital** ([30/11/2026](https://gg4digital.com/blog/perfil-de-empresa-en-chatgpt/)): paso a paso y el error del CUIT.
+- **Dale Click** ([13/11/2026](https://daleclickmarketing.com/fichas-empresas-chatgpt-business-hub-como-registrar-negocio/)): cómo reclamar y si se puede desde Argentina.
+- **JM Desarrollo Web** ([2/12/2026](https://jmdesarrolloweb.com.ar/blog/como-hacer-que-chatgpt-recomiende-mi-negocio)): cómo hacer que las IA recomienden un negocio local.
+- **Morelemon** ([26/11/2026](https://morelemon.com/contenidos/ia/business-agents-chatgpt-argentina/)): activación de los Business Agents en Argentina.
+- **Marketing4eCommerce** ([10/12/2026](https://marketing4ecommerce.net/negocios-en-chatgpt-business-hub-reclamar-negocio/)): Business Hub, métricas y agentes.
+
+Lo que sumamos es una versión con fecha de verificación, separada por tipo de negocio y con lo que cambió en diciembre. Si algo difiere, manda la ayuda de OpenAI.
+
+## En resumen
+
+Reclamar tu negocio en ChatGPT desde Argentina es posible si sos elegible. El camino es buscar, verificar, esperar la aprobación y completar Persona si te la piden. Pero reclamar no garantiza que te recomienden: cuidá también tu web y la coherencia de tus datos. Si querés revisar tu caso, agendá un **[diagnóstico de 20 minutos, sin cargo](/diagnostico)**.
+
+## Preguntas frecuentes
+
+### ¿Puedo reclamar mi negocio en ChatGPT desde Argentina?
+
+Sí, si tu negocio cumple los requisitos. Desde el 19 de noviembre de 2026, las tiendas y los servicios online de fuera de EE. UU. pueden reclamar su negocio y publicar agentes. En negocios con local, algunas fichas se pueden reclamar con el teléfono o el dominio: hay que ver qué ofrece el Business Hub para tu ubicación (verificado el 11/12/2026).
+
+### ¿Cómo reclamo mi negocio en ChatGPT?
+
+Entrás al Business Hub en ChatGPT, buscás tu negocio, elegís el perfil correcto y verificás que es tuyo con el teléfono, el correo del negocio, el dominio o Shopify. OpenAI revisa la solicitud y algunas funciones piden verificar tu identidad con Persona.
+
+### ¿Reclamar mi negocio hace que ChatGPT lo recomiende más?
+
+No lo garantiza. OpenAI dice que reclamar permite administrar la información del negocio, pero que ChatGPT sigue haciendo recomendaciones y comparaciones independientes, y que reclamar no garantiza mejor ubicación ni ventas.
+
+### ¿Qué es un Business Agent de ChatGPT?
+
+Es un chat de tu marca dentro de ChatGPT que responde sobre tus productos y políticas con la información que cargás. Enlaza a tu web, pero no completa compras, reservas ni consulta pedidos. Desde el 7/12/2026 se puede compartir un enlace directo.
+
+### ¿Necesito pagar anuncios o tener ChatGPT Enterprise para reclamar?
+
+No. La ayuda de OpenAI dice que no hace falta una cuenta de anuncios ni ChatGPT Enterprise para reclamar un negocio elegible. Sí tenés que ser el dueño o estar autorizado.
+
+### ¿Puedo borrar mi perfil después?
+
+Solo los borradores sin publicar. OpenAI dice que su soporte no puede borrar, despublicar ni ocultar un perfil ya publicado. Conviene revisar los datos antes de avanzar.
+
+### ¿Qué son los anuncios con agente en ChatGPT?
+
+Son anuncios con un enlace para chatear con el agente de la marca, además del enlace al sitio. Se activan con «Enable agent chats» en campañas con objetivo de conversiones. OpenAI no publica en qué países está el formato con agente.
+    `.trim(),
+  },
+
+  {
+    slug: 'conectar-claude-o-chatgpt-sistema-de-gestion-mcp',
+    title: 'Conectar Claude o ChatGPT a tu sistema de gestión por MCP: qué se puede hacer hoy en Argentina y qué permisos dar',
+    description:
+      'Qué sistemas de gestión argentinos se conectan a Claude o ChatGPT por MCP, qué puede hacer el asistente y qué permisos darle: lectura, escritura y aprobación.',
+    date: '2026-12-14',
+    category: 'Automatización & IA',
+    readTime: '10 min',
+    content: `
+## Respuesta corta
+
+Usás Claude o ChatGPT para escribir mails. ¿Y si le preguntaras cuánto vendiste esta semana, quién te debe o qué falta reponer, directo desde tu sistema de gestión? En algunos sistemas argentinos ya se puede, con un conector MCP oficial; en otros no encontramos uno. Lo que más importa son los permisos: empezá por lectura y dejá con aprobación de una persona todo lo que toque plata, facturas o ARCA.
+
+**Puntos clave**
+
+- Según sus páginas oficiales, La Pyme, Dux, Minegon, Eternum, YiQi, Corvus y Alegra publican un MCP oficial. Dux y Alegra son de solo lectura; los demás también registran operaciones.
+- De Tango, Bejerman, Xubio, Colppy y Contabilium no encontramos un MCP oficial. Tienen API y, en algunos casos, hay conectores de terceros.
+- Los permisos se controlan en dos capas (el sistema y el asistente) y conviene leer los términos de tu proveedor: algunos regulan que una IA use su API.
+
+¿Querés saber si tu sistema se puede conectar y con qué permisos? Lo vemos en un **[diagnóstico de 20 minutos, sin cargo](/diagnostico)**.
+
+*Información verificada el 10 de diciembre de 2026. Puede cambiar: confirmalo con tu proveedor.*
+
+## Qué es un MCP, en criollo
+
+MCP (Model Context Protocol) es un estándar abierto, publicado por Anthropic, para que una aplicación de IA use herramientas de otro sistema. Para vos, «conector» y «servidor MCP» son lo mismo.
+
+En un sistema de gestión, esas herramientas son operaciones concretas: buscar un producto, ver el stock o crear una venta. A diferencia de copiar un reporte en el chat, el asistente consulta el sistema en el momento y con los permisos de quien lo autoriza. No le das tu contraseña: la conexión suele hacerse con un inicio de sesión (OAuth) y se puede revocar. Y a diferencia de una API, pensada para software que alguien programa, el MCP deja que un asistente use esas operaciones desde un pedido en lenguaje natural, como lo explica La Pyme.
+
+## Qué sistemas de gestión publican un MCP oficial (y cuáles no)
+
+Esto sale de las páginas oficiales de cada proveedor, consultadas el 10 de diciembre de 2026. Son ejemplos de lo que cada uno publica, no un ranking ni una recomendación. «No encontramos» quiere decir que no lo vimos publicado, no que no exista.
+
+| Sistema | ¿MCP oficial? | Qué puede hacer el asistente (según el proveedor) | Cómo se controla |
+| --- | --- | --- | --- |
+| La Pyme | Sí | Consultar ventas, stock, compras y reportes. Registrar ventas, cobranzas, pagos y precios; emitir la factura de una venta y crear notas de crédito | OAuth; Ninguno, Lectura o Escritura por grupo; nunca más que tu usuario |
+| Dux | Sí | Solo consulta: facturas, pedidos, cobros, clientes, artículos y stock | Permisos de tu perfil; pide un plan que incluya API |
+| Minegon | Sí | 24 herramientas de lectura y 5 de escritura: crear venta o pedido, remito, comprobante en ARCA y cobro | OAuth; cada herramienta exige un permiso |
+| Eternum (Master Solutions) | Sí | Consultas de solo lectura y carga de pedidos de venta, que se graban solo si confirmás | Permisos por usuario; cargar pedidos viene apagado; auditoría |
+| YiQi | Sí | Consultar ventas, deudas, saldos e IVA; crear borradores y cambiar estados | Vista previa; «nada se escribe en el ERP sin tu confirmación» |
+| Corvus ERP | Sí | Consultar; crear y editar lo reversible; acciones irreversibles (facturar en ARCA, notas de crédito, borrados) | Lectura o escritura por módulo; lo irreversible con confirmación; registro |
+| Alegra | Sí | Según su página de producto, solo lectura: facturas, inventario, clientes y gastos | OAuth; autoriza un administrador |
+| Tango (Axoft) | No encontramos MCP oficial | API en Delta; Tango AI, un asistente dentro de Tango | Token de desarrollador |
+| Bejerman | No encontramos MCP oficial | API abierta para desarrolladores, como adicional | Con el proveedor |
+| Xubio | No encontramos MCP oficial (hay uno de terceros) | API oficial | Client ID y secret |
+| Colppy | No encontramos MCP oficial (hay un paquete de terceros, en alpha) | API oficial | Portal de desarrolladores |
+| Contabilium | No encontramos MCP oficial | API REST, desde el plan Full | Credenciales de API |
+
+Dos aclaraciones. **Mercado Pago** también publica un MCP, pero no es un sistema de gestión ni sirve para consultar las ventas o los cobros de tu negocio: su documentación lo presenta para integrar pagos (aplicaciones, credenciales, webhooks, usuarios de prueba). Y uno de terceros no es uno oficial: UsefulAPI ofrece un MCP de Xubio y aclara que es independiente, sin afiliación ni aval de Xubio.
+
+Las APIs de Xubio, Colppy, Contabilium y Alegra las comparamos en [Xubio, Colppy, Contabilium o Alegra + WhatsApp](/blog/conectar-xubio-colppy-contabilium-alegra-con-whatsapp-e-ia).
+
+## ¿Puedo conectar ChatGPT o Claude a Tango?
+
+No encontramos un MCP oficial de Axoft ni de Thomson Reuters (Bejerman). Lo publicado: Tango tiene APIs en Delta y **Tango AI**, un asistente dentro de Tango que, según [Duotach](https://duotach.com/blog/integrar-ia-tango-bejerman-dux) y [Pulso](https://usepulso.ai/recursos/tango-con-ia-sin-migrar), exige Delta 5. Bejerman informa una [API abierta](https://www.thomsonreuters.com.ar/es/productos/bejerman-erp.html) como adicional.
+
+Hay dos caminos: el asistente propio del sistema, si tu versión lo incluye, o una conexión a medida sobre la API (o una lectura de la base, si tenés acceso), con quien mantiene tu sistema. No podemos decirte que «ChatGPT con Tango» funcione de fábrica: no lo encontramos publicado. Más sobre [automatización e integración](/automatizacion-e-integracion).
+
+## Cómo se conecta en Claude y en ChatGPT
+
+Cada proveedor tiene su guía y los planes cambian seguido.
+
+- **Claude:** conector personalizado con la URL del MCP. Según [Anthropic](https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp), está en todos los planes (en Free, uno solo). En Team y Enterprise lo agrega un Owner y cada persona se conecta con su usuario.
+- **ChatGPT:** según [OpenAI](https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt), los servidores MCP personalizados están en Business y Enterprise/Edu, desde la web, y ya no hace falta el modo desarrollador (varias guías todavía lo mencionan). Si el sistema tiene plugin en el directorio, como La Pyme, se instala desde Plugins.
+
+## Qué permisos dar: lectura, escritura y aprobación
+
+El control tiene dos capas:
+
+1. **En el sistema:** qué operaciones autoriza la conexión, nunca más que tu usuario. En La Pyme se eligen por grupo (Ventas, Compras, Inventario y otros), no por herramienta.
+2. **En el asistente:** si cada herramienta pide aprobación o queda bloqueada. En Claude lo definís por herramienta (en Team y Enterprise lo fija el Owner). ChatGPT puede pedir confirmación en escrituras según los permisos y el contexto.
+
+Esta matriz combina ambas capas (ejemplos ilustrativos, no casos de clientes). Para el criterio de fondo, mirá [qué puede hacer solo un agente de IA y qué aprueba una persona](/blog/que-puede-hacer-solo-un-agente-de-ia-y-que-aprueba-una-persona).
+
+| Tipo de acción | Ejemplos | Permiso en el sistema | En el asistente | Quién decide |
+| --- | --- | --- | --- | --- |
+| Consultar | ¿Cuánto vendí este mes? ¿Quién me debe? | Lectura | Sin aprobación extra, si el dueño lo decide | Nadie, pero queda registrado |
+| Crear algo corregible | Borrador de orden de compra, presupuesto, alta de cliente | Escritura solo en ese grupo | Aprobación en cada uso | Una persona revisa |
+| Registrar plata | Cobranza de un cliente, pago a un proveedor | Escritura solo si hace falta | Aprobación obligatoria; sin «Always allow» | Una persona |
+| Acciones con ARCA | Emitir una factura o una nota de crédito | Escritura separada o bloqueada | Aprobación obligatoria o bloqueada | Una persona |
+| Borrar o cambiar precios | Borrar un comprobante, ajustar precios en masa | Mejor bloqueado | Bloqueada | Una persona, desde el sistema |
+
+### Empezá por lectura
+
+La Pyme lo dice así: «si recién empezás, autorizá sólo Lectura». Duotach recomienda «solo lectura por default». Con eso ya resolvés ventas del mes, stock a reponer o quién te debe. Qué ordenar antes de preguntar lo vemos en [cómo preguntarles a tus ventas, stock y cobranzas en castellano](/blog/preguntarle-a-tus-datos-con-ia-ventas-stock-cobranzas).
+
+### Escritura con aprobación
+
+Cuando haga falta registrar algo, que sea en pocos grupos y con una persona mirando. Algunos proveedores ya lo diseñan así (Corvus, Eternum, YiQi, como viste en la tabla). ¿Puede facturar sola? Depende del sistema y de cómo lo configures; lo prudente es que facturar, registrar cobros o cambiar precios lo apruebe una persona.
+
+### Una aprobación no siempre aparece
+
+Claude pide aprobación antes de usar una herramienta, salvo que la hayas marcado como «Always allow». Y Anthropic advierte que, durante Research, Claude puede usar herramientas de los conectores sin pedirla; recomienda desactivar las de escritura. En ChatGPT, la confirmación depende de los permisos y del contexto. Por eso el control no puede estar solo en el asistente: si no le diste escritura en el sistema, no la puede usar.
+
+## ¿Es seguro conectar ChatGPT o Claude a mi sistema de gestión?
+
+Depende de los permisos y de en quién confiás (para un agente conectado a tu sistema y a WhatsApp, la checklist completa está en [¿Es seguro conectar un agente de IA a tu sistema de gestión y tu WhatsApp?](/blog/es-seguro-conectar-agente-ia-sistema-whatsapp)):
+
+- **Solo servidores confiables.** Anthropic advierte que uno malicioso puede incluir instrucciones ocultas y que sus desarrolladores pueden cambiar cómo se comportan las herramientas. OpenAI, que uno no confiable puede exponer información o hacer que ChatGPT use herramientas de forma no deseada.
+- **Quién lo opera.** Uno de terceros no es el de tu proveedor: mirá quién lo mantiene y qué permisos pide.
+- **Qué datos entran a la conversación.** Lo que devuelve el conector pasa al asistente. El plugin de La Pyme para ChatGPT, por ejemplo, no permite ingresar ni consultar DNI, CUIL ni CUIT.
+- **Registro y revocación.** En Dux ves las conexiones activas y las revocás; Corvus registra cada acción.
+
+Es otro riesgo que el de pegar datos en un chat personal, que vimos en [la IA en las sombras](/blog/ia-en-las-sombras-empleados-chatgpt-agente-oficial-pyme).
+
+## La letra chica: los términos del proveedor de tu sistema
+
+SAP es un ejemplo, aunque no sea el sistema típico de una pyme argentina. Su [política de API](https://help.sap.com/doc/sap-api-policy/latest/en-US/API_Policy_latest.pdf) (v.4.2026a, sección 2.2.2) prohíbe usar sus APIs para integrarse con sistemas de IA generativa o semiautónomos que planifican, seleccionan o ejecutan secuencias de llamadas, salvo por las vías que SAP respalda.
+
+Eso no significa que SAP no admita MCP. Su [FAQ](https://d.dam.sap.com/x/UL9AiqH/SAP_API_Policy_FAQ_v1.3_June.pdf?inline=true&rc=19) (v1.3, junio 2026) nombra esas vías (MCP Gateway de SAP Integration Suite, servidores MCP de SAP vía Joule Studio y el protocolo A2A) y aclara que se pueden usar servidores MCP propios o de terceros si cumplen la política, sin soporte de SAP.
+
+No sabemos qué dicen los términos de tu sistema: preguntale al proveedor si permite que un asistente de IA use su API y con qué condiciones. Esto no es asesoramiento legal.
+
+## ¿Cuándo conviene un MCP a medida?
+
+Conviene cuando no hay MCP oficial pero sí una vía de acceso, cuando necesitás cruzar sistemas o querés exponer pocas operaciones controladas. Respondé antes:
+
+1. ¿Tu sistema ya tiene un MCP oficial? Si sí, empezá por ahí, con lectura.
+2. Si no, ¿tiene una API oficial o una base que se pueda leer sin tocar nada? Si no hay ninguna vía, no hay MCP posible; Duotach lo dice igual.
+3. ¿El proveedor permite que un asistente de IA use su API?
+4. ¿Qué preguntas querés responder? Elegí pocas operaciones, no «todo el sistema».
+5. ¿Necesitás cruzar datos de otros sistemas (tienda online, Mercado Libre, CRM)?
+6. ¿Qué queda en solo lectura y quién aprueba lo que toca plata, facturas o ARCA?
+7. ¿Dónde queda el registro y cómo se revoca el acceso?
+
+**Cómo leerlo:** con las siete respondidas, ya tenés el pedido para quien arme la conexión. Si el sistema lo entiende una sola persona, ayuda [documentarlo con IA](/blog/documentar-con-ia-sistema-viejo-pyme) antes.
+
+## Qué ya explican otros
+
+- **Duotach** (consultora de Buenos Aires): [Servidores MCP: qué son y cómo usarlos en tu empresa](https://duotach.com/blog/servidores-mcp-espanol) (16/8/2026), con seguridad, y [Claude with SAP and ERP over MCP](https://duotach.com/en/blog/claude-sap-erp-mcp) (3/11/2026, en inglés).
+- **PINEROX** (República Dominicana): [Cómo conectar ChatGPT o Claude a los datos de tu empresa sin perder el control](https://pinerox.com/guias/conectar-ia-con-mcp/) (24/10/2026), con planes, datos y buenas prácticas.
+- **Los propios sistemas:** sus páginas detallan herramientas y permisos.
+
+Acá sumamos una guía neutral con la tabla de sistemas, la matriz de permisos y la letra chica.
+
+## En resumen
+
+Fijate si tu sistema publica un MCP oficial, empezá por lectura, habilitá escritura solo donde haga falta (con aprobación en lo que toque plata, facturas o ARCA) y leé los términos de tu proveedor.
+
+En Nimbo diseñamos [integraciones y agentes de IA](/agentes-de-ia) conectados al sistema de gestión de la pyme. Si querés revisar tu caso, agendá un **[diagnóstico de 20 minutos, sin cargo](/diagnostico)**.
+
+## Preguntas frecuentes
+
+### ¿Qué es un MCP en un sistema de gestión?
+
+Un estándar para que un asistente de IA, como Claude o ChatGPT, use herramientas de otro sistema: ver el stock, correr un reporte o crear una venta.
+
+### ¿Qué sistemas de gestión argentinos se pueden conectar a Claude o ChatGPT?
+
+La Pyme, Dux, Minegon, Eternum, YiQi, Corvus y Alegra publican uno, según sus páginas (Dux y Alegra, de solo lectura). De Tango, Bejerman, Xubio, Colppy y Contabilium no encontramos uno (verificado el 10/12/2026).
+
+### ¿Puedo conectar ChatGPT o Claude a Tango o a Bejerman?
+
+No encontramos un MCP oficial. Tango tiene API y Tango AI; Bejerman, una API abierta como adicional. Se puede armar una conexión a medida, con quien mantiene el sistema.
+
+### ¿Es seguro conectar ChatGPT a mi sistema de gestión?
+
+Depende de los permisos y del servidor. Anthropic y OpenAI recomiendan conectar solo servidores confiables. Empezá por lectura y pedí aprobación para lo que toque plata, facturas o ARCA.
+
+### ¿Qué permisos le doy al asistente?
+
+En el sistema, qué operaciones autoriza la conexión (nunca más que tu usuario); en el asistente, si cada herramienta pide aprobación o está bloqueada. Empezá por lectura.
+
+### ¿La IA puede facturar o registrar cobranzas sola?
+
+Depende del sistema y de cómo lo configures. Corvus, Eternum y YiQi esperan tu confirmación; en otros depende de los ajustes del asistente. Lo prudente es que lo apruebe una persona.
+
+### ¿Cuándo conviene un MCP a medida?
+
+Cuando no hay MCP oficial pero sí una API o una base que se pueda leer, o cuando necesitás cruzar sistemas.
+
+### ¿Qué pasa con los términos de licencia de mi sistema?
+
+Pueden regular que una IA use su API; SAP es un ejemplo. Preguntale a tu proveedor qué permite y con qué condiciones.
+    `.trim(),
+  },
+
+  {
+    slug: 'mercado-libre-agentes-de-ia-vendedores',
+    title: 'Mercado Libre y los agentes de IA: qué bloquea su robots.txt, qué dicen sus términos y qué puede hacer tu pyme si vendés ahí',
+    description:
+      'Qué bloquea Mercado Libre a ChatGPT, Claude y Perplexity (robots.txt y términos) y qué puede hacer tu pyme si vendés ahí: API oficial y un canal propio.',
+    date: '2026-12-14',
+    category: 'Inteligencia Artificial',
+    readTime: '10 min',
+    content: `
+## Respuesta corta
+
+Mercado Libre cerró dos puertas a los agentes de IA que vienen de afuera. La **técnica** es su robots.txt (el archivo donde un sitio les indica a los robots qué pueden rastrear): pide a siete robots de OpenAI, Anthropic, Perplexity y Amazon que no entren a ninguna página. La **contractual** es la cláusula 12 de sus términos y condiciones (versión del 15 de octubre de 2026): prohíbe los bots, agentes y programas de IA, autónomos o semiautónomos, que operen en el sitio sin autorización expresa.
+
+Si vendés ahí, te quedan dos preguntas. Para **automatizar tu cuenta**, el camino previsto es la API oficial, no un bot que navegue el sitio. Para **aparecer cuando alguien le pregunta a una IA**, no hace falta irte: conviene sumar un canal propio con tus productos en texto.
+
+**Puntos clave**
+
+- El robots.txt de Mercado Libre Argentina bloquea por completo a siete robots: Amazonbot, PerplexityBot, Perplexity-User, ClaudeBot, Claude-User, GPTBot y ChatGPT-User. Esa lista ya figuraba en 2025.
+- No nombra a OAI-SearchBot (el buscador de ChatGPT), a Claude-SearchBot (el de Claude) ni a Googlebot.
+- La cláusula 12 alcanza a agentes «autónomos o semiautónomos», incluido el que te pide confirmar. Los términos permiten suspender una cuenta, pero no encontramos casos publicados.
+- Para automatizar: API oficial, y nunca tu usuario y tu clave en manos de un agente externo.
+
+¿Querés ver qué canal propio e integraciones te convienen? Lo revisamos en un **[diagnóstico de 20 minutos, sin cargo](/diagnostico)**.
+
+*Información verificada el 10 de diciembre de 2026.*
+
+## Qué pasó: dos puertas cerradas a los agentes de IA
+
+La noticia es de diciembre, pero sus piezas tienen fechas distintas:
+
+- **El robots.txt no es nuevo.** En Internet Archive, el 16 de junio de 2025 solo figuraba Amazonbot; el 1 de agosto de 2025 ya estaban los siete, y siguen igual en 2026. Lo nuevo es la noticia, no la lista.
+- **La cláusula 12 cambió el 15 de octubre de 2026.** Según La Radio Pública, que la comparó con una copia del 13 de octubre, antes hablaba solo de robots que extraen contenido; ahora suma «agentes» y programas de IA.
+- **La postura de la empresa es del 4 de noviembre.** En la llamada de resultados del tercer trimestre, el CEO Ariel Szarfsztejn dijo, según la [transcripción de Benzinga](https://www.benzinga.com/news/26/11/62900336/mercadolibre-q3-2026-earnings-call-transcript): «But for now we have decided not to provide our inventory to any external platform». En castellano: «por ahora decidimos no proporcionar nuestro inventario a ninguna plataforma externa» (traducción nuestra; la prensa lo resumió como «catálogo»). Dice «por ahora»: es una decisión de hoy.
+
+El robots.txt es una **instrucción** para robots: los que la respetan, no entran. Los términos son una **obligación** que aceptás al usar tu cuenta.
+
+## Qué robots bloquea el robots.txt de Mercado Libre (y cuáles no)
+
+Cada empresa de IA usa robots distintos: uno para entrenar, uno para su buscador y otro para las visitas que pide un usuario. Esto figura en el robots.txt de Mercado Libre Argentina, leído el 10 de diciembre de 2026:
+
+| Robot | Empresa | Para qué lo usa, según su documentación | En el robots.txt de ML Argentina |
+| --- | --- | --- | --- |
+| GPTBot | OpenAI | Entrenamiento de modelos | Disallow: / (todo el sitio) |
+| ChatGPT-User | OpenAI | Visitas pedidas por un usuario; OpenAI aclara que el robots.txt «may not apply» | Disallow: / |
+| OAI-SearchBot | OpenAI | Aparecer en la búsqueda de ChatGPT | No figura |
+| ClaudeBot | Anthropic | Entrenamiento | Disallow: / |
+| Claude-User | Anthropic | Visitas pedidas por usuarios de Claude | Disallow: / |
+| Claude-SearchBot | Anthropic | Búsqueda de Claude | No figura |
+| PerplexityBot | Perplexity | Mostrar y enlazar sitios | Disallow: / |
+| Perplexity-User | Perplexity | Visitas pedidas por usuarios; «generally ignores robots.txt» | Disallow: / |
+| Amazonbot | Amazon | Servicios de Amazon | Disallow: / |
+| Googlebot | Google | Índice de Google | No figura |
+| Bingbot | Microsoft | Índice de Bing | Grupo propio, bloqueos parciales |
+
+*Fuentes: robots.txt de Mercado Libre; documentación de [OpenAI](https://developers.openai.com/api/docs/bots), [Anthropic](https://support.claude.com/en/articles/8896518-does-anthropic-crawl-data-from-the-web-and-how-can-site-owners-block-the-crawler) y [Perplexity](https://docs.perplexity.ai/docs/resources/perplexity-crawlers). «No figura»: sin un grupo con su nombre.*
+
+Los que no figuran caen en el grupo general, el de «cualquier otro robot», que solo bloquea rutas puntuales (carrito, checkout, perfiles), no el sitio entero.
+
+Además, un robots.txt **no es un control de acceso**, y algunos sitios rechazan visitas en el servidor. La Radio Pública probó el 8 de diciembre con el nombre de 14 robots: 10 recibieron un error 403 (los siete del robots.txt, dos agentes de Meta y el de Common Crawl) y OAI-SearchBot, Claude-SearchBot, Googlebot y el agente de Mistral recibieron la página. Aclaran que copian el nombre, no las direcciones reales de los robots.
+
+## ¿Eso significa que tus productos no van a aparecer en ChatGPT?
+
+No, y conviene no exagerar. Los robots nombrados no deberían recorrer las publicaciones, pero eso no saca a Mercado Libre de las respuestas de IA:
+
+- **Los buscadores de ChatGPT y de Claude no están en la lista.** Según OpenAI, OAI-SearchBot es el que define si un sitio aparece en la búsqueda de ChatGPT.
+- **Hay otras vías:** Google, Bing y otras páginas que hablan de tus productos.
+- **Los datos más recientes van en otra dirección.** El [Radar IA eCommerce Argentina 2026 de Eleven](https://eleven.agency/radar-ia/ecommerce-argentina-2026/que-hacer/) (30 de noviembre de 2026) midió que Mercado Libre «está en el 23,3% de sus respuestas y se lleva el 56,5% de sus citas a tiendas» en ChatGPT, y concluyó que una ficha completa ahí es «la forma más probable de aparecer con link en ChatGPT». Es anterior a la noticia y no dice qué pasó después.
+
+Según La Radio Pública, lo que se complica es que un asistente abra la publicación para confirmar precio o stock. Para el vendedor: no depender de un solo lugar.
+
+## Qué dice la cláusula 12 de los términos y qué implica para tu cuenta de vendedor
+
+Así empieza la cláusula «12- Uso Automatizado del Sitio y Acceso a la Información» de los [términos y condiciones de uso](https://www.mercadolibre.com.ar/ayuda/terminos-y-condiciones-de-uso_991) (versión vigente: 15 de octubre de 2026):
+
+> «Queda prohibido el uso de sistemas automatizados como bots, spiders, scrapers, crawlers, agentes o cualquier otro software o servicio, incluidos los basados en inteligencia artificial, que actúen de forma autónoma o semiautónoma […] para acceder, interactuar, ejecutar operaciones de cualquier naturaleza, indexar, extraer, copiar […] cualquier contenido o funcionalidad del Ecosistema MELI, por cuenta propia o de terceros, sin la autorización expresa de Mercado Libre.»
+
+Tres cosas para leer:
+
+1. **«Semiautónomo» incluye al agente que te pide confirmar.** No alcanza con que una persona apruebe al final.
+2. **Nombra en especial lo que está detrás del inicio de sesión:** lo disponible solo con autenticación o credenciales. Tu cuenta de vendedor es eso.
+3. **«Autorización expresa» no tiene lista pública** que hayamos encontrado.
+
+Las consecuencias están escritas. Mercado Libre se reserva el derecho de «limitar o bloquear» el sistema automatizado, y el incumplimiento habilita acciones «sin perjuicio de suspender o restringir el acceso al sitio». La cláusula 7 permite, ante un incumplimiento, «advertir, suspender, restringir o inhabilitar temporal o definitivamente» la cuenta.
+
+Eso dice el texto. **No** encontramos casos publicados de cuentas suspendidas por usar un agente, así que no decimos que pase. No somos abogados: ante una duda puntual, consultá con Mercado Libre o con tu asesor.
+
+## Qué automatizaciones puede usar un vendedor
+
+No hay una lista oficial de automatizaciones «autorizadas»: esto son ejemplos frecuentes frente a lo que dicen las reglas.
+
+| Qué querés automatizar | Cómo | Qué dicen las reglas |
+| --- | --- | --- |
+| Sincronizar stock, precios y pedidos con tu sistema de gestión | API oficial, con una aplicación que vos autorizás, o un integrador que la use | Es el camino previsto por el Programa de Desarrolladores |
+| Responder preguntas o recibir recomendaciones dentro de la plataforma | Herramientas de Mercado Libre, como su asistente para vendedores (Seller Assistant) | Son de la propia plataforma |
+| Responder, publicar o cambiar precios con un bot que navega el sitio o tu cuenta | Bot o agente de navegador fuera de la API | Cláusula 12: prohibido sin autorización expresa |
+| Vigilar precios de la competencia copiando publicaciones | Scraping | Cláusula 12 y punto 7.6 de los términos de desarrolladores |
+| Darle tu usuario y clave a un agente externo | Agente que usa tu sesión | La cláusula 12 nombra lo que está detrás del inicio de sesión |
+
+*Fuentes: términos de uso del sitio; términos del Programa de Desarrolladores (leímos la versión de Chile; la de Argentina no estaba disponible).*
+
+- **La API tiene sus permisos.** Según la [documentación de autenticación](https://developers.mercadolibre.com.ar/es_ar/autenticacion-y-autorizacion), usa OAuth 2.0: autorizás a la aplicación (solo lectura o lectura y escritura) sin revelar tu clave, y podés revocarla.
+- **Incluso por la API hay reglas.** Las [buenas prácticas](https://developers.mercadolibre.com.ar/buenas-practicas-para-uso-de-la-plataforma) piden no hacer web crawling y advierten que el mal uso puede traer sanciones a las cuentas de vendedores.
+
+Si alguien te ofrece automatizar tu cuenta, preguntale: ¿lo hace **por la API oficial** o navegando el sitio?, ¿usa una **aplicación que yo autoricé** y puedo revocar?, ¿me pide **mi usuario y mi clave**? Si «navega el sitio» o «pasame tu clave», queda del lado que la cláusula 12 menciona de forma expresa.
+
+## Un canal propio que las IA puedan leer, sin dejar Mercado Libre
+
+La segunda pregunta es de visibilidad. Nadie puede prometerte que una IA te recomiende, pero podés **poner tus productos donde las IA puedan leerlos**, además de Mercado Libre. Revisá:
+
+1. ¿Tenés una tienda o web donde estén tus productos, con precio, stock, envío y garantía escritos en texto, no solo en imágenes?
+2. ¿Esas páginas tienen datos estructurados de producto?
+3. ¿Tu robots.txt deja entrar a OAI-SearchBot, Claude-SearchBot, PerplexityBot y Googlebot? Revisalo en tudominio.com/robots.txt: algunos plugins de seguridad bloquean robots sin que lo notes.
+4. ¿Tu ficha de Google Business está completa y coincide con tu web? Hay una guía de [SEO local en Argentina](/blog/seo-local-argentina-como-aparecer-en-google).
+5. ¿El stock es el mismo en Mercado Libre, en tu tienda y en tu sistema de gestión? Si no, vas a ofrecer lo que no tenés: mirá [cómo sincronizar el stock de Tiendanube y Mercado Libre con tu sistema de gestión](/blog/sincronizar-stock-tiendanube-mercado-libre-sistema-de-gestion).
+6. ¿Probaste preguntarle a ChatGPT, Claude y Perplexity por tu producto y anotaste qué fuentes citan?
+
+Cada «no» es un lugar por donde empezar. Si todavía no tenés web, empezá por [por qué tu negocio necesita una página web](/blog/por-que-tu-negocio-necesita-una-pagina-web).
+
+WhatsApp sirve para cerrar la venta con el cliente que ya llegó, pero no es lo que leen las IA para recomendar. Y un canal propio no garantiza que te citen: es la condición para poder ser leído.
+
+## Qué ya explican otros
+
+- **La Radio Pública** ([8/12/2026](https://laradiopublica.com.ar/mercado-libre-chatgpt-claude-perplexity-agentes-ia-comprar-terminos-de-uso/)): la nota más precisa que vimos sobre robots.txt, errores 403 y cláusula 12, desde el lado del comprador.
+- **Zeroazul** ([8/12/2026](https://zeroazul.com/blog/mercado-libre-bloquea-agentes-ia-chatgpt-claude)): guía para vendedores de Colombia, con tienda propia en Shopify. Pone el foco en la visibilidad de la tienda propia en Shopify; los datos de Eleven dan el contexto argentino.
+- **Eleven** ([Radar IA eCommerce Argentina 2026](https://eleven.agency/radar-ia/ecommerce-argentina-2026/que-hacer/)): mide cómo aparecen las tiendas argentinas en ChatGPT, AI Overviews y Gemini.
+
+Acá juntamos las dos preguntas del vendedor argentino: qué automatización puede usar y cómo tener un canal propio legible para las IA.
+
+## En resumen
+
+Mercado Libre cerró dos puertas: el robots.txt, que ya estaba desde 2025 y deja afuera a siete robots (no a los buscadores de ChatGPT y de Claude), y la cláusula 12, que desde el 15 de octubre prohíbe agentes de IA que operen en el sitio sin autorización expresa. Para automatizar, la API oficial. Para ser visible, un canal propio con tus productos en texto y el mismo stock. Como la postura es «por ahora», revisá estas reglas cada tanto.
+
+En Nimbo ayudamos a pymes a conectar canales, sistemas y agentes de IA: mirá [automatización e integración](/automatizacion-e-integracion) y [agentes de IA](/agentes-de-ia). Si querés revisar tu caso, agendá un **[diagnóstico de 20 minutos, sin cargo](/diagnostico)**.
+
+## Preguntas frecuentes
+
+### ¿Mercado Libre bloqueó a ChatGPT?
+
+Su robots.txt pide a siete robots que no entren a ninguna página, entre ellos GPTBot y ChatGPT-User, y sus términos (versión del 15/10/2026) prohíben los agentes de IA que operen en el sitio sin autorización expresa. No nombra a OAI-SearchBot, Claude-SearchBot ni Googlebot.
+
+### ¿Desde cuándo está ese bloqueo en el robots.txt?
+
+Al menos desde el 1 de agosto de 2025: la copia de Internet Archive de ese día ya tiene los siete robots (el 16 de junio solo figuraba Amazonbot). Lo nuevo es la cláusula 12, vigente desde el 15 de octubre de 2026.
+
+### ¿Mis productos de Mercado Libre pueden aparecer en ChatGPT?
+
+Pueden. El robots.txt limita a ciertos robots, pero no borra a Mercado Libre de las respuestas de IA: Eleven lo midió en el 23,3% de las de ChatGPT el 30/11/2026, antes de la noticia. Para no depender de un solo lugar, sumá un canal propio.
+
+### ¿Puedo usar un bot o un agente de IA para responder preguntas en Mercado Libre?
+
+Depende de cómo funcione. Con la API oficial y una aplicación que vos autorizás, es el camino previsto. Si entra a tu cuenta como una persona o te pide usuario y clave, la cláusula 12 lo prohíbe sin autorización expresa.
+
+### ¿Me pueden suspender la cuenta por usar un agente de IA?
+
+Los términos permiten advertir, suspender o inhabilitar una cuenta ante un incumplimiento (cláusula 7). No encontramos casos publicados por esto. Ante una duda concreta, consultá con Mercado Libre.
+
+### ¿La API de Mercado Libre está permitida?
+
+Es el camino previsto: existe para integrar aplicaciones con Mercado Libre, con tu autorización mediante OAuth 2.0. Tiene sus propias reglas (los términos de desarrolladores prohíben el scraping): «por API» no significa «todo vale».
+
+### ¿Tengo que dejar Mercado Libre y abrir una tienda propia?
+
+No. Conviene sumar un canal propio con catálogo, precio y stock en texto, un robots.txt que deje entrar a los buscadores de las IA y el mismo stock en todos los canales.
+
+### ¿El MCP de Mercado Pago sirve para que una IA venda mis productos?
+
+No. Es una herramienta para desarrolladores que integran cobros (documentación, aplicaciones, pruebas de pago). No es una vía para que una IA compre ni recomiende tus productos.
+    `.trim(),
+  },
+
+  {
+    slug: 'agente-de-ia-o-automatizacion-reglas-fijas',
+    title: '¿Agente de IA o automatización con reglas fijas? Cómo elegir para cada proceso de tu pyme (y por qué conviene combinarlos)',
+    description:
+      'Agente de IA o automatización con reglas fijas: una tabla para decidir por proceso según previsibilidad, costo, registro y revisión, y cómo combinarlos.',
+    date: '2026-12-14',
+    category: 'Automatización & IA',
+    readTime: '10 min',
+    content: `
+## Respuesta corta
+
+Querés automatizar un proceso y alguien te dice que le pongas un agente de IA. Antes de decidir, mirá qué hace cada paso. La respuesta depende del paso. Si podés escribirlo como «si pasa esto, hacé aquello», alcanzan las reglas fijas. Si hay que entender un texto, un documento o una conversación, conviene un paso de IA ahí. Un agente tiene sentido cuando el camino cambia según lo que va encontrando. Y en muchos procesos conviene combinar: la IA lee o clasifica, las reglas fijas ejecutan y una persona aprueba lo que tiene consecuencias.
+
+**Puntos clave**
+
+- **La diferencia de fondo es quién decide el camino:** quien armó las reglas fijas o el modelo de IA, en cada caso y dentro de límites.
+- **Tres piezas, y cuatro criterios para elegir:** previsibilidad, costo por ejecución, qué queda registrado y quién revisa.
+- **Un flujo y un agente no son alternativas.** Una herramienta de flujos como n8n puede tener un nodo de agente adentro.
+- **Un agente «para todo» no conviene:** donde alcanzan las reglas, suma variación, costo por uso y más cosas para revisar.
+
+¿Querés ver qué pieza va en cada paso? Lo vemos en un **[diagnóstico de 20 minutos, sin cargo](/diagnostico)**.
+
+*Información verificada el 9 de diciembre de 2026.*
+
+## Tres piezas, no dos: reglas fijas, paso de IA y agente
+
+Entre la automatización con reglas fijas y el agente hay un caso intermedio: un paso de IA dentro de un flujo.
+
+| Pieza | Quién decide los pasos | Sirve para | Límite principal |
+| --- | --- | --- | --- |
+| **Automatización con reglas fijas** | Quien arma el flujo, de antemano | Tareas repetitivas con entradas ordenadas: copiar datos entre sistemas, avisos, recordatorios, validaciones | Se traba si la entrada cambia de forma o no estaba prevista |
+| **Paso de IA dentro de un flujo** | El flujo fija el camino; la IA resuelve un punto | Leer un PDF, extraer datos, clasificar un mail o un mensaje, redactar un borrador | Lo que devuelve la IA hay que validarlo antes de usarlo |
+| **Agente de IA** | El modelo, en cada caso, dentro de límites | Tareas de varios pasos donde el camino depende de lo que se encuentra, conversaciones abiertas, excepciones | Menos previsible; costo por uso variable; necesita permisos, registro y revisión en lo sensible |
+
+Las definiciones largas y los controles mínimos de un agente están en **[Agentes de IA para pymes: qué hacen y cómo implementarlos](/blog/agentes-de-ia-para-pymes-como-implementarlos)**.
+
+## La diferencia de fondo: quién decide el camino
+
+[Anthropic, en *Building effective agents*](https://www.anthropic.com/research/building-effective-agents) (diciembre de 2024), separa dos tipos de sistemas. En los *workflows*, el modelo y las herramientas siguen caminos definidos de antemano en el código. En los *agentes*, el modelo dirige de forma dinámica su propio proceso y el uso de herramientas.
+
+La [guía práctica de OpenAI para construir agentes](https://openai.com/business/guides-and-resources/a-practical-guide-to-building-ai-agents/) da tres señales para considerar un agente: decisiones complejas, reglas difíciles de mantener y mucho dato no estructurado. Si no se cumplen, dice, «una solución determinista puede alcanzar»: reglas fijas.
+
+Para las «variaciones que un flujo rígido no entiende» que menciona el post de implementación, muchas veces alcanza con poner IA solo en el paso que interpreta.
+
+## Tabla de decisión por proceso: cuatro criterios
+
+Usala paso por paso, no para el proceso entero.
+
+| Criterio | Reglas fijas | Paso de IA dentro de un flujo | Agente de IA |
+| --- | --- | --- | --- |
+| **Previsibilidad** | Alta: misma entrada, mismo resultado | El camino es fijo; el resultado del paso de IA puede variar y se valida con reglas | Menor: puede elegir pasos distintos en cada corrida |
+| **Costo por ejecución** | Previsible: pasos fijos, sin llamadas a un modelo | Se suma el uso del modelo solo en ese paso | Puede ser más alto y variable si hace varios pasos o llamadas a herramientas |
+| **Qué queda registrado** | Cada paso y su resultado, fácil de seguir | Entrada, salida de la IA y resultado de la validación | Conviene registrar qué herramientas usó, con qué datos y qué decidió |
+| **Quién revisa** | Nadie, salvo que una regla mande el caso a revisión | Una persona revisa lo extraído o clasificado cuando hay riesgo | Una persona en acciones sensibles o irreversibles, y cuando falla varias veces |
+
+El costo va solo en términos cualitativos. Para «Quién revisa», usá el semáforo de **[Qué puede hacer solo un agente de IA y qué aprueba una persona](/blog/que-puede-hacer-solo-un-agente-de-ia-y-que-aprueba-una-persona)**.
+
+## Procesos típicos de una pyme: qué pieza va en cada paso
+
+Son **ejemplos ilustrativos**, no casos de clientes.
+
+| Proceso (ejemplo) | Dispara y mueve datos | Lee / extrae / clasifica | Ejecuta (carga, factura, paga) | Revisa |
+| --- | --- | --- | --- | --- |
+| **Cargar facturas de proveedores** | Reglas: llega el mail con el PDF | IA: lee el PDF y extrae los datos | Reglas: validan CUIT, CAE, duplicados y sumas, y cargan si todo cierra | Persona: lo que no valida |
+| **Pedidos que llegan por WhatsApp** | Reglas: llega el mensaje | IA o agente: entiende el pedido escrito de cualquier forma | Reglas: cargan el pedido en el sistema con precios y stock del sistema | Persona: pedidos dudosos o condiciones especiales |
+| **Conciliación bancaria** | Reglas: entran el extracto del banco y el reporte de Mercado Pago | La herramienta propone pares comparando fecha, importe y referencia | Reglas: marcan conciliado lo que cierra | Persona: lo que no cierra |
+| **Pago a proveedores** | Reglas: facturas cargadas en el sistema | Controles: duplicados, CUIT, importes inusuales | Reglas: arman el lote de transferencias | Persona: aprueba antes de que salga la plata |
+| **Reclamos por mail o WhatsApp** | Reglas: llega el mensaje | IA: clasifica el motivo y prepara un borrador | Reglas: derivan al área que corresponde | Persona: responde o aprueba el borrador |
+| **Recordatorio de vencimiento** | Reglas: llega la fecha | No hace falta IA | Reglas: envían el mensaje con plantilla | Nadie, salvo cambio de plantilla |
+| **Consulta abierta de un cliente por WhatsApp** | Reglas: llega el mensaje | Agente: interpreta y consulta la información del negocio | Reglas: acciones acotadas (consultar stock, registrar la consulta) | Persona: descuentos, reclamos, lo que compromete plata |
+
+En la carga de facturas, la IA entra solo para leer el PDF (**[Cargar las facturas de proveedores sin tipear](/blog/cargar-facturas-de-proveedores-con-ia-erp-sircip)**). En la **[conciliación bancaria](/blog/conciliacion-bancaria-automatica-ia-pyme)** lo que no cierra va a una persona, y en el **[pago a proveedores](/blog/pago-a-proveedores-automatizado-ia-lote-de-pagos)** una persona aprueba el lote antes de que salga la plata.
+
+## El patrón que conviene en muchos procesos: la IA lee, las reglas ejecutan, una persona aprueba
+
+Se repite un esquema de cuatro pasos:
+
+1. **Dispara una regla:** llega un mail, un mensaje, un archivo o una fecha.
+2. **La IA lee, extrae o clasifica**, solo en el paso donde hace falta entender texto o documentos.
+3. **Las reglas fijas validan y ejecutan:** cargan, facturan o preparan el pago con controles escritos.
+4. **Una persona aprueba** lo que tiene consecuencias (pagos, descuentos, envíos a clientes) y lo que no pasó los controles.
+
+En la carga de facturas: llega el PDF, la IA extrae los datos, las reglas validan CUIT, CAE, duplicados y sumas, y lo que no pasa un control lo revisa una persona.
+
+### Por qué no dejar que la IA ejecute sola un pago o una factura
+
+Según la guía de OpenAI, conviene que intervenga una persona cuando el agente falla varias veces seguidas y cuando la acción es sensible, irreversible o de alto riesgo, como cancelar pedidos, autorizar reembolsos grandes o hacer pagos. En una pyme, lo que mueve plata (pagar, emitir o anular una factura, aplicar un descuento) lo ejecutan reglas validadas o lo aprueba una persona.
+
+## ¿Por qué el agente de IA responde distinto cada vez?
+
+Hacés la misma pregunta dos veces y la respuesta cambia, o toma otro camino. Los modelos de IA generan respuestas de forma probabilística y pueden variar de una corrida a otra; según el [blog de n8n](https://blog.n8n.io/deterministic-ai/), es poco probable obtener la misma respuesta aunque uses exactamente el mismo pedido en el mismo modelo. Un agente, además, elige qué pasos y herramientas usar en cada corrida. Las reglas fijas no varían así. Para manejarlo:
+
+- **Acotá el paso con IA:** una tarea chica y clara (leer, clasificar, extraer).
+- **Pedí una salida con formato fijo:** campos separados para fecha, importe y CUIT, no texto libre.
+- **Validá con reglas lo que devuelve:** si el CUIT no tiene el formato correcto o los importes no suman, no se usa.
+- **Registrá lo que hizo:** qué entró, qué devolvió y qué decidió.
+
+## ¿n8n o un agente de IA?
+
+No son alternativas. n8n es una herramienta para armar flujos de automatización, y un flujo de n8n puede tener un nodo de agente de IA adentro.
+
+Su [documentación oficial](https://docs.n8n.io/build/integrate-ai/understand-ai-components/agents-vs-chains) distingue, dentro de un flujo, un agente (decide qué herramientas usar) de una cadena (una secuencia de llamadas al modelo sin herramientas). Y en su [blog](https://blog.n8n.io/deterministic-ai/) propone un enfoque híbrido: reglas fijas donde hace falta seguridad y costo previsible, IA donde hace falta razonar, y revisión humana en acciones sensibles.
+
+La pregunta útil es **«¿en qué pasos de mi flujo dejo decidir al modelo?»**.
+
+## El error de poner un agente «para todo»
+
+Es tentador ponerle un agente a tareas que las reglas resuelven bien, como mandar recordatorios o copiar datos entre planillas. Ahí suma variación, consumo por cada llamada al modelo y más revisión.
+
+Anthropic recomienda la solución más simple posible y aumentar la complejidad solo cuando hace falta: la autonomía de los agentes implica costos más altos y la posibilidad de errores que se acumulan.
+
+**El error opuesto también existe:** forzar reglas fijas en una conversación abierta por WhatsApp, donde cada cliente escribe a su manera. La comparación entre chatbot y agente está en **[Agentes de IA vs. Chatbots](/blog/agentes-de-ia-vs-chatbots)**.
+
+## Qué ya explican otros
+
+Varias notas en español ya comparan agente de IA y automatización, y recomiendan combinar:
+
+- **[Grupo La Red](https://www.grupolared.com.ar/blog/agentes-de-ia-en-pymes-el-costo-oculto-de-automatizar-mal)** (diciembre de 2026): propone flujos con reglas claras, usar la IA «únicamente en los puntos donde realmente aporta valor» y una «automatización híbrida» con n8n o Make.
+- **[loco22](https://www.loco22.com/blog/agentes-ia-vs-automatizacion-simple)** (agosto de 2026): compara el flujo de reglas fijas con el agente conversacional y describe un caso intermedio, un flujo que dispara un agente solo cuando hace falta.
+- **[Signos](https://signos.agency/post/agentes-de-ia-para-empresas)** (noviembre de 2026): compara chatbot de reglas, automatización y agente según quién decide el camino.
+
+## En resumen
+
+No elijas para el proceso entero: elegí paso por paso. En muchos procesos, la mejor combinación es que la IA lea o clasifique, que las reglas ejecuten y que una persona apruebe lo sensible.
+
+**Checklist para elegir la pieza de cada paso**
+
+1. Escribí el proceso en pasos, del disparador al resultado.
+2. **¿Puedo escribir la regla completa?** Si sí, reglas fijas.
+3. **¿El paso necesita entender texto, documentos o conversaciones?** Si sí, un paso de IA, con salida en formato fijo.
+4. **¿El camino cambia según lo que se encuentra, en varios pasos?** Recién ahí evaluá un agente, con permisos y límites.
+5. **¿La acción tiene consecuencias (pagar, facturar, mandar algo a un cliente)?** Que la ejecuten reglas validadas o la apruebe una persona.
+6. Definí **qué queda registrado** en cada paso y **quién revisa** las excepciones.
+
+En Nimbo ayudamos a pymes a decidir qué pieza va en cada paso de un proceso (reglas, IA o agente), con controles y revisión humana. Podés ver cómo trabajamos [agentes de IA](/agentes-de-ia) y [automatización e integración](/automatizacion-e-integracion).
+
+Si querés aplicar esta checklist a un proceso tuyo, agendá un **[diagnóstico de 20 minutos, sin cargo](/diagnostico)**.
+
+## Preguntas frecuentes
+
+### ¿Cuál es la diferencia entre un agente de IA y una automatización?
+
+Una automatización con reglas fijas sigue pasos definidos de antemano: con la misma entrada, hace siempre lo mismo. Un agente de IA usa un modelo que decide qué pasos y herramientas usar en cada caso, dentro de límites.
+
+### ¿Agente de IA o automatización: cuál le conviene a mi pyme?
+
+Depende de cada paso. Si podés escribirlo como «si pasa esto, hacé aquello», alcanzan las reglas fijas. Si hay que entender texto, documentos o conversaciones, conviene un paso de IA. Un agente tiene sentido cuando el camino cambia en varios pasos, con revisión humana en lo sensible.
+
+### ¿Se pueden combinar un agente de IA y una automatización?
+
+Sí. Un patrón habitual: una regla dispara el proceso, la IA lee, extrae o clasifica, las reglas fijas validan y ejecutan, y una persona aprueba lo que tiene consecuencias.
+
+### ¿Por qué el agente de IA responde distinto cada vez?
+
+Porque los modelos de IA generan respuestas de forma probabilística y un agente, además, elige qué pasos y herramientas usar en cada corrida. Ayuda acotar el paso con IA, pedir una salida con formato fijo y validar con reglas lo que devuelve.
+
+### ¿n8n o un agente de IA?
+
+No son alternativas. n8n arma flujos de automatización y puede incluir un paso con IA o un nodo de agente. La decisión es en qué pasos del flujo dejás decidir al modelo.
+
+### ¿Qué pasa si pongo un agente para todo?
+
+Donde alcanzan las reglas, suma variación, costo por uso y más revisión. El error opuesto, forzar reglas fijas en una conversación abierta, también existe.
+
+### ¿Quién revisa lo que hace la IA?
+
+Depende del riesgo. En pasos de reglas fijas, nadie, salvo que una regla mande el caso a revisión. En un paso de IA, una persona cuando hay riesgo. En un agente, una persona en acciones sensibles o irreversibles, como pagos. Ver el semáforo de [qué puede hacer solo un agente de IA y qué aprueba una persona](/blog/que-puede-hacer-solo-un-agente-de-ia-y-que-aprueba-una-persona).
+    `.trim(),
+  },
+
+  {
+    slug: 'agente-de-whatsapp-por-suscripcion-o-a-medida',
+    title: '¿Agente de WhatsApp por suscripción o agente a medida conectado a tu sistema? Cuál le conviene a tu pyme',
+    description:
+      '¿Te conviene un agente de WhatsApp por suscripción o uno a medida conectado a tu sistema? Cinco criterios para decidir y una tabla para comparar a 12 meses.',
+    date: '2026-12-14',
+    category: 'Inteligencia Artificial',
+    readTime: '10 min',
+    content: `
+## Respuesta corta
+
+Depende de cinco cosas: cuántas conversaciones tenés, de dónde tiene que leer el agente el stock y los precios (del panel de la plataforma o de **tu** sistema de gestión), si tu proceso tiene reglas propias, de quién quedan los datos y el número si cambiás de proveedor, y cuánto sale cada opción a 12 meses. Y no son opuestos: hay suscripciones que dicen conectarse a tu sistema y planes «a medida» dentro de las propias plataformas.
+
+**Puntos clave**
+
+- Un agente por suscripción es una plataforma lista que pagás por mes. Uno a medida se arma para tu operación y se conecta a tus sistemas, y también suele tener un abono mensual.
+- Precios de lista leídos el 8/12/2026: Awam, Inicial ARS 75.900/mes (referencia: unos USD 49) y Pro ARS 184.900/mes (referencia: unos USD 119). Bravilo, Starter USD 179/mes y Pro por USD 20 más. Los mensajes de WhatsApp los cobra Meta aparte.
+- Pedí ver la conexión con **tu** sistema y con datos reales. Antes de firmar, preguntá a nombre de quién está la cuenta de WhatsApp y si podés exportar tus datos.
+- Ninguna opción es siempre más barata: depende del volumen y de lo que haya que conectar.
+
+¿Querés ver qué opción tiene sentido para tu operación? Lo vemos en un **[diagnóstico de 20 minutos, sin cargo](/diagnostico)**.
+
+## Dos formas de contratar un agente de WhatsApp (y por qué no son opuestas)
+
+**Suscripción:** una plataforma lista. Elegís un plan y pagás todos los meses; según el plan, hay cupo de conversaciones o no.
+
+**A medida:** se diseña para tu proceso y se conecta a los sistemas que ya usás. Tampoco es un pago único: la estructura habitual es una puesta en marcha, un abono mensual y los consumos (Meta, uso de IA).
+
+Hay zonas grises. Bravilo, que es una suscripción, afirma en su página de precios que «se conecta con tus planillas y tu sistema». Awam, además, es un sistema de gestión con stock, caja y facturación con ARCA. Y los dos tienen un plan «a medida»: Empresa en Awam y Business en Bravilo. Por eso conviene elegir con criterios, no como una pelea.
+
+Si tu duda es otra, hay posts para eso: [el agente de Meta o uno conectado a tu sistema](/blog/agente-de-ia-de-meta-whatsapp-vs-agente-integrado), [si te alcanza un CRM de WhatsApp](/blog/crm-whatsapp-kommo-bitrix24-o-agente-ia) o [qué diferencia a un agente de un chatbot](/blog/agentes-de-ia-vs-chatbots).
+
+## Qué publican hoy Awam y Bravilo (precios de lista, 8/12/2026)
+
+Estos son los precios de sus páginas oficiales:
+
+| Plataforma | Plan | Precio publicado | Qué dice la página que incluye (resumen) |
+| --- | --- | --- | --- |
+| Awam | Inicial | **ARS 75.900/mes** (referencia: «unos USD 49 por mes») | Agente configurado por vos; catálogo, stock y precios; pedido con link de pago. Cupo: 300 conversaciones con IA, 1 número, 1 usuario |
+| Awam | Pro | **ARS 184.900/mes** (referencia: «unos USD 119 por mes») | Todo lo de Inicial, más campañas, caja, facturación con ARCA, Tiendanube y Mercado Libre. Cupo: 2.000 conversaciones con IA, 3 números, 10 usuarios |
+| Awam | Empresa | A medida | «Sucursales, integraciones a medida y puesta en marcha con el equipo» |
+| Bravilo | Starter | **USD 179/mes** | La configurás vos, paso a paso. «WhatsApp, Instagram y Messenger sin límite» |
+| Bravilo | Pro | «Por USD 20 más» (la página muestra USD 199/mes) | La configura su equipo: «Conectamos WhatsApp, sistema y precios»; acompañamiento |
+| Bravilo | Business | Consultar | «Conexiones a medida, con sistemas viejos»; varias sucursales o números |
+
+*Fuentes: [Awam, precios](https://www.awam.lat/pricing) y [Bravilo, precios](https://braviloai.com/precios), leídas el 8/12/2026 y vueltas a mirar el 14/12/2026 (sin cambios en los precios de los planes). Awam aclara que sus precios son en pesos argentinos y que el valor en dólares es una referencia. Bravilo publica en dólares. Pueden cambiar.*
+
+Otros datos: Awam da 10% menos por pago anual, vende 100 conversaciones extra por USD 10 y ofrece 7 días de prueba sin tarjeta. Bravilo da 25% de descuento por pago anual. [iProfesional](https://www.iprofesional.com/negocios/470773-como-funciona-awam-la-ia-para-que-comercios-vendan-mas-por-whatsapp) (4/12/2026) contó los planes de Awam en dólares, y [Puntal](https://www.puntal.com.ar/startup/la-startup-rio-cuarto-que-ayuda-vender-y-que-2027-quiere-facturar-us-1-millon-n269442) (5/12/2026) citó a Bravilo: «arrancan desde 179 dólares por mes».
+
+## Los cinco criterios para decidir
+
+### 1. Volumen de conversaciones
+
+Awam cuenta como conversación «una sesión de 24 horas cuando el vendedor IA responde a un cliente», con cupos de 300 y 2.000. Si te pasás, podés sumar 100 conversaciones por USD 10 o pasar de plan. Bravilo dice «sin límite de mensajes». Ojo: ese cupo **no es** el tramo gratis de Meta, que es otro renglón; el detalle está en [WhatsApp Business API ya no es gratis dentro de las 24 horas](/blog/whatsapp-business-api-precio-2026-ventana-24-horas-agente-ia).
+
+### 2. Si tiene que leer stock, precios o saldos de tu sistema
+
+La pregunta no es si la plataforma «tiene stock», sino **dónde está el dato que usa el agente**: en el panel de la plataforma o en tu sistema de gestión.
+
+Bravilo nombra en su página de integraciones Tango, Bejerman, Flexxus, Odoo, SAP, Xubio, Excel y Google Sheets, entre otros; los sistemas sin conector estándar van por Business. Awam recibe el catálogo de otro sistema «por API o leyendo un archivo» y aclara que «para el resto no hay una API pública». Pedí una prueba con **tu** sistema y preguntá cada cuánto se actualiza el dato. Cómo se conecta un sistema de gestión lo contamos en [Xubio, Colppy, Contabilium o Alegra + WhatsApp](/blog/conectar-xubio-colppy-contabilium-alegra-con-whatsapp-e-ia).
+
+### 3. Procesos particulares
+
+Listas por cliente, mínimos de compra, zonas de reparto, aprobación de descuentos, reglas de derivación. Si tu proceso entra en lo que la plataforma configura, una suscripción puede alcanzar. Si hay pasos propios, o el agente tiene que escribir en tu sistema, pesa más un trabajo a medida o un plan «a medida» de la plataforma. Escribí tres o cuatro situaciones reales, excepciones incluidas, y pedile a cada proveedor que muestre cómo las resolvería.
+
+### 4. De quién son los datos, la configuración y el número
+
+Preguntas para cualquier proveedor: ¿la cuenta de WhatsApp Business y el medio de pago de Meta están a nombre de mi empresa? ¿Puedo exportar conversaciones, contactos y catálogo? ¿Me llevo la configuración del agente? ¿Qué pasa con mis datos si cancelo?
+
+Lo que verificamos: los [términos de Awam](https://www.awam.lat/terms-of-service) dicen que el contenido que subas (catálogo, configuraciones, mensajes) sigue siendo tuyo, y su [política de privacidad](https://www.awam.lat/privacy-policy) dice que, si cancelás, eliminan o anonimizan tus datos personales dentro de los 30 días, salvo obligación legal. Awam y Bravilo dicen que seguís usando tu mismo número. De Bravilo no encontramos términos publicados sobre exportación o propiedad de la configuración: preguntáselo a ellos.
+
+### 5. Costo total a 12 meses: lo fijo y los consumos
+
+**Lo fijo** es la suscripción mensual o, a medida, la puesta en marcha más el abono. **Los consumos** son los mensajes que cobra Meta, el uso de IA si va aparte, las conversaciones extra y las herramientas. Proveedores a medida como [Gleering](https://gleering.com.ar/automatizaciones/) y [Nodolab](https://nodolab.com.ar/agentes/) publican esa misma estructura: puesta en marcha, mensual y consumos aparte.
+
+## Costo total a 12 meses: una planilla para completar con tus números
+
+Pedí la propuesta por escrito de cada proveedor y completá una planilla como esta. No pusimos cifras del lado a medida ni totales: los armás vos.
+
+| Renglón | Agente por suscripción | Agente a medida conectado a tu sistema |
+| --- | --- | --- |
+| Puesta en marcha (una vez) | Según el plan: en Bravilo Starter la configurás vos, en Pro la arma su equipo | Cotización del proveedor |
+| Abono o suscripción mensual × 12 | Precio de lista del plan, en la moneda en que se factura | Abono mensual del proveedor |
+| Conversaciones o mensajes extra | Si superás el cupo (Awam: USD 10 cada 100 conversaciones) | Según lo que acuerde el proveedor |
+| Mensajes de WhatsApp (Meta) | Aparte, según categoría y país | Aparte, según categoría y país |
+| Uso del modelo de IA | Según lo que diga el plan | Aparte, salvo que el abono lo incluya: preguntar |
+| Herramientas, servidores, otros | Según el plan | Según la propuesta |
+| **Total a 12 meses** | **Completar con tus números** | **Completar con la propuesta por escrito** |
+
+*Planilla para comparar propuestas, no una cotización. No incluye impuestos. Los precios de las plataformas pueden cambiar: revisalos antes de decidir.*
+
+Para medir si se paga, mirá [Cómo medir el ROI de una automatización](/blog/como-medir-el-roi-de-una-automatizacion).
+
+## Tabla de decisión
+
+| Si tu situación es… | Suele convenir mirar primero… | Qué preguntar |
+| --- | --- | --- |
+| Consultas parecidas a las de muchos comercios (precio, stock del catálogo, pedido, link de pago) y volumen dentro del cupo | Un agente por suscripción | ¿Qué pasa si supero el cupo? ¿Los mensajes de Meta van aparte? |
+| El agente tiene que responder con stock, precios por cliente o saldos que están en **tu** sistema | Ver si la suscripción se conecta a **tu** sistema con datos reales; si no, un agente a medida conectado | ¿De dónde lee el dato? ¿Cada cuánto se actualiza? ¿Escribe en mi sistema o solo lee? |
+| Procesos propios (mínimos, zonas de reparto, aprobación de descuentos) | Un agente a medida, o un plan «a medida» de la plataforma | ¿Qué se puede configurar y qué habría que desarrollar? |
+| Te preocupa cambiar de proveedor más adelante | Cualquiera, con condiciones claras por escrito | ¿A nombre de quién está la cuenta de WhatsApp? ¿Puedo exportar datos y conversaciones? |
+| Querés saber cuál sale menos | Comparar a 12 meses con la planilla | ¿Qué es fijo y qué es consumo? |
+
+*Orientación general, no una regla. La decisión depende de tu operación y de lo que muestre una prueba con tus datos.*
+
+## Qué ya comparan otros
+
+El tema no es nuevo. [Siderna](https://siderna.com/blog/cuanto-cuesta-un-bot-de-whatsapp-en-argentina) (28/9/2026) compara una plataforma lista por suscripción con un bot conectado a tu sistema. [Zefell](https://zefell.com/es/blog/plataformas-de-chatbot-vs-agente-de-ia-a-medida-que-conviene-a-tu-pyme) (actualizado el 8/11/2026) mira volumen, datos propios y propiedad de la configuración. [cosys](https://cosys.com.ar/chatbot-a-medida-vs-plataforma-lista-para-usar-ventajas-costos-y-limites/) (7/11/2026) repasa ventajas, costos y límites. [Vexor](https://www.vexor.app/es/blog/subscription-chatbot-or-custom-assistant/) (en portugués) los llama formas comerciales, y [Duotach](https://duotach.com/blog/cuanto-cuesta-chatbot-whatsapp-ia) pone «no-code vs. a medida» entre las variables del precio. Lo que sumamos acá: precios de lista de dos agentes por suscripción, criterios de datos y propiedad, y una planilla a 12 meses.
+
+## En resumen
+
+Una suscripción es un buen punto de partida si tu necesidad se parece a la de muchos comercios. Un agente a medida suele tener más sentido si tiene que leer o escribir en tu sistema de gestión o seguir reglas propias. En los dos casos decide una prueba con tus datos y la cuenta a 12 meses.
+
+En Nimbo armamos [agentes de IA](/agentes-de-ia) conectados a los sistemas que tu pyme ya usa, que derivan a una persona cuando no saben algo y dejan registro. Si una suscripción resuelve lo que necesitás, está bien empezar por ahí. Para conectar sistemas, mirá [automatización e integración](/automatizacion-e-integracion).
+
+¿Querés comparar tus propuestas y hacer la cuenta? Agendá un **[diagnóstico de 20 minutos, sin cargo](/diagnostico)**.
+
+*Información verificada el 8 de diciembre de 2026.*
+
+## Preguntas frecuentes
+
+### ¿Qué diferencia hay entre un agente de WhatsApp por suscripción y uno a medida?
+
+Un agente de WhatsApp por suscripción es una plataforma lista que pagás por mes; uno a medida se arma para tu operación, se conecta a tus sistemas y también suele tener un abono mensual. Algunas suscripciones dicen conectarse a tu sistema. Decide el volumen, dónde están tus datos, tus procesos, quién se queda con los datos y el número si te vas, y el costo total a 12 meses.
+
+### ¿Cuánto cuestan los agentes de WhatsApp por suscripción?
+
+Según sus páginas oficiales (8/12/2026): Awam, ARS 75.900/mes el Inicial y ARS 184.900/mes el Pro (referencia: unos USD 49 y USD 119). Bravilo, USD 179/mes el Starter y USD 20 más el Pro. Meta cobra aparte los mensajes. Pueden cambiar.
+
+### ¿Un agente por suscripción puede leer el stock, los precios o los saldos de mi sistema?
+
+Depende de la plataforma y de tu sistema. Bravilo dice conectarse a sistemas como Tango, Odoo o Xubio; Awam recibe el catálogo por API o archivo. Son afirmaciones de cada producto: pedí una prueba con tu sistema y datos reales.
+
+### ¿Cómo influye el volumen de conversaciones?
+
+Algunos planes tienen cupo: Awam incluye 300 conversaciones con IA por mes en Inicial y 2.000 en Pro. Bravilo dice «sin límite de mensajes». Ese cupo es distinto del tramo gratis de Meta.
+
+### ¿Qué pasa con mis datos, mi configuración y mi número si cambio de proveedor?
+
+Preguntalo por escrito antes de firmar: ¿a nombre de quién está la cuenta de WhatsApp?, ¿puedo exportar mis datos?, ¿me llevo la configuración? Los términos de Awam dicen que lo que subas sigue siendo tuyo; de Bravilo no encontramos términos publicados.
+
+### ¿Cómo comparo el costo total a 12 meses?
+
+Separá lo fijo (la suscripción, o la puesta en marcha más el abono) de los consumos (mensajes que cobra Meta, uso de IA, conversaciones extra). Completá la cuenta con la propuesta por escrito de cada proveedor. Ninguna opción es necesariamente más barata.
+
+### ¿Qué le tengo que preguntar a cualquier proveedor antes de contratar?
+
+¿De dónde lee el agente el stock, los precios o los saldos? ¿Cada cuánto se actualiza? ¿A nombre de quién está la cuenta de WhatsApp? ¿Puedo exportar mis datos y conversaciones? ¿Qué es fijo y qué es consumo en la factura?
+
+### ¿En qué casos conviene empezar por una suscripción?
+
+Si tu necesidad es parecida a la de muchos comercios (precio, stock, pedido, link de pago), tu volumen entra en el cupo y tus datos ya están, o se pueden cargar, en esa plataforma. Si el agente tiene que leer o escribir en tu sistema o seguir reglas propias, mirá un plan «a medida» o un agente armado para tu operación.
+    `.trim(),
+  },
+
+  {
+    slug: 'whatsapp-business-saco-los-pedidos',
+    title: 'WhatsApp Business sacó los pedidos de la app: cómo seguir tomándolos sin perder ninguno',
+    description:
+      'Desde el 15/11/2026 WhatsApp saca los pedidos de la app; el catálogo y el carrito siguen. Qué copiar antes del 28/12 y cómo no perder ningún pedido de clientes.',
+    date: '2026-12-14',
+    category: 'Automatización & IA',
+    readTime: '10 min',
+    content: `
+## Respuesta corta
+
+Sí, en parte. Desde el 15 de noviembre de 2026, WhatsApp empezó a eliminar las herramientas de pedidos de la app de WhatsApp Business: la pestaña «Pedidos», la creación de pedidos, los botones para aceptar o rechazar un carrito, el estado, el seguimiento y los cargos directos. El catálogo y el carrito siguen: el cliente te manda el carrito como un mensaje y vos lo confirmás en el chat. Si cuando empezó la eliminación tenías pedidos **aceptados y activos**, podés terminar de gestionarlos con esas herramientas hasta el **28 de diciembre de 2026**. Ese margen no vale para todos.
+
+**Puntos clave**
+
+- Siguen el catálogo, las colecciones, el perfil y el carrito que te manda el cliente. Lo que se va es la ficha del pedido.
+- Antes de perder el acceso, WhatsApp pide copiar cliente, artículos, precios, estado del pago y datos de entrega.
+- Para no perder ninguno: un solo lugar donde registrar cada carrito (planilla o sistema de gestión) y una confirmación siempre igual en el chat.
+- Confirmar un carrito en el chat de la app no genera el cargo de la API de Meta: esa tarifa es de la plataforma de WhatsApp Business (la API oficial), no de la app.
+
+¿Usabas la pestaña Pedidos como talonario y no sabés dónde anotar desde ahora? Lo vemos en un **[diagnóstico de 20 minutos, sin cargo](/diagnostico)**.
+
+*Información verificada el 7 de diciembre de 2026 y vuelta a revisar el 14 de diciembre de 2026 (Centro de ayuda de WhatsApp y nota de Komarca Labs).*
+
+## Qué se saca y qué queda
+
+WhatsApp no sacó la venta por chat: sacó el talonario que venía en la app.
+
+| En la app de WhatsApp Business | Cuando se te acaba el acceso |
+| --- | --- |
+| Pestaña «Pedidos» en las herramientas empresariales | Deja de estar |
+| Crear un pedido (también los personalizados y los que salen del carrito o del catálogo) | No |
+| Aceptar o rechazar el carrito con el botón integrado | No |
+| Cambiar el estado o agregar el seguimiento con el botón integrado | No |
+| Crear cargos directos | No |
+| Catálogo, colecciones y perfil de la empresa | Siguen |
+| El cliente mira el catálogo y te manda el carrito | Sigue |
+| Confirmar artículos, precio, entrega y pago; coordinar el pago (si está disponible) y avisar la entrega | Se hace en el chat |
+
+*Fuente: Centro de ayuda de WhatsApp, [Información acerca de los cambios en las herramientas de pedidos en la aplicación WhatsApp Business](https://faq.whatsapp.com/945451233102323/?locale=es_LA), consultado el 7 de diciembre de 2026. La página de [compras en WhatsApp](https://faq.whatsapp.com/1312962072846852) dice lo mismo.*
+
+El cliente pide igual que antes, pero el carrito llega como un mensaje más, sin ficha ni estado. Si nadie lo anota en otro lado, queda enterrado en la conversación.
+
+## El 28 de diciembre: quién sigue teniendo acceso
+
+Es el punto donde más se confunde la información. El Centro de ayuda dice que, si aún tenés pedidos **aceptados y activos** cuando comience la eliminación, podés seguir entrando a las herramientas para terminar de administrarlos hasta el 28 de diciembre de 2026. No dice que todos conserven la pestaña hasta esa fecha.
+
+| Situación | Qué dice WhatsApp |
+| --- | --- |
+| A partir del 15/11/2026 | Empieza la eliminación de las herramientas de pedidos de la app |
+| Pedidos aceptados y activos cuando empezó la eliminación | Se pueden terminar de gestionar con esas herramientas hasta el 28/12/2026 |
+| Cuando se acaba el acceso | Las confirmaciones y las novedades van en el chat |
+| Antes de perder el acceso | Anotar o guardar una copia de los datos del pedido |
+
+*Fuente: Centro de ayuda de WhatsApp, consultado el 7 de diciembre de 2026.*
+
+El 28/12/2026 cae lunes. Si tenés pedidos abiertos, la tarea con fecha es copiar de cada uno el cliente, los artículos, los precios, el estado del pago y los datos de entrega. En esa página de ayuda no aparece un archivo oficial de exportación: WhatsApp pide tomar nota o guardar una copia. La misma página aclara que la función no está disponible en WhatsApp Escritorio, así que contá con hacerlo desde el celular.
+
+## Dónde vive el pedido ahora
+
+El chat ordena por último mensaje: el cliente que espera su envío desde el martes queda debajo del que preguntó un precio hace diez minutos. Por eso conviene elegir **un solo lugar** donde cada carrito queda registrado, y que todo el equipo lo use igual:
+
+- **Una planilla**: una fila por pedido, con cliente, artículos, precio, estado del pago, entrega y quién lo atendió. Alcanza si son pocos pedidos y pocas personas.
+- **Tu sistema de gestión**: si ya facturás o manejás el stock ahí, el pedido puede vivir en ese sistema y evitás cargarlo dos veces.
+- **Tu tienda online**: si además vendés en una tienda (por ejemplo Tiendanube), el pedido puede vivir ahí y el chat queda para conversar.
+- **Un CRM de WhatsApp**: si atiende más de una persona, una bandeja compartida con estados. Cuándo alcanza y cuándo no está en [Cuándo te alcanza un CRM de WhatsApp y cuándo no](/blog/crm-whatsapp-kommo-bitrix24-o-agente-ia).
+
+Lo que no conviene es el cuaderno de cada vendedor: dos personas pueden terminar prometiéndole cosas distintas al mismo cliente.
+
+## Del carrito a la confirmación (sin perderlo)
+
+El flujo es corto, y la clave es que sea siempre el mismo:
+
+1. Llega el carrito como mensaje.
+2. Lo registrás en tu lugar único.
+3. Confirmás en el chat los artículos, el precio, la entrega y el pago, como recomienda WhatsApp.
+4. Si algo cambia o se cancela, se lo avisás al cliente en la conversación: ya no hay un botón que lo haga por vos.
+
+Un mensaje de confirmación puede ser así de simple (ejemplo **ilustrativo**, no es un caso real):
+
+*Recibí tu carrito: 1 campera azul talle L, $85.000. El envío a tu código postal es $7.200. Te confirmo el total y te paso cómo pagar.*
+
+Guardarlo como respuesta rápida hace que todo el equipo confirme igual. Un precio especial, un descuento o un stock dudoso, en cambio, conviene que los apruebe una persona: cómo pensar esa frontera está en [Qué puede hacer solo un agente de IA y qué aprueba una persona](/blog/que-puede-hacer-solo-un-agente-de-ia-y-que-aprueba-una-persona).
+
+**Checklist: cómo no perder un pedido cuando se acaba la pestaña**
+
+1. Si tenés pedidos aceptados y activos, terminá de gestionarlos con las herramientas de la app hasta el 28/12/2026.
+2. Antes de perder el acceso, copiá de cada uno: cliente, artículos, precios, estado del pago y datos de entrega.
+3. Elegí un solo lugar para los pedidos de ahora en adelante y que lo use todo el equipo.
+4. Cuando llegue un carrito, registralo y confirmá en el chat los artículos, el precio, la entrega y el pago.
+5. Si hay que cancelar o cambiar algo, avisale al cliente en la conversación.
+6. Si más adelante pasás a la API oficial, revisá antes lo que cobra Meta.
+
+## Si más adelante usás la API: cuánto cobra Meta (y cuándo no)
+
+Este cambio es de la **app** de WhatsApp Business, la del celular. La tarifa por mensaje de Meta es de la **Plataforma de WhatsApp Business** (la API oficial, o Cloud API): la que usan un inbox, un agente o una automatización conectada. Confirmar un carrito en el chat de la app no genera ese cargo. El costo entra solo si pasás a la API.
+
+| Dónde confirmás el carrito | ¿Meta cobra ese mensaje? |
+| --- | --- |
+| Chat de la **app** de WhatsApp Business | No: esa tarifa no es de la app |
+| **API oficial**, mensaje de servicio dentro de las 24 h | Los primeros **1.000 mensajes de servicio** por número y por mes, no. Desde el 1.001, **ARS 37,6798** por mensaje entregado a un número de Argentina (+54) |
+| API, plantilla de utilidad (por ejemplo, «pedido confirmado» pasadas las 24 h, sin promoción) | Sí, desde el primer envío, a la misma tarifa: ARS 37,6798. Con una promo puede pasar a marketing (ARS 89,562) |
+
+*Fuente: tarifarios oficiales de Meta «ARS list rates» y «USD list rates», vigentes desde el 1/10/2026 (USD 0,026 por mensaje de servicio, utilidad o autenticación; USD 0,0618 por marketing), enlazados desde [Pricing on the WhatsApp Business Platform](https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing), consultados el 7 de diciembre de 2026. Los montos en pesos son los de la columna oficial para cuentas facturadas en ARS.*
+
+Los 1.000 mensajes sin cargo son **solo de servicio**, por número y por mes, y no se acumulan. Y los de servicio dentro de las 24 horas ya no son gratis por estar en esa ventana, como lo eran hasta septiembre. Lo que escribe el cliente no se cobra. El detalle, con la cuenta mensual y cómo gastar menos, está en [WhatsApp Business API ya no es gratis dentro de las 24 horas](/blog/whatsapp-business-api-precio-2026-ventana-24-horas-agente-ia).
+
+Para una pyme que atiende sola o con una persona más, este cambio puede ser solo una molestia: el carrito te sigue llegando y lo confirmás escribiendo.
+
+## Qué ya cubren Waspytech, Nubot y otros
+
+Este cambio ya lo explicaron otros:
+
+- **Waspytech** publicó una guía con la tabla de lo que se va y lo que queda, las fechas y el costo de la API, escrita desde su producto: [WhatsApp Business sacó los pedidos de la app](https://waspytech.com/blog/pedidos-whatsapp-business-app-15-noviembre).
+- **Nubot** explica qué se retira, qué copiar antes del 28/12 y cuándo el cambio no te obliga a mover nada: [Meta retira las herramientas de pedidos](https://www.nubot.io/blog/meta-retira-las-herramientas-de-pedidos-de-whatsapp-business).
+- **Komarca Labs**, una fábrica de software de Perú, lo cubrió el 14/11: [WhatsApp Business quita sus herramientas de pedidos](https://www.komarcalabs.com/blog/whatsapp-business-elimina-herramientas-pedidos-15-noviembre).
+
+En lo que revisamos el 7/12/2026, no encontramos una nota sobre este retiro en los blogs de Signos, Duotach ni elgodox; puede que la publiquen más adelante. Lo que sumamos acá es el recorte para el dueño de una pyme argentina que usaba la pestaña como registro, con las fechas como las dice WhatsApp y los montos tomados de los tarifarios oficiales de Meta.
+
+Si la app ya no te alcanza, en Nimbo ayudamos a pymes a ordenar el proceso (que el pedido quede registrado y que el cliente reciba su confirmación) y a conectar WhatsApp con lo que ya usan: está en [Automatización e integración](/automatizacion-e-integracion) y, si querés un agente que atienda y pase la conversación a una persona cuando hace falta, en [Agentes de IA](/agentes-de-ia).
+
+## En resumen
+
+WhatsApp sacó el talonario, no el carrito. Tres cosas para hacer: copiar lo que tengas abierto antes de que se acabe el acceso (hasta el 28/12 solo si eran pedidos aceptados y activos), elegir un solo lugar para los carritos nuevos y confirmar siempre igual en el chat. La tarifa de Meta es de la API, no de la app.
+
+Si querés ordenar cómo toma pedidos tu pyme, agendá un **[diagnóstico de 20 minutos, sin cargo](/diagnostico)**. Lo vemos con lo que tengas hoy.
+
+## Preguntas frecuentes
+
+### ¿WhatsApp Business sacó los pedidos de la app? ¿También sacó el catálogo y el carrito?
+
+Sacó las herramientas de pedidos, no el catálogo ni el carrito. Se van la pestaña Pedidos, la creación de pedidos, los botones para aceptar o rechazar un carrito, el estado, el seguimiento y los cargos directos. El catálogo y el perfil siguen, y el cliente puede seguir mandándote el carrito.
+
+### ¿Hasta cuándo puedo usar la pestaña Pedidos?
+
+Hasta el 28 de diciembre de 2026, pero solo si cuando empezó la eliminación tenías pedidos aceptados y activos: el margen sirve para terminar de gestionarlos. Si no los tenías, el acceso ya se acabó. Después, la confirmación y las novedades van en el chat.
+
+### ¿Qué hago con los pedidos que ya tenía aceptados?
+
+Terminalos con las herramientas de la app antes del 28/12 y, antes de perder el acceso, copiá de cada uno el cliente, los artículos, los precios, el estado del pago y los datos de entrega. Es lo que pide WhatsApp.
+
+### ¿Cómo sigo tomando pedidos sin perder ninguno?
+
+Registrá cada carrito en un solo lugar (planilla o sistema de gestión), confirmá en el chat los artículos, el precio, la entrega y el pago, y avisale al cliente si algo cambia o se cancela. Con el mismo mensaje y el mismo lugar es mucho más difícil que se pierda uno.
+
+### ¿Me van a cobrar si confirmo el carrito en el chat de la app?
+
+No por esta tarifa. La rate card de Meta (1.000 mensajes de servicio por número y por mes sin cargo; después, ARS 37,6798 por mensaje en Argentina, vigente desde el 1/10/2026) es de la API oficial de WhatsApp, no de la app. Confirmar un carrito en el chat de la app no genera ese cargo.
+
+### ¿Hace falta pasarse a la API oficial ahora?
+
+Este cambio no lo exige: la app sigue permitiendo recibir carritos y confirmarlos en el chat. La API tiene sentido si necesitás una bandeja compartida, un agente o automatizaciones, y ahí sí entra el costo por mensaje.
+
+### ¿Hay una forma oficial de exportar los pedidos?
+
+En la página de ayuda de WhatsApp sobre este cambio no aparece. WhatsApp recomienda anotar o guardar una copia de los datos que necesites antes de perder el acceso. No podemos confirmar si hay otra vía, así que conviene copiar mientras todavía puedas entrar.
+
+### ¿Qué hago si tengo que cancelar o cambiar un pedido?
+
+Avisale al cliente en el chat: ya no hay un botón integrado que lo haga por vos. Anotá el cambio también en tu planilla o sistema.
+    `.trim(),
+  },
+
+  {
+    slug: 'chat-nube-lumi-tiendanube-agente-de-ia-y-sistema-de-gestion',
+    title: 'Chat Nube y Lumi de Tiendanube: qué resuelve la IA de tu tienda y cuándo necesitás conectarla con tu sistema de gestión',
+    description:
+      'Qué resuelven Chat Nube, Lumi y el conector de Claude y ChatGPT en Tiendanube, y cuándo conectar tu sistema de gestión, Mercado Libre o la facturación.',
+    date: '2026-12-14',
+    category: 'Automatización & IA',
+    readTime: '10 min',
+    content: `
+## Respuesta corta
+
+Si todo tu negocio pasa por Tiendanube (catálogo, stock, pedidos y precios), la IA de la plataforma resuelve mucho sola. Si el stock real lo manda tu sistema de gestión o tu depósito, si vendés en Mercado Libre, si tenés mayoristas con cuenta corriente o si facturás en ARCA con otra herramienta, esa IA responde con lo que figura en la tienda. Entonces conviene primero llevar esos datos a la tienda, con una app o una integración.
+
+**Puntos clave**
+
+- El 2 de diciembre de 2026 Tiendanube presentó más de 130 novedades. En IA hay tres cosas distintas: **Chat Nube** (agente de ventas por WhatsApp e Instagram), **Lumi** (la IA del administrador) y el **conector** para manejar la tienda desde Claude o ChatGPT.
+- Chat Nube responde con datos de tu tienda y arma carritos. Podés definir reglas para pasar la conversación a una persona.
+- Lumi analiza la tienda y hace tareas como crear promociones o actualizar el catálogo, con vista previa y tu confirmación.
+- El conector deja operar catálogo, pedidos, clientes y más desde Claude o ChatGPT. Los cambios piden confirmación.
+- Las tres trabajan sobre datos de la tienda: si el stock real vive en tu sistema de gestión, responden con el de Tiendanube.
+- Mercado Libre, gestión y facturación en ARCA se conectan con apps de Tiendanube o integraciones por API.
+
+¿Querés saber qué datos tendría que leer un agente para responder bien? Lo vemos en un **[diagnóstico de 20 minutos, sin cargo](/diagnostico)**.
+
+*Información verificada el 9 de diciembre de 2026.*
+
+## Qué presentó Tiendanube el 2 de diciembre
+
+Tiendanube presentó en Buenos Aires más de 130 novedades bajo el concepto «Argentina agéntica» ([EnRetail, 3/12/2026](https://www.enretail.com/2026/12/03/tiendanube-inteligencia-artificial-comercio-agentico/); [comunicado en Mazalán, 3/12/2026](https://mazcom.com.ar/es/tiendanube-novedades/)). «Comercio agéntico» quiere decir que un agente de IA participa en distintas etapas de una compra, desde buscar productos hasta cerrar la venta.
+
+Son tres piezas y conviene no mezclarlas: **Chat Nube** atiende y vende por WhatsApp e Instagram, **Lumi** trabaja dentro del panel y el **conector** permite operar la tienda desde otra herramienta de IA. «Lumi + MCPs» es el título de una sección de la página de lanzamientos, no una función. Y el conector no es de diciembre: [EnRetail ya lo contaba el 22/7/2026](https://www.enretail.com/2026/07/22/tiendanube-automatiza-retail-digital-ia/).
+
+## Chat Nube: qué resuelve el agente de ventas por WhatsApp e Instagram
+
+Según la [página de Chat Nube](https://www.tiendanube.com/soluciones/chat-nube), usa la API oficial de Meta con tu mismo número de WhatsApp y tu mismo perfil de Instagram. Lo que dice Tiendanube que hace:
+
+- Responde sobre productos, precios, variantes, disponibilidad y estado del pedido, con datos de tu catálogo y del panel.
+- Arma el carrito durante la conversación y transcribe audios, según [su ayuda](https://ayuda.tiendanube.com/es_AR/activar-chat-nube/preguntas-frecuentes-sobre-chat-nube).
+- Deriva a una persona según reglas de «Atención humana» ([ayuda del 20/10/2026](https://ayuda.tiendanube.com/es_ES/responde-con-chat-nube/como-configurar-atencion-humana-en-chat-nube)).
+- Desde el 4 de diciembre retoma conversaciones pasadas las 24 horas con plantillas aprobadas por Meta, en números conectados por la API oficial ([changelog](https://changelog.tiendanube.com/chat-nube-con-plantillas-de-whatsapp-896652ed)).
+
+Tres aclaraciones. La ayuda dice que «esta primera versión de Chat Nube no reemplaza a un sistema CRM»; si esa es tu duda, mirá [cuándo a tu pyme le alcanza un CRM de WhatsApp y cuándo no](/blog/crm-whatsapp-kommo-bitrix24-o-agente-ia). Tiendanube cobra por mensaje respondido por la IA, según el plan. Y su página avisa que el despliegue es gradual: puede que todavía no lo veas en tu panel.
+
+La discusión «agente de la plataforma o agente conectado a tu sistema» ya la tuvimos con Meta: [agente de IA de Meta en WhatsApp o uno conectado a tu sistema](/blog/agente-de-ia-de-meta-whatsapp-vs-agente-integrado).
+
+## Lumi: la IA que trabaja en el administrador
+
+[Lumi](https://ayuda.tiendanube.com/es_AR/conoce-a-lumi/que-es-lumi-y-como-te-ayuda-en-la-gestion-de-tu-tienda-en-tiendanube) es la inteligencia artificial de Tiendanube integrada en el administrador. Usa información real de tu operación (productos, ventas, métricas). La [página de lanzamientos](https://www.tiendanube.com/lanzamientos) dice que analiza la tienda, te dice qué hacer y además lo hace por vos: crea promociones, actualiza tu catálogo y organiza tus pedidos. Según el comunicado, reúne más de 30 agentes especializados que ejecutan cuando la marca aprueba.
+
+Algunos límites que Tiendanube publica:
+
+- En cambios de productos o cupones, muestra una vista previa y aplica solo cuando confirmás.
+- Puede equivocarse: conviene revisar lo que genera antes de publicarlo.
+- Según [su blog](https://www.tiendanube.com/blog/lumi/), arma la lista de pedidos por preparar, pero no los marca como enviados ni imprime etiquetas.
+
+La disponibilidad depende del plan. Y el stock de un depósito, el saldo de un mayorista o una factura que viven en otro sistema no figuran entre los datos que Tiendanube dice que Lumi lee.
+
+## Manejar la tienda desde Claude o ChatGPT: qué hace el conector
+
+El [conector oficial](https://www.tiendanube.com/ia/mcp) permite consultar y operar tu tienda hablándole a una herramienta de IA que ya usás. Se apoya en MCP (Model Context Protocol), un estándar abierto que conecta asistentes de IA con otros sistemas. Según su [ayuda](https://ayuda.tiendanube.com/es_ES/conectores-de-ia/como-gestionar-mi-tiendanube-con-herramientas-de-ia-sin-entrar-al-administrador), funciona con Claude, con ChatGPT y con entornos de desarrollo como Cursor.
+
+Las acciones publicadas cubren catálogo y productos, categorías, promociones y cupones, pedidos, clientes, envíos y pagos. Consultar ocurre al instante; crear, editar, eliminar o publicar pide tu confirmación, y por herramienta podés permitir siempre, pedir aprobación o denegar. Cada conexión opera sobre una sola tienda.
+
+El límite que importa acá está en la [documentación para desarrolladores](https://tiendanube.dev/ai-agents/admin-mcp): «El servidor MCP solo gestiona datos de la tienda». Qué dejar en manos de una IA y qué aprueba una persona lo vemos en [qué puede hacer solo un agente de IA y qué tiene que aprobar una persona](/blog/que-puede-hacer-solo-un-agente-de-ia-y-que-aprueba-una-persona).
+
+## Qué ve la IA de tu tienda y qué vive en otros sistemas
+
+La regla vale para las tres herramientas: **responden con lo que está cargado en Tiendanube**. Si el stock real está en tu sistema de gestión, si Mercado Libre vende del mismo stock o si la factura sale de otra herramienta, ese dato tiene que llegar antes a la tienda, o el agente tiene que consultar ese sistema.
+
+No es una falta de Tiendanube: la plataforma tiene apps para varios de estos casos. La tabla separa, proceso por proceso, qué resuelve la IA de la tienda, qué ya resuelven las apps y qué preguntarte antes de conectar tu sistema de gestión.
+
+| Proceso | Qué resuelve la IA de la tienda | Qué ya resuelven las apps de Tiendanube | Qué preguntarte antes de conectar tu sistema |
+| --- | --- | --- | --- |
+| Atención y venta por WhatsApp e Instagram | Chat Nube responde con datos de la tienda y arma carritos | Viene con la plataforma; no reemplaza a un CRM | ¿Lo que más te consultan se responde con datos de la tienda? |
+| Catálogo, precios y promociones | Lumi y el conector editan productos, precios, promociones y cupones, con confirmación | Apps de gestión que sincronizan productos y precios | ¿Dónde cambiás los precios: en la tienda o en tu sistema? |
+| Stock y depósito | Leen y actualizan el stock que figura en la tienda | Apps de gestión como Dragonfish, Contagram, Contabilium, Xubio o Tango eCommerce, o claves de acceso para una integración propia | ¿El stock de la tienda es el de tu depósito o tu local? |
+| Mercado Libre | No aparece entre las acciones publicadas | Apps listadas en la ayuda: Astroselling, Grow2on y VentiApp | ¿Vendés el mismo stock en Mercado Libre? |
+| Mayoristas | Tablas de precios por perfil de cliente | En lo publicado no aparece una cuenta corriente | ¿Tus mayoristas compran con cuenta corriente? |
+| Facturación en ARCA | Se hace fuera de Tiendanube (ayuda actualizada el 1/12/2026) | Apps de facturación como Facturante, iFactura, Xubio, Contabilium o Tango Factura | ¿Quién emite hoy la factura de cada venta? |
+| Cobranzas | No aparece entre las acciones publicadas | Depende del sistema de gestión: revisá qué incluye cada app | ¿Sabés quién te debe sin abrir otro sistema? |
+
+*Fuente: lanzamientos, ayuda y documentación de Tiendanube, consultadas el 9 de diciembre de 2026. «No aparece» quiere decir que no lo encontramos publicado, no que no exista. Las apps son ejemplos de la lista de Tiendanube, no una recomendación.*
+
+### Stock y depósito
+
+Un dato desfasado duele acá: el agente dice que hay stock y en el depósito no queda. La [ayuda](https://ayuda.tiendanube.com/es_AR/139131-aplicaciones-de-gestion-y-facturacion) lista apps de gestión, y la [página de lanzamientos](https://www.tiendanube.com/lanzamientos) suma otra vía: generar claves de acceso en el panel para integrar un ERP o automatizaciones sin publicar una app, disponible para todos los planes. Cómo sincronizarlo, con un solo lugar que manda, está en [cómo sincronizar el stock de Tiendanube y Mercado Libre con tu sistema de gestión](/blog/sincronizar-stock-tiendanube-mercado-libre-sistema-de-gestion).
+
+### Mercado Libre y mayoristas
+
+La [ayuda de Tiendanube](https://ayuda.tiendanube.com/es_AR/como-vincular-mi-cuenta-de-mercado-libre-con-mi-tienda), actualizada el 25/9/2026, lista apps para sincronizar catálogo, stock y precios con Mercado Libre. Para mayoristas hay [venta mayorista nativa](https://www.tiendanube.com/soluciones/ventas-mayoristas); no encontramos publicada una cuenta corriente, y no afirmamos que no exista. Ese saldo suele vivir en tu sistema de gestión.
+
+### Facturación en ARCA y cobranzas
+
+La [ayuda](https://ayuda.tiendanube.com/es_AR/123288-mis-ventas/como-facturar-las-ventas-de-mi-tiendanube) dice que la facturación «debe realizarse externamente» y lista apps. En lanzamientos aparece «Facturación integrada en el POS», pero la tarjeta lleva a una lista de espera: no la tomes como disponible. Y saber quién te debe es una pregunta de tu sistema de gestión, no de la tienda.
+
+## Checklist: ¿te alcanza la IA de Tiendanube o necesitás conectar otros sistemas?
+
+Respondé con lo que pasa hoy:
+
+1. ¿Tu catálogo, precios y stock se cargan y se corrigen en Tiendanube, o en otro sistema?
+2. ¿Vendés el mismo stock en un local, un depósito o Mercado Libre?
+3. ¿Tus mayoristas tienen precios o cuentas corrientes que no están en la tienda?
+4. ¿La factura de cada venta sale de Tiendanube (con una app) o de tu sistema de gestión?
+5. ¿Las consultas de WhatsApp se responden con datos de la tienda o con datos de otro sistema (saldo, estado real del depósito, factura)?
+6. ¿Tenés claro qué sistema manda sobre cada dato: stock, precio, pedido y factura?
+
+**Cómo leerlo:** si casi todo vive en la tienda, la IA de Tiendanube puede alcanzarte. Si varios datos viven en otros sistemas, primero conectalos y después evaluá qué agente los usa.
+
+## Qué ya cubren otros
+
+Hay buenas lecturas sobre el tema:
+
+- **Bravence**: [Tiendanube con IA](https://bravence.com.ar/tiendanube-con-ia) (22/11/2026). Plantea tres caminos (conector, apps y API) y pregunta dónde está la verdad del stock y del precio.
+- **Cubbo**: [agente de IA para Tiendanube](https://www.cubbo.com/posts/agente-ia-tiendanube), con el caso de cuando el agente necesita datos del almacén.
+- **Intway**: [integrar Tiendanube con tu sistema de gestión](https://intway.com.ar/insights/arquitectura-e-integraciones/integrar-tiendanube-con-tu-sistema-de-gestion). Qué datos se conectan y cómo sale la factura.
+- **PymeInteligente**: [conectar Tiendanube con tu sistema de gestión](https://www.pymeinteligente.com.ar/blog/conectar-tiendanube-con-tu-sistema-de-gestion) (15/8/2026). Qué viaja y hacia dónde.
+
+Acá sumamos una lectura por proceso para decidir dónde conectar primero. Para conectar un sistema de gestión en la nube con WhatsApp, mirá [Xubio, Colppy, Contabilium o Alegra + WhatsApp](/blog/conectar-xubio-colppy-contabilium-alegra-con-whatsapp-e-ia).
+
+## En resumen
+
+Chat Nube, Lumi y el conector resuelven mucho cuando tu operación vive dentro de Tiendanube. Cuando el dato que importa está en otro lado, ninguna de las tres lo ve por sí sola. El orden que conviene: decidir qué sistema manda sobre cada dato, conectarlo a la tienda y recién entonces elegir qué agente lo usa.
+
+En Nimbo trabajamos en [automatización e integración](/automatizacion-e-integracion) y en [agentes de IA](/agentes-de-ia) para pymes: vemos qué se carga y dónde, y conectamos las herramientas para que cada dato se cargue una sola vez. Somos Partner oficial de Tiendanube.
+
+Si querés revisar tu caso, agendá un **[diagnóstico de 20 minutos, sin cargo](/diagnostico)**.
+
+## Preguntas frecuentes
+
+### ¿Qué es Chat Nube de Tiendanube?
+
+Es el agente de ventas y atención de Tiendanube por WhatsApp e Instagram. Responde con datos de tu catálogo, arma carritos y deriva a una persona según reglas. No reemplaza a un CRM, según Tiendanube.
+
+### ¿Qué es Lumi y qué hace en mi tienda?
+
+Es la IA de Tiendanube dentro del administrador. Analiza tu tienda y hace tareas como crear promociones, actualizar el catálogo y organizar pedidos, con tu confirmación.
+
+### ¿Se puede manejar una tienda de Tiendanube desde ChatGPT o Claude?
+
+Sí, con el conector oficial: permite consultar y operar catálogo, promociones, pedidos, clientes, envíos y pagos, y los cambios piden confirmación. No es de diciembre: se anunció en julio de 2026.
+
+### ¿«Lumi con MCPs» es una función de Tiendanube?
+
+No. Es el título de una sección de la página de lanzamientos. Lumi es la IA del administrador y los conectores (MCP) son el puente para usar la tienda desde Claude o ChatGPT.
+
+### ¿La IA de Tiendanube ve el stock de mi sistema de gestión o de mi depósito?
+
+No encontramos que lo haga: la documentación del conector dice que solo gestiona datos de la tienda. Si el stock real lo manda otro sistema, hay que sincronizarlo con una app o una integración.
+
+### ¿Cómo conecto Tiendanube con Mercado Libre, mi sistema de gestión y la facturación en ARCA?
+
+Con apps de Tiendanube o integraciones por API. La ayuda lista apps para Mercado Libre, gestión y facturación, que se hace fuera de la plataforma.
+
+### ¿Cuándo me alcanza con la IA de Tiendanube y cuándo necesito conectar otros sistemas?
+
+Te alcanza si catálogo, precios, stock, pedidos y facturación se manejan dentro de la tienda y sus apps. Si el stock real, el saldo de un mayorista o la factura viven en otro sistema, primero conectá esos datos.
+
+### ¿Qué pregunto antes de conectar mi sistema de gestión con Tiendanube?
+
+Qué sistema manda sobre cada dato (stock, precio, pedido y factura), en qué sentido viaja y quién corrige cuando no coinciden. Para el stock, hay [una guía con las pruebas a pedir](/blog/sincronizar-stock-tiendanube-mercado-libre-sistema-de-gestion).
+    `.trim(),
+  },
+
+  {
+    slug: 'es-seguro-conectar-agente-ia-sistema-whatsapp',
+    title: '¿Es seguro conectar un agente de IA a tu sistema de gestión y tu WhatsApp? Una checklist para pymes',
+    description:
+      'Una checklist práctica para conectar un agente de IA a tu sistema y a WhatsApp: permisos mínimos, qué datos ve, registro, respaldos, errores y la Ley 25.326.',
+    date: '2026-12-14',
+    category: 'Automatización & IA',
+    readTime: '14 min',
+    content: `
+## Respuesta corta
+
+Conectar un agente de IA al sistema de gestión y a WhatsApp puede ser seguro si le das el acceso mínimo, recortás los datos que ve, registrás lo que hace, tenés respaldo antes de que escriba y una persona aprueba lo que se envía o se graba. Sin eso, estás entregando las llaves.
+
+**Puntos clave**
+
+- Los permisos tienen que ser los justos para la tarea. Leer stock o precios no es lo mismo que modificar un comprobante, borrar una ficha o mandar un WhatsApp. Un usuario propio del agente, no la cuenta del dueño.
+- Puede ver lo necesario para esa tarea (catálogo, stock, horarios, preguntas frecuentes). Contraseñas, datos sensibles y la nómina no deberían entrar al agente como regla. Los chats de WhatsApp ya son datos personales.
+- Si el agente lee fichas o chats de clientes, aplica la Ley 25.326. La empresa sigue siendo responsable. El titular puede pedir información, acceso, rectificación o, cuando corresponda, la baja.
+- Tiene que haber forma de pararlo, de ver en un registro qué hizo y de corregir o restaurar. El agente no «carga con la culpa»: la responsabilidad es de quien lo conectó.
+- Un chat genérico en el que un empleado pega datos no es lo mismo que un agente oficial con permisos y bitácora.
+
+Este texto es una checklist práctica para el dueño, no una guía legal ni de ciberseguridad, y no reemplaza a tu asesor. Las normas se leen en su texto oficial y pueden cambiar.
+
+Si querés revisar juntos cómo quedaría conectado el agente a tu sistema y a tu WhatsApp, **[agendá un diagnóstico de 20 minutos, sin cargo](/diagnostico)**.
+
+## La pregunta no es «si la IA es segura»: es qué llaves le das
+
+Conectar un agente al sistema de gestión y al WhatsApp de la empresa no es lo mismo que pedirle a un chat que te redacte un mail. El agente puede *ver* stock, precios, clientes y conversaciones, y en algunos casos *escribir* o *enviar*. La pregunta útil no es si «la IA es segura» en abstracto: es qué le das, qué no, quién se entera de lo que hizo y qué pasa si manda un precio o un dato equivocado.
+
+Ese desfasaje aparece, a otra escala, en el tercer [Kyndryl Readiness Report](https://www.kyndryl.com/es/es/about-us/news/2026/11/global-enterprise-ai-readiness-gap) (comunicado del 10/11/2026; el material oficial lo titula 2026-27). Entre 3.700 líderes senior de 21 países, el 64% de quienes invierten en IA y *machine learning* declara retornos positivos: 10 puntos más que en 2025. Al mismo tiempo, solo el 24% se declara completamente listo para gestionar riesgos externos, 7 puntos menos que el 31% de 2025. Es una encuesta global de grandes organizaciones, no de pymes argentinas. La cifra también circuló en una [nota de Misiones Online del 29/11/2026](https://misionesonline.net/2026/11/29/ia-en-empresas-ganan-mas-pero-cae-la-preparacion-ante-ciberataques/) (vía ANDigital); ese recorte no la convierte en una estadística local. El gancho para una pyme es más simple: no tiene sentido conectar el agente «con todas las llaves» y sin registro.
+
+## Usar un chat por tu cuenta no es lo mismo que conectar un agente al sistema
+
+Pegarle la ficha de un cliente o un hilo de WhatsApp a un chat genérico es el camino de la [IA en las sombras](/blog/ia-en-las-sombras-empleados-chatgpt-agente-oficial-pyme): la empresa no elige los permisos, no queda registro claro y nadie sabe bien qué datos salieron. Un agente oficial se conecta con un usuario propio, un recorte de lo que puede ver y reglas de la empresa. Eso no lo vuelve automático e infalible: lo vuelve *gobernable*.
+
+El canal puede ser un [agente de Meta en WhatsApp o uno conectado a tu sistema](/blog/agente-de-ia-de-meta-whatsapp-vs-agente-integrado). Acá el tema no es el producto: es qué datos viajan por ese canal y con qué permiso. Si estás por [conectar el sistema de gestión con WhatsApp](/blog/conectar-xubio-colppy-contabilium-alegra-con-whatsapp-e-ia), esta checklist va antes del circuito técnico.
+
+## Checklist: seis puntos antes de conectar
+
+Antes de darle acceso, revisá estas seis cosas por escrito, con tu proveedor o con quien lo arme. No es un puntaje ni una promesa de que «con esto ya cumplís». Es una lista para no entregar las llaves a ciegas.
+
+| # | Qué revisar | Para qué |
+| --- | --- | --- |
+| 1 | Permisos mínimos | Que el agente solo acceda a lo que la tarea necesita, y que leer no implique modificar, borrar o enviar |
+| 2 | Recorte de datos | Qué campos del sistema y qué partes del WhatsApp ve; qué queda afuera (contraseñas, datos sensibles, nómina) |
+| 3 | Registro de actividad | Qué consultó, qué escribió, qué mensaje armó o envió, quién lo aprobó, cuándo |
+| 4 | Respaldos | Copia reciente y forma de restaurar *antes* de dejar que el agente escriba en el sistema |
+| 5 | Plan si se equivoca | Cómo se para, cómo se deshace, quién le escribe al cliente, quién queda de guardia |
+| 6 | Datos personales (Ley 25.326) | Consentimiento e información cuando correspondan, derechos del titular, seguridad y confidencialidad, y, si hay tratamiento fuera del país, el contrato (Res. 188/2026) |
+
+## Permisos mínimos: leer no es escribir ni enviar
+
+El punto de partida es un usuario o una conexión **propia del agente**, no la clave del dueño ni la del administrador de WhatsApp o de Meta Business. Si el proveedor pide acceso a todo el sistema o a toda la cuenta, preguntá por qué y no lo aceptes por default.
+
+Hay que distinguir **leer**, **escribir**, **borrar** y **enviar**. Para arrancar, solo lectura en el sistema y borrador (no envío) en WhatsApp es un punto de partida razonable: un ejemplo para calibrar, no una obligación legal ni un estándar de la industria. Recortá por módulo o por carpeta: stock y lista de precios, sí; sueldos, cuentas bancarias o el archivo entero, no, si la tarea no lo necesita. Cuando el proveedor sume una función nueva, revisá los permisos y desconectá lo que no se usa.
+
+En las cuentas conectadas (sistema, correo, Meta) conviene el doble factor. No pegues contraseñas ni códigos de verificación en el chat del agente. La Agencia Española de Protección de Datos lo dice en su decálogo [Asistentes y agentes de IA](https://www.aepd.es/guias/decalogo-usuarios-asistentes-agentes-ia.pdf) (27/10/2026; «Que la IA actúe por ti, no sin ti»). Es una buena práctica y la guía en español más completa a esta fecha, pensada sobre todo para quien delega tareas en un asistente, bajo el marco europeo. **No es la ley argentina.**
+
+| Permiso | Suele hacer falta | No debería ser el default |
+| --- | --- | --- |
+| Leer catálogo, stock, horarios, FAQ | Para responder consultas | — |
+| Leer ficha completa del cliente (CUIT, deudas, historial) | Solo si la tarea lo requiere, y a menudo con vista humana | Abrir toda la cartera «por las dudas» |
+| Escribir en el sistema (precios, stock, comprobantes) | Solo con aprobación o en un campo acotado | Que grabe solo, sin registro ni backup |
+| Enviar un WhatsApp | Después de un visto bueno, o en respuestas muy acotadas ya definidas | Mandar a toda la lista o salir de la plantilla sin control |
+| Borrar datos o administrar usuarios | Casi nunca | Nunca como permiso inicial |
+| Ver sueldos, tarjetas, contraseñas, historias clínicas | No | No |
+
+## Qué ve el agente y qué se queda afuera
+
+Hacé una lista corta, por escrito, de **qué puede ver** el agente (campos del sistema, buzones, etiquetas de WhatsApp) y de **qué queda afuera**. Si no está escrito, el default suele ser «todo, por las dudas».
+
+Los mensajes de WhatsApp de un cliente son, en principio, **datos personales**: información referida a personas determinadas o determinables. La [AAIP](https://www.argentina.gob.ar/aaip/datospersonales/derechos) da como ejemplos el DNI, el domicilio, el teléfono o una imagen. Un nombre, un celular y el texto del chat ya entran en esa idea.
+
+**Datos sensibles**, según el artículo 2 de la [Ley 25.326](https://servicios.infoleg.gob.ar/infolegInternet/anexos/60000-64999/64790/texact.htm), son los que revelan origen racial o étnico, opiniones políticas, convicciones religiosas, filosóficas o morales, afiliación sindical, o información de salud o de la vida sexual. Un agente de atención general no debería tratarlos. Si el rubro los implica (por ejemplo, salud), eso exige un cuidado mayor y el ojo de un asesor: este post no es un manual para clínicas. En castellano ya hay notas que citan la 25.326 al armar una [base de datos de clientes](https://signos.agency/post/base-de-datos-de-clientes) (Signos, 22/11/2026); acá el foco es el circuito del agente, no cómo se diseña esa base.
+
+Pedile por escrito al proveedor si usa esos chats o fichas para entrenar un modelo, cuánto tiempo los guarda y cómo se borran. No uses los datos de tus clientes para entrenar un modelo público.
+
+| Puede ver (si la tarea lo necesita) | Se queda afuera, como regla |
+| --- | --- |
+| Catálogo, stock, horarios, preguntas frecuentes, listas de precios vigentes | Contraseñas, códigos de verificación, datos de tarjetas |
+| El hilo de WhatsApp de esa consulta, el nombre y el teléfono del cliente | Nómina, sueldos, cuentas bancarias, el archivo entero «por las dudas» |
+| La factura o el pedido de *ese* reclamo, si hay que atenderlo | Datos sensibles, salvo un caso muy justificado y con control humano |
+| Disponibilidad o plazos de entrega ya definidos | El límite de crédito o el DNI, si el agente solo arma un horario de entrega |
+
+*Ejemplos para calibrar, no un estándar ni una exigencia de Nimbo.* Si el agente solo arma horarios de entrega, no necesita el límite de crédito ni el DNI. Si atiende el reclamo de una factura, puede necesitar ver *esa* factura, no toda la cuenta.
+
+## Registro de actividad y respaldos antes de que escriba
+
+Sin bitácora no hay cómo investigar un error ni responderle a un cliente que pide acceso a sus datos. El artículo 9 de la Ley 25.326 obliga al responsable o usuario del archivo a adoptar medidas técnicas y organizativas para garantizar seguridad y confidencialidad, evitar adulteración, pérdida, consulta o tratamiento no autorizado, y **detectar desviaciones**, intencionales o no, vengan de una persona o del medio técnico. Un agente sin registro choca con esa idea de «detectar». Eso no equivale a decir que la ley exija un log en un formato determinado.
+
+Como práctica, debería quedar anotado: fecha y hora, qué consulta o acción, sobre qué cliente o comprobante, si fue solo un borrador o se envió o se grabó, y **quién lo aprobó**. Conservá esos registros el tiempo que haga falta para un reclamo o un pedido de acceso. El artículo 16, inciso 7, habla de plazos legales o contractuales de conservación; este post no fija uno.
+
+Si el agente puede escribir en el sistema, tiene que haber una copia reciente y una prueba de que se puede restaurar, *antes* de darle ese permiso. Un ejemplo para calibrar: no dar permiso de escritura hasta haber restaurado un backup de prueba en un entorno que no sea el de producción. En la misma línea, [Duotach](https://duotach.com/blog/integrar-ia-erp) (7/6/2026) ya plantea, al conectar IA a un ERP, una capa de control, solo lectura por defecto, registro y prueba antes de tocar producción. Su texto apunta a equipos de IT. Esta checklist suma el WhatsApp, la Ley 25.326 y un lenguaje de dueño.
+
+## Qué pasa si el agente se equivoca
+
+No existe un «el agente tiene la culpa». La responsabilidad la tiene quien lo conectó. Por eso tiene que estar pensado de antemano cómo se para, cómo se ve qué hizo y cómo se deshace o se corrige. El detalle de qué puede hacer solo y qué confirma una persona está en [Qué puede hacer solo un agente de IA… y qué tiene que aprobar una persona](/blog/que-puede-hacer-solo-un-agente-de-ia-y-que-aprueba-una-persona): acá no rearmamos ese semáforo.
+
+:::flow
+{ "title": "Si el agente se equivoca", "steps": [
+  { "title": "1. Pararlo", "text": "Tiene que haber una forma clara de detener al agente para que no siga enviando o grabando." },
+  { "title": "2. Ver el registro", "text": "Qué hizo, cuándo, sobre qué cliente o comprobante, y si alguien lo había aprobado." },
+  { "title": "3. Corregir o restaurar", "text": "Un mensaje mal enviado se aclara; un dato mal grabado se edita o se vuelve atrás con el respaldo." },
+  { "title": "4. Avisar al cliente", "text": "Quién le escribe, con qué texto, y cómo se evita que el agente siga esa conversación solo." }
+] }
+:::
+
+| Si pasa esto | Qué tiene que estar pensado de antemano |
+| --- | --- |
+| Arma un precio o un plazo que no es | No se envía sin aprobación. Se corrige el borrador y queda registrado |
+| Envía un WhatsApp equivocado | Quién le escribe al cliente, con qué texto, y cómo se evita que el agente siga la conversación solo |
+| Graba mal un dato en el sistema | Cómo se detecta (log), cómo se corrige o se restaura el respaldo |
+| Un cliente pide ver o borrar sus datos | Quién responde, en los plazos de la ley, y cómo se incluye lo que el agente trató |
+| Se sospecha un acceso indebido | A quién se avisa adentro; se corta el acceso del agente; lo mira un asesor. La Ley 25.326 no fija, en su texto, un plazo del estilo «notificar a la AAIP en X horas». No copies el de Europa |
+
+La AEPD recomienda que el proveedor ofrezca historial, confirmación de las acciones de mayor impacto y una forma de **detener** al agente. Conviene pedirlo; no es una obligación que la AAIP haya dictado para los agentes de IA. En esta consulta no se encontró una resolución de la Agencia dedicada específicamente a ese tipo de sistemas.
+
+## La Ley 25.326, la AAIP y los datos que viajan afuera
+
+Cuando el agente trata información de personas determinadas o determinables (clientes, empleados, proveedores), aplica la Ley 25.326. La empresa sigue siendo responsable: el agente o el proveedor no «se lleva» esa responsabilidad. Hay proyectos en el Congreso para reformar o reemplazar la norma; hasta que se sancionen y se publiquen, rigen la Ley 25.326 y su reglamentación (Decreto 1558/2001). Lo que sigue no es un dictamen ni un contrato modelo, y no decide qué excepción aplica en tu pyme. Ante una duda, lo ve tu asesor o la AAIP.
+
+| Tema | Qué se puede afirmar (consulta del 30/11/2026) | Fuente oficial |
+| --- | --- | --- |
+| Qué es un dato personal | Información de cualquier tipo referida a personas físicas o de existencia ideal determinadas o determinables. La AAIP da como ejemplos el DNI, el domicilio, el teléfono, la situación crediticia, una imagen | Ley 25.326, [art. 2](https://servicios.infoleg.gob.ar/infolegInternet/anexos/60000-64999/64790/texact.htm); [derechos en el sitio de la AAIP](https://www.argentina.gob.ar/aaip/datospersonales/derechos) |
+| Consentimiento e información | El tratamiento es ilícito, como regla, sin consentimiento libre, expreso e informado (por escrito o medio equivalente), con la información del art. 6 (finalidad, destinatarios, responsable, derechos). El art. 5, inc. 2, lista excepciones (entre ellas, datos necesarios para una relación contractual). Este post no decide cuál aplica en cada caso | Arts. 5 y 6; ficha de la AAIP («Consentimiento») |
+| Seguridad y secreto | Medidas técnicas y organizativas para seguridad y confidencialidad, y para detectar desviaciones. Prohibido registrar datos en archivos que no reúnan condiciones de integridad y seguridad. Deber de confidencialidad, incluso después de terminada la relación | Arts. 9 y 10 |
+| Cesión a un tercero (el proveedor del agente) | Como regla, para fines relacionados y con consentimiento previo, con las excepciones del art. 11. El cesionario queda sujeto a las mismas obligaciones; el cedente responde de manera solidaria | Art. 11 |
+| Transferencia internacional | Principio: no transferir a países u organismos que no ofrezcan niveles adecuados de protección, con las excepciones del art. 12. La [Res. AAIP 188/2026](https://www.boletinoficial.gob.ar/detalleAviso/primera/350736/20261125) (sanción 20/11, BO 25/11/2026, vigencia desde la publicación) aprobó las Cláusulas Contractuales Modelo del Comité del Convenio 108, en tres módulos (entre responsables, de responsable a encargado, y entre encargados), para usarlas sin someter cada transferencia a una aprobación puntual de la Agencia. Ya existían modelos previos (Disp. DNPDP 60/16; Res. AAIP 34/19 de países adecuados; Res. 198/23 de la Red Iberoamericana). El dueño tiene que saber si su proveedor trata datos fuera y con qué contrato. Este post no arma ese contrato ni dice «con esto ya está cubierto» | Art. 12; Res. 188/2026 |
+| Derechos del titular | Información, acceso (regla: 10 días corridos desde la intimación fehaciente; gratuito con intervalo no inferior a seis meses, salvo interés legítimo), rectificación, actualización o supresión (regla: 5 días hábiles). Si hay cesión, hay que notificar al cesionario dentro del quinto día hábil. La AAIP publica modelos de solicitud y el canal de denuncia | Arts. 13 a 16; AAIP, derechos |
+| Autoridad | La AAIP es la autoridad de aplicación. El 2/11/2026 [informó que sancionó a empresas](https://www.argentina.gob.ar/noticias/la-aaip-sanciono-empresas-por-incumplimientos-la-ley-ndeg-25326) por incumplimientos a la Ley 25.326: la norma se aplica. Este post no recuenta esos casos ni inventa montos | Sitio de la AAIP |
+
+Sobre la inscripción de bases, el artículo 21 se refiere a archivos públicos y privados «destinados a proporcionar informes». La AAIP, en su página de derechos, indica que quien trata datos personales debe inscribirse como responsable y declarar las bases. Conviene mirarlo en el Registro y en la AAIP, sin dictaminar acá si la base de una pyme determinada está alcanzada.
+
+## Qué pedirle al proveedor antes de firmar
+
+Pensado para una reunión de 20 minutos, no para un pliego:
+
+1. Una lista escrita de permisos (qué lee, qué escribe, qué puede enviar) y de los datos que *no* va a ver.
+2. Un usuario propio del agente, con doble factor en las cuentas conectadas; jamás la clave del dueño.
+3. Registro de actividad consultable: qué hizo, cuándo, sobre quién, quién aprobó.
+4. Confirmación humana antes de enviar un WhatsApp no previsto o de escribir un dato crítico en el sistema.
+5. Una forma clara de **parar** el agente y de deshacer o corregir.
+6. Por escrito: si usa los datos para entrenar modelos, dónde los trata (país), cuánto tiempo los guarda, cómo se borran, y qué contrato cubre una transferencia internacional. En la Argentina, las cláusulas modelo de la Res. 188/2026 son una de las herramientas que la AAIP puso a disposición.
+7. Un respaldo reciente y una prueba de restauración *antes* de dar permiso de escritura.
+8. Quién, dentro de la pyme, responde un pedido de acceso, rectificación o baja de un cliente, y cómo se incluye lo que pasó por el agente.
+9. Una regla interna breve: no pegar fichas ni chats en un chat genérico no autorizado.
+
+Nimbo arma [agentes de IA](/agentes-de-ia) e [integraciones](/automatizacion-e-integracion) sobre lo que la pyme ya usa, con reglas de qué se puede hacer solo y qué se aprueba. Para revisar permisos, datos y el circuito de tu sistema y tu WhatsApp, el [diagnóstico](/diagnostico) es de 20 minutos, sin cargo.
+
+## En resumen
+
+Conectar un agente de IA a tu sistema de gestión y a tu WhatsApp puede ser seguro si le das el acceso mínimo, recortás lo que ve, registrás lo que hace, tenés respaldo antes de que escriba y una persona aprueba lo que se envía o se graba. Los chats y las fichas de clientes son datos personales: rige la Ley 25.326, la empresa sigue siendo responsable y, si el proveedor trata datos fuera del país, hay que saber con qué contrato (la Res. AAIP 188/2026 aprobó cláusulas modelo para esas transferencias). Un chat genérico no es lo mismo que un agente oficial con permisos y bitácora, y el agente no carga con la culpa si se equivoca.
+
+Si querés revisar cómo quedarían esas llaves en tu sistema y en tu WhatsApp, **[agendá un diagnóstico de 20 minutos, sin cargo](/diagnostico)**. Lo vemos con lo que tengas hoy.
+
+## Preguntas frecuentes
+
+### ¿Es seguro conectar un agente de IA a mi sistema de gestión y a WhatsApp?
+
+Conectar un agente de IA al sistema de gestión y a WhatsApp puede ser seguro si le das el acceso mínimo, recortás los datos que ve, registrás lo que hace, tenés respaldo antes de que escriba y una persona aprueba lo que se envía o se graba. Sin eso, estás entregando las llaves.
+
+### ¿Qué permisos le tengo que dar (y cuáles no)?
+
+Los justos para la tarea. Leer stock o precios no es lo mismo que modificar un comprobante, borrar una ficha o mandar un WhatsApp. Un usuario de servicio, no la cuenta del dueño. Si el proveedor pide acceso a todo, preguntá por qué y no lo aceptes por default.
+
+### ¿Qué datos puede ver y cuáles no debería ver?
+
+Lo necesario para esa tarea (catálogo, stock, horarios, preguntas frecuentes). Contraseñas, códigos de verificación, tarjetas, nómina y datos sensibles no van al agente, salvo un caso muy justificado y con control humano. Los chats de WhatsApp ya son datos personales (nombre, teléfono, mensaje).
+
+### ¿La Ley 25.326 aplica si el agente lee chats o la ficha de un cliente?
+
+Sí. Si el agente lee fichas o chats de clientes, aplica la Ley 25.326. La empresa sigue siendo responsable. El titular puede pedir información, acceso, rectificación o, cuando corresponda, la baja. Contraseñas, datos sensibles y la nómina no deberían entrar al agente como regla. Plazos de referencia, según la ley y la AAIP: 10 días corridos para el acceso y 5 días hábiles para rectificar, actualizar o suprimir. Esto no es asesoramiento legal: un caso concreto lo ve un profesional o la AAIP.
+
+### ¿Qué pasa si el agente se equivoca o manda algo que no debía?
+
+Tiene que haber forma de pararlo, de ver en un registro qué hizo y de corregir o restaurar. El agente no «carga con la culpa»: la responsabilidad es de quien lo conectó. Un chat genérico en el que un empleado pega datos no es lo mismo que un agente oficial con permisos y bitácora.
+
+### ¿Hace falta un registro de todo lo que hace?
+
+Sí, en la práctica. La propia Ley 25.326 (art. 9) pide medidas que permitan *detectar* desviaciones, intencionales o no. Si no queda constancia de qué leyó o escribió el agente, no hay cómo investigar un error ni responderle a un cliente que pide acceso a sus datos.
+
+### ¿Y si el proveedor trata los datos fuera de la Argentina?
+
+El art. 12 de la 25.326 prohíbe, como principio, transferir datos a países u organismos que no ofrezcan un nivel de protección adecuado, con las excepciones de esa norma. La Resolución AAIP 188/2026 (BO 25/11/2026) aprobó cláusulas contractuales modelo para esas transferencias. Hay que saber *dónde* trata los datos el proveedor y qué contrato hay; no improvisar. Un asesor lo mira; este post no dictamina un caso.
+
+### ¿ChatGPT o un agente «oficial» de la empresa es lo mismo, desde el punto de vista de la seguridad?
+
+No. Pegarle la ficha de un cliente a un chat genérico es el camino de la IA en las sombras. Un agente oficial se conecta con permisos, registro y reglas de la empresa. Eso no lo vuelve automático e infalible: lo vuelve gobernable.
+`,
+  },
+
+  {
+    slug: 'que-preguntarle-a-una-consultora-de-automatizacion-ia',
+    title: 'Qué preguntarle a una consultora de automatización o IA en la primera reunión (y qué te tiene que dar por escrito)',
+    description:
+      'Qué preguntarle a una consultora de automatización o IA en la primera reunión, cómo suena una respuesta seria y qué tiene que decir la propuesta por escrito.',
+    date: '2026-12-14',
+    category: 'Automatización & IA',
+    readTime: '10 min',
+    content: `
+## Respuesta corta
+
+¿Qué le pregunto a una consultora de IA o de automatización en la primera reunión? Preguntá qué proceso se va a automatizar y qué queda afuera, qué sistemas se van a conectar, de quién quedan los flujos y las cuentas, cómo se separan la puesta en marcha, el abono y los costos de terceros, qué incluye el soporte, y cómo te llevás el trabajo si cambiás de proveedor. Una consultora seria responde con un proceso concreto, no con un deck ni con un precio cerrado antes de ver cómo trabajás.
+
+**Puntos clave**
+
+- En la primera reunión, una consultora seria habla de un proceso concreto, de qué sistemas se conectan, de quién queda como dueño, de cómo es el abono y el soporte, y de cómo se sale. Si en esa charla solo hay un deck y un precio cerrado, todavía no hay una propuesta.
+- La propuesta por escrito tiene que separar alcance, puesta en marcha, abono, costos de terceros, cuentas, dueño de lo construido, soporte y plan de salida. Si falta alguno, pedilo antes de firmar.
+- Si cambiás de proveedor, lo razonable es llevarte los flujos, los prompts, el código, la documentación y las cuentas a nombre de tu empresa. El proveedor puede quedar como administrador, no como dueño.
+- Las señales de alerta valen también para quien escribe este post: cuentas a nombre de la consultora, infraestructura que no se puede trasladar, un abono del que no se sale, un alcance vago, o un precio cerrado sin haber visto cómo trabajás.
+
+¿Tenés la reunión agendada o una propuesta sobre la mesa? Lo vemos en un **[diagnóstico de 20 minutos, sin cargo](/diagnostico)**.
+
+## Este post empieza donde termina «a quién contratar»
+
+El post **[¿A quién contratar para automatizar tu pyme en Argentina?](/blog/a-quien-contratar-para-automatizar-tu-pyme-argentina)** (publicado el 23 de noviembre de 2026) explica los tipos de proveedor y, al final, una lista corta de lo que conviene pedir por escrito antes de firmar. Este artículo no la repite.
+
+Si todavía no sabés qué tipo de proveedor te calza, empezá por ahí. Acá asumimos que ya estás frente a uno: vas a la primera reunión o estás comparando propuestas. La pregunta ahora es qué preguntar, cómo se oye una respuesta seria, y cómo tiene que verse esa lista en el papel.
+
+## Para qué sirve la primera reunión (y para qué no)
+
+Sirve para que te pregunten cómo trabajás hoy —qué proceso duele, quién lo hace, con qué sistema, qué pasa cuando falla— y para que vos hagas las preguntas de más abajo. No es un curso de IA, ni la demo de una plataforma, ni el momento de firmar un precio cerrado si todavía no vieron el proceso.
+
+En su guía para elegir una consultoría de IA, [elgodox](https://elgodox.com/como-elegir-consultoria-ia-argentina/) dice que si en 30 minutos no aparecen puestos, herramientas, adopción, nivel y alcance, estás comprando un relato (consulta del 30 de noviembre de 2026; la página no muestra una fecha de publicación clara).
+
+Tampoco debería pasar: un resultado prometido sin un punto de partida, que te empujen a migrar primero a «su» herramienta, o un «setup gratis» atado a un abono que no se puede cortar.
+
+## Qué preguntar, y cómo suena una respuesta seria
+
+Un flujo es la secuencia automatizada que conecta un sistema con otro (por ejemplo, en n8n, Make o Zapier). El abono es el pago mensual de monitoreo y ajustes, aparte de la puesta en marcha. Si la reunión es corta, las primeras siete preguntas son el núcleo; las tres últimas cierran el criterio. En el papel, las diez tienen que aparecer. Los procesos y sistemas de la tabla son ejemplos, no casos de Nimbo ni métricas.
+
+| Pregunta | Qué respondería una consultora seria | Señal de que todavía no hay una respuesta |
+| --- | --- | --- |
+| ¿Qué proceso vamos a automatizar, y qué queda afuera? | Nombran un proceso (por ejemplo, la carga de pedidos que hoy llegan por WhatsApp, o el pase de facturas a una planilla), quién lo hace hoy, y qué no entra en esta etapa. Si todavía no está claro, lo dicen y proponen usarlo como objetivo de la charla, no como un «automatizamos toda la empresa» | Un alcance vago («la operación», «la IA para tu pyme») o una solución armada antes de preguntar cómo trabajás |
+| ¿Qué sistemas se conectan, y cómo? | Listan lo que ya usás (sistema de gestión, planillas, Gmail, WhatsApp, CRM) y dicen si ya saben cómo conectarlo o si eso se confirma en el relevamiento. Si hay que cambiar de herramienta, lo explican y por qué. No empiezan por «primero migrá» | «Usamos nuestra plataforma» como única vía, sin mirar lo que ya está; o una promesa de integrar un sistema que todavía no revisaron |
+| ¿De quién son los flujos, los prompts y el código? | Lo construido, una vez pagado, es de la pyme o se le entrega (exportación, repositorio, copias). Queda por escrito. Si hay herramientas del proveedor que no se pueden ceder, lo aclaran ahora | «Es nuestra metodología» o «eso queda en nuestra cuenta» sin un plan de entrega |
+| ¿A nombre de quién quedan las cuentas? | WhatsApp Business, n8n, Make o Zapier, CRM, espacios de IA y dominios: a nombre de la empresa. El proveedor puede ser administrador. Las credenciales no viven solo en la notebook de un implementador | Cuentas del proveedor, o «después lo vemos», o un acceso que la pyme no controla |
+| ¿Cómo se arma el precio: puesta en marcha, abono y terceros? | Separan las tres partes y dicen qué entra en cada una. Los costos de terceros (por ejemplo, la API de WhatsApp, el consumo de un modelo, una licencia o un servidor) van estimados o, si todavía no hay volumen, queda escrito que se van a estimar | Un número único, sin desglose, o un «después vemos el abono» |
+| ¿Qué incluye el soporte, quién atiende y en qué horario? | Canal, horario, qué se considera un incidente, y qué ajustes entran en el abono (un cambio de una lista, una herramienta que se actualiza) y cuáles se cotizan aparte | «Estamos cuando nos necesites», sin canal ni horario, o un abono que no dice qué cubre |
+| ¿Cómo salgo si cambio de proveedor? | Un plan de salida: aviso previo, entrega de flujos, prompts, código, documentación y cuentas, y si hay un costo de traspaso. Si algo corre en la infraestructura de la consultora, explican cómo se migra | No hay cláusula de salida, o el trabajo queda inaccesible si se corta el abono |
+| ¿Cómo sabemos si funcionó? | Un punto de partida medido (horas por semana, pedidos sin responder, errores) y una forma de mirarlo después. Cómo armarlo está en **[cómo medir el ROI de una automatización](/blog/como-medir-el-roi-de-una-automatizacion)** | Porcentajes redondos («vas a ahorrar el 50%») sin un número de hoy |
+| ¿Quién trabaja en mi proyecto, y con qué dedicación? | Nombre o rol, si lo hace el mismo equipo que vende, y qué pasa en vacaciones o si esa persona se va. Una consultora chica, Nimbo incluida, tiene que poder decir esto sin maquillaje: el equipo es chico, y por eso importa que esté documentado | «Un equipo senior» sin caras, o alguien que aparece recién después, sin aviso |
+| ¿Qué puede hacer solo el sistema, y qué tiene que aprobar una persona? | Una línea de criterio (por ejemplo, un borrador sí, un cambio de precio o un comprobante no, salvo que se pacte otra cosa). El detalle está en **[qué puede hacer solo un agente de IA y qué tiene que aprobar una persona](/blog/que-puede-hacer-solo-un-agente-de-ia-y-que-aprueba-una-persona)** | «La IA se encarga de todo» |
+
+## Qué te tiene que dar por escrito antes de firmar
+
+Una propuesta seria, como mínimo, responde esto:
+
+- [ ] **Alcance cerrado:** qué proceso entra, por qué canales, con qué sistemas, y qué queda afuera.
+- [ ] **Conexiones:** qué se integra, y si algún tramo todavía se tiene que relevar.
+- [ ] **Dueño de lo construido:** flujos, prompts, código y documentación; cómo se entregan.
+- [ ] **Cuentas:** a nombre de la empresa, con el proveedor como administrador si hace falta.
+- [ ] **Precio en tres partes:** puesta en marcha, abono mensual y costos de terceros, estimados o a estimar, con el criterio.
+- [ ] **Soporte:** canal, horario, qué entra en el abono y qué se cotiza aparte.
+- [ ] **Plan de salida:** aviso, entrega, y cómo se migra si hoy corre en la infraestructura del proveedor.
+- [ ] **Cómo se mide:** punto de partida y revisión.
+- [ ] **Quién lo hace:** rol o persona, y qué pasa si no está.
+- [ ] **Qué aprueba una persona** antes de que salga al cliente, al proveedor o a un comprobante.
+
+Si la consultora corre el flujo en su infraestructura «según el caso» —el lenguaje que usamos en el post de a quién contratar—, la propuesta tiene que decir en dónde va a correr *este* proyecto y cómo se traslada. Una consultora chica, Nimbo incluida, tiene que ser explícita acá. En el sitio no publicamos un plan de salida único ni que las cuentas queden siempre a nombre del cliente: si en una propuesta nuestra eso no está, pedilo.
+
+Si lo vas a pedir con el Kit 4.0, estas preguntas también valen; en **[el post del Kit](/blog/kit-4-0-automatizar-pyme-ia-como-pedirlo-proveedor)** está cómo elegir proveedor dentro de ese programa.
+
+## Señales de alerta (también las que nos aplican)
+
+Estas alertas nos aplican. Si en una propuesta de Nimbo faltara el dueño de las cuentas, el plan de salida o el nombre de quién implementa, pedilo igual que a cualquier otro.
+
+- Un precio cerrado en la primera llamada, sin haber visto cómo trabajás hoy.
+- Cuentas a nombre del proveedor, o credenciales que solo tiene el implementador.
+- Un abono del que no te podés ir, o un «setup gratis» atado a esa condición.
+- Alcance vago, o «automatizamos todo» sin un proceso.
+- Un resultado prometido sin un número de partida.
+- Nadie puede decir quién trabaja en el proyecto ni con qué dedicación. En un equipo chico, si no se documenta, la pyme depende de una persona: por eso importa **[dejar documentado lo que se arma](/blog/documentar-con-ia-sistema-viejo-pyme)**.
+- Infraestructura o flujos que, si se corta el contrato, no se pueden llevar.
+- Rankings o comparativas en las que el autor sale primero, presentados como una evaluación independiente.
+
+## Preguntas frecuentes
+
+### ¿Qué le pregunto a una consultora de IA en la primera reunión?
+
+Preguntá qué proceso se va a automatizar y qué queda afuera, qué sistemas se van a conectar, de quién quedan los flujos y las cuentas, cómo se separan la puesta en marcha, el abono y los costos de terceros, qué incluye el soporte, y cómo te llevás el trabajo si cambiás de proveedor. Una consultora seria responde con un proceso concreto, no con un deck ni con un precio cerrado antes de ver cómo trabajás.
+
+### ¿Qué tiene que incluir una propuesta de automatización?
+
+Por escrito, al menos: el alcance (qué entra y qué no), las conexiones con tus sistemas, de quién son los flujos, los prompts y el código, a nombre de quién quedan las cuentas, el precio separado en puesta en marcha, abono y terceros, el soporte, un plan de salida, cómo se va a medir el resultado, quién implementa, y qué tiene que aprobar una persona de tu equipo.
+
+### ¿Quién es dueño de las automatizaciones si cambio de proveedor?
+
+Lo razonable es que las cuentas (WhatsApp, la herramienta de automatización, el CRM, los espacios de IA) estén a nombre de tu empresa, y que los flujos, los prompts, el código y la documentación se te entreguen si cortás la relación. El proveedor puede ser administrador, no dueño. Si algo corre en su infraestructura, la propuesta tiene que decir cómo se migra. Si eso no está por escrito, pedilo antes de firmar.
+
+### ¿Cómo se explica el abono y el soporte, sin un precio cerrado a ciegas?
+
+El abono es el pago mensual, aparte de la puesta en marcha. Una respuesta seria dice qué cubre, por qué canal, en qué horario y qué se cotiza aparte. Los costos de terceros van separados. Un número único, o un «después vemos el abono», no es un desglose.
+
+### ¿Hace falta hacer las diez preguntas en la primera reunión?
+
+Si la charla es corta, con las primeras siete alcanza para ver si hay criterio. Las otras tres (cómo se mide, quién lo hace y qué aprueba una persona) cierran el cuadro. En la propuesta, las diez —o su equivalente— tienen que estar.
+
+### ¿Cuáles son las señales de alerta, también cuando las cumple una consultora chica como Nimbo?
+
+Cuentas a nombre de la consultora, infraestructura que no se puede llevar, un abono del que no se sale, un alcance vago, un resultado sin número de partida, un precio cerrado sin ver cómo trabajás, o que nadie pueda decir quién implementa. Si eso aparece en una propuesta nuestra, pedí que lo escriban o no se firma.
+
+## En resumen
+
+Pedí respuestas concretas y un papel que se pueda leer sin un comercial al lado: un proceso, un dueño, un abono que se entiende y una salida posible.
+
+En Nimbo el proceso publicado es una charla de 20 minutos sin cargo, una propuesta por escrito, entregas por partes y un abono de monitoreo y ajustes. El detalle está en **[automatización e integración](/automatizacion-e-integracion)**. Hay otros modos serios de trabajar; este es el que tenemos publicado.
+
+Si querés revisar una propuesta o preparar la reunión, **[agendá un diagnóstico sin cargo](/diagnostico)**: son 20 minutos por videollamada. También podés ver nuestros [casos](/casos).
+
+*Información verificada el 30 de noviembre de 2026.*
+    `.trim(),
+  },
+
+  {
+    slug: 'agente-de-ia-para-cotizar-lista-de-precios',
+    title: 'Antes del agente de IA para cotizar: qué tiene que estar ordenado en tu lista de precios',
+    description:
+      'Un agente de IA para cotizar no inventa precios. Checklist para pymes industriales y distribuidoras: lista única, descuentos por escrito y planilla o sistema.',
+    date: '2026-12-14',
+    category: 'Inteligencia Artificial',
+    readTime: '10 min',
+    content: `
+## Respuesta corta
+
+Un agente de IA para cotizar no inventa precios: lee una lista que ya existe. Antes de conectarlo a WhatsApp, tu pyme necesita una lista única y actualizada, condiciones y descuentos por escrito, un sistema (o una planilla puente) del que se pueda leer, y tres reglas: quién aprueba un descuento, cuándo la conversación pasa a un vendedor y qué aviso salta cuando un presupuesto queda sin respuesta. Si los precios están en la cabeza del dueño, en una libreta o en tres Excel, el agente no tiene de dónde sacar el número.
+
+**Puntos clave**
+
+- Un agente que cotiza lee la lista y las condiciones que estén por escrito. Si falta un dato, no lo completa: deriva.
+- Si los precios están en una libreta o en la cabeza del dueño, primero hay que pasarlos a un lugar que se pueda consultar.
+- No siempre hace falta cambiar de sistema el primer día: una planilla o un documento compartido puede servir de puente, si es *la* lista y se actualiza.
+- Los descuentos y las excepciones los aprueba una persona, con reglas escritas.
+- Cada presupuesto enviado tiene un responsable, una fecha de seguimiento y un aviso si nadie contestó.
+
+¿Tu lista y tu sistema (o tu planilla) están listos para un agente? Lo vemos en un **[diagnóstico de 20 minutos, sin cargo](/diagnostico)**.
+
+## El problema no es el agente: es de dónde saca el precio
+
+El 5 de diciembre de 2026, Puntal publicó una [entrevista de Gonzalo Dal Bianco a Luciano Alfonso](https://www.puntal.com.ar/startup/la-startup-rio-cuarto-que-ayuda-vender-y-que-2027-quiere-facturar-us-1-millon-n269442), creador y director de Bravilo. Alfonso describe su producto como «un agente de inteligencia artificial de ventas» que sirve, por ejemplo, para «cotizar con sus precios, seguir presupuestos». Cuando le preguntan cómo reciben a las pymes, dice:
+
+> «Sí nos encontramos mucho con que hay varios despelotes antes. El principal es que no tienen sistemas que se conecten o directamente no tienen un sistema. Nos suele pasar que muchos de nuestros clientes todavía siguen trabajando con la libreta o el dueño tiene todos los precios en la cabeza, ¡y son empresas grandes! O tienen sistemas que son enlatados y que directamente no se pueden conectar a ningún sistema; en esos casos hay que hacer un trabajo previo.»
+> — Luciano Alfonso, creador y director de Bravilo, en Puntal (5/12/2026)
+
+Es una observación de su experiencia con clientes, no una encuesta ni un dato de todas las pymes. Cuando le preguntan si lo de la libreta es literal, responde que sí: «vamos a hacer el siguiente paso que es armarte un Google Docs para que no tengas que invertir en un sistema desde cero». Y aclara: «hay un paso previo primero que es el análisis de ver en qué estado está cada uno».
+
+En nuestras palabras: ese trabajo previo puede trabar una implementación. Sin una sola lista para leer, el agente inventa un número o le pregunta a alguien en cada chat. Eso no es cotizar.
+
+## Qué tiene que poder leer el agente (y qué no puede inventar)
+
+Esto es lo mínimo que el agente tiene que poder consultar, para no inventar un precio:
+
+| Dato | Para qué lo necesita el agente | Si falta |
+| --- | --- | --- |
+| Código o nombre del artículo, en una sola lista | Identificar qué está pidiendo el cliente | Deriva; no adivina el ítem |
+| Unidad (caja, kilo, metro, unidad) | No cotizar 10 unidades cuando el cliente pidió 10 cajas | Pide aclaración o deriva |
+| Precio de *la* lista que le corresponde a ese cliente | Cotizar el número correcto, no el de mostrador | No inventa un precio |
+| Vigencia o fecha de la lista | No usar una lista vieja | Deriva o avisa que hay que actualizar |
+| Condiciones y descuentos autorizados (tope, por volumen, por cliente) | Aplicar solo lo que está escrito | Si se sale de la regla, aprueba una persona |
+| Disponibilidad, *si* está en el mismo lugar o en el sistema | No comprometer una entrega que no se puede cumplir | Si no está el dato, no afirma stock; deriva |
+
+*Fuente: elaboración propia a partir de lo que un agente necesita para no inventar un precio. No es una norma ni un estándar de ningún software.*
+
+Si el dato no está o no queda claro, el agente no lo completa: la conversación pasa a una persona. Qué hace solo y qué confirma alguien, en [qué puede hacer solo un agente de IA y qué aprueba una persona](/blog/que-puede-hacer-solo-un-agente-de-ia-y-que-aprueba-una-persona).
+
+## La checklist: 6 puntos antes de conectar el agente
+
+Esta es la checklist de cotizar, pensada para una pyme industrial, una distribuidora o un mayorista que contesta precio y stock por WhatsApp. La diferencia entre un bot que sigue un guion y un agente está en [agentes de IA vs. chatbots](/blog/agentes-de-ia-vs-chatbots); los controles de una implementación, en [agentes de IA para pymes](/blog/agentes-de-ia-para-pymes-como-implementarlos).
+
+### 1. Una lista de precios única y actualizada
+
+Una sola fuente, no «la de Juan, la del Excel de gerencia y la que se mandó por WhatsApp el mes pasado». Si hay listas por cliente o por canal, que estén nombradas y se sepa cuál aplica. Que tenga fecha de última actualización y una persona que la mantiene. Si el único que «se acuerda» del precio es el dueño, el agente no tiene de dónde leer.
+
+### 2. Condiciones y descuentos por escrito
+
+Validez del presupuesto, cantidad mínima, flete, forma de pago, descuento por volumen o por lista, y qué queda afuera. Si hoy eso es «lo veo según el cliente», el agente no puede aplicarlo solo. Alcanza con una página que use todo el equipo.
+
+### 3. Un sistema que se pueda conectar, o una planilla puente
+
+Hay tres situaciones, y ninguna exige cambiar de software de entrada:
+
+- **Ya tenés un sistema de gestión del que se puede leer la lista** (y, si aplica, el stock o la cuenta corriente): partí de ahí, y revisá que la lista cargada sea la vigente. Cómo se conecta, en [Xubio, Colppy, Contabilium o Alegra + WhatsApp](/blog/conectar-xubio-colppy-contabilium-alegra-con-whatsapp-e-ia).
+- **Tenés un sistema enlatado que no se conecta, o que entiende una sola persona:** primero hay que ver qué se puede leer o exportar y qué hay que documentar. Cómo documentarlo, en [el sistema que entiende una sola persona](/blog/documentar-con-ia-sistema-viejo-pyme). Alfonso dice que tienen «nuestros métodos para conectarnos»; cada caso depende del sistema.
+- **No tenés sistema, o la lista vive en una libreta:** lo que nombra Alfonso es «armarte un Google Docs». En voz propia: una planilla o un documento compartido puede cumplir ese rol de puente, si es *la* lista y se actualiza de verdad. No es un sistema de gestión: es un lugar único y consultable.
+
+### 4. Quién aprueba los descuentos (y en cuánto tiempo)
+
+Una regla escrita: hasta qué tope el agente aplica un descuento ya definido, a partir de cuándo avisa a una persona, quién es y en cuánto tiempo responde, para que el cliente no quede colgado en el chat. El agente puede armar el borrador; el precio excepcional no sale solo. Es el criterio del [semáforo que armamos en otro post](/blog/que-puede-hacer-solo-un-agente-de-ia-y-que-aprueba-una-persona).
+
+### 5. Cuándo el agente le pasa la conversación a un vendedor
+
+El agente deriva cuando no encuentra el artículo, cuando el dato no está claro, cuando el descuento se sale de la regla, cuando hay una negociación, un reclamo o una condición especial, cuando el cliente pide algo que no figura en la lista o cuando hay un tema de cuenta corriente (si ese dato está en el sistema). El vendedor recibe el chat con contexto: qué se preguntó, qué se cotizó y por qué se derivó.
+
+### 6. Un aviso para los presupuestos que nadie respondió
+
+Cada presupuesto enviado queda registrado: cliente, fecha, ítems o monto, vendedor. Hay una fecha de seguimiento y un aviso si no hubo respuesta. Una persona decide el mensaje o la llamada; el aviso no hostiga solo ni inventa un descuento para «reenganchar». Esto es para el presupuesto que quedó en visto, no para el cliente que dejó de comprar.
+
+## La checklist para copiar
+
+**Antes de conectar un agente de IA para cotizar**
+
+1. Una lista de precios única, con fecha de actualización y una persona que la mantiene. Si hay listas por cliente o por canal, está claro cuál aplica.
+2. Condiciones y descuentos por escrito: vigencia del presupuesto, mínimos, flete, forma de pago y topes de descuento.
+3. Un sistema del que se pueda leer esa lista, o una planilla (o un documento compartido) que funcione como puente y se actualice de verdad.
+4. Quién aprueba un descuento que se sale de la regla, hasta qué tope el agente puede aplicar uno ya definido y en cuánto tiempo se responde.
+5. Cuándo la conversación pasa a un vendedor (artículo no encontrado, dato poco claro, excepción, negociación, reclamo) y con qué contexto llega.
+6. Un registro de los presupuestos enviados y un aviso si no hubo respuesta, para que una persona decida el siguiente paso.
+
+Si alguna casilla no está, primero se ordena esa. El agente no inventa el precio que falta.
+
+## ¿Y si ya uso un CRM de WhatsApp?
+
+Para no perder chats, asignar vendedores y hacer seguimiento, un [CRM](/blog/que-es-un-crm-y-por-que-tu-pyme-lo-necesita) de WhatsApp puede alcanzar. Si el cliente pregunta el precio de *su* lista, y la respuesta tiene que salir de un sistema o de una planilla viva, el CRM solo no alcanza: hace falta integrarlo o sumar un agente conectado a esa fuente. Lo desarrollamos en [Kommo, Bitrix24, Clientify o un agente de IA conectado a tu sistema](/blog/crm-whatsapp-kommo-bitrix24-o-agente-ia).
+
+## Qué ya cubren otros (y qué agrega esta guía)
+
+El tema no está virgen. Esto dice lo publicado al 7 de diciembre de 2026:
+
+- **Bravilo**: en [su sitio](https://braviloai.com/) se presenta como una plataforma para vender por WhatsApp, con presupuestos armados con la lista de precios, consulta de stock en el sistema y seguimiento de los que no tuvieron respuesta.
+- **NexoSmart**: su [agente que cotiza y cierra ventas](https://www.nexosmart.com.ar/soluciones/agente-ia-cotiza-cierra-ventas/) dice que toma precios de un ERP o de una lista, que los descuentos y casos especiales pasan por la aprobación de una persona y que hace seguimiento si el cliente no responde. Es una página de producto; no tomamos sus cifras como un hecho.
+- **Duotach** (Vozia): en su [página de chatbots](https://duotach.com/chatbots) dice que el catálogo se sincroniza con Google Sheets y que conectar un sistema que todavía no integran, como un ERP, se cotiza según el caso.
+- **Develop Argentina**: en [«Cómo automatizar presupuestos en una empresa de servicios sin perder trato humano»](https://developargentina.com/blog/automatizar-presupuestos-empresa-servicios-argentina-2026) (4/7/2026) plantea que automatizar debería empezar por mejorar la calidad de la información antes de cotizar, no por «mandar precios automáticos». Es para empresas de servicios.
+- **Signos**: el 5/12/2026 publicó [preguntas para hacer antes de cotizar](https://signos.agency/post/preguntas-antes-de-cotizar) y [cómo presentar un presupuesto con dos opciones claras](https://signos.agency/post/como-presentar-un-presupuesto), también en clave de propuestas de servicios.
+
+Lo que sumamos es una checklist para el dueño de una pyme industrial o una distribuidora, centrada en la lista, las condiciones y el sistema (o la planilla) antes de conectar el agente.
+
+## En resumen
+
+Un agente de IA para cotizar es tan bueno como la lista de la que lee. Antes de la demo, ordená la casilla que falte.
+
+En Nimbo ayudamos a pymes a ordenar esos datos y a [conectar un agente](/agentes-de-ia) a su sistema o a una planilla, cuando tiene sentido. También hacemos [automatización e integración](/automatizacion-e-integracion). Si querés revisar tu caso, **[agendá un diagnóstico de 20 minutos, sin cargo](/diagnostico)**.
+
+## Preguntas frecuentes
+
+### ¿Qué necesita una pyme para que un agente de IA cotice con su lista de precios?
+
+Una lista de precios única y actualizada, condiciones y descuentos por escrito, un sistema del que se pueda leer esa lista o una planilla puente, una regla de quién aprueba un descuento, un criterio de cuándo deriva a un vendedor y un aviso si el presupuesto no tuvo respuesta. El agente no inventa el precio que falta.
+
+### ¿Se puede conectar un agente si los precios están en la cabeza del dueño o en una libreta?
+
+No directamente. Primero hay que pasarlos a un lugar que se pueda consultar. Una planilla o un documento compartido puede servir de puente, si es la única lista y se actualiza. No hace falta cambiar de sistema el primer día, pero sin una fuente legible el agente no cotiza.
+
+### ¿Quién aprueba los descuentos?
+
+Una persona que definas vos, con una regla escrita. El agente puede aplicar un descuento ya definido, hasta el tope acordado. Si se sale de la regla, avisa a esa persona, que responde en el plazo que fijaron.
+
+### ¿Cuándo tiene que pasarle la conversación a un vendedor?
+
+Cuando no encuentra el artículo, el dato no está claro, el descuento se sale de la regla, hay una negociación o un reclamo, o el cliente pide algo que no figura en la lista. Y lo hace con el contexto de lo que se preguntó y se cotizó.
+
+### ¿Me alcanza un CRM de WhatsApp para esto?
+
+Un CRM ordena conversaciones y seguimiento. Si la respuesta tiene que salir de la lista de ese cliente, hace falta que algo la lea del sistema o de una planilla. Lo comparamos en el [post sobre CRM de WhatsApp y agentes](/blog/crm-whatsapp-kommo-bitrix24-o-agente-ia).
+
+### ¿El agente reemplaza al equipo de ventas?
+
+No. Saca de encima la consulta repetida de precio y el seguimiento que se olvida. El criterio comercial sigue siendo de una persona.
+
+*Información verificada el 7 de diciembre de 2026.*
+`,
+  },
+
+  {
+    slug: 'puedo-hacer-mi-propio-sistema-con-ia',
+    title: '¿Puedo hacer mi propio sistema con IA? Cuándo le conviene a una pyme, cuándo no, y cómo no terminar con un software que nadie mantiene',
+    description:
+      '¿Hacer tu propio software con IA? Cuándo conviene comprar, prototipar con Claude Code o encargarlo, y qué riesgos de mantenimiento, datos y dependencia mirar.',
+    date: '2026-12-14',
+    category: 'Transformación Digital',
+    readTime: '15 min',
+    content: `
+## Respuesta corta
+
+Sí, podés prototipar un sistema interno describiéndole a un asistente de programación de IA —como Claude Code, Cursor u otro— lo que necesitás. Eso no significa que convenga dejarlo como el sistema del que depende la facturación, el stock o los datos de tus clientes. «Poder» y «convenir» son dos preguntas distintas.
+
+**Puntos clave**
+
+- Hay tres caminos: **comprar** un sistema que ya existe, **armarlo adentro con IA** o **encargarlo a medida**. La IA también acorta el camino de encargarlo; no es un atajo exclusivo de hacerlo vos.
+- Charles Centro Oftalmológico, según [Forbes Argentina (2/11/2026)](https://www.forbesargentina.com/negocios/ia-trinchera-como-pymes-automatizan-sus-operaciones-reducir-costos-n101553), desarrolló su software interno con asistentes de programación de IA. Es una institución de alrededor de 300 personas y cuatro sedes en CABA, fundada en 1998. La nota no dice con qué herramienta, ni cuánto salió, ni quién lo mantiene.
+- Los riesgos de verdad no son el prompt: son el mantenimiento, la seguridad, los datos de clientes o pacientes, y que lo entienda una sola persona. Si no hay quién lo corrija, lo respalde y lo explique cuando se rompe, no está listo para ser el sistema de la empresa.
+- Ya hay [guías de vibe coding para empresas](https://duotach.com/blog/vibe-coding-argentina) y comparativas de comprar un sistema o encargarlo a medida. Este post suma el criterio de los tres caminos, con esos peros, para un dueño que no programa.
+
+¿Querés ver cuál de esos tres caminos encaja con lo que necesitás? Lo vemos en un **[diagnóstico de 20 minutos, sin cargo](/diagnostico)**.
+
+## Qué quiere decir «hacer tu propio sistema con IA»
+
+No es armar un flujo en una plataforma de bloques, ni pedirle a un chat un fragmento para copiar y pegar. Es describirle a un asistente de programación lo que querés y que salga **código de verdad**: archivos, pantallas, una base. Alguien tiene que probarlo, entenderlo y mantenerlo.
+
+Ese modo se conoce como *vibe coding*. El término lo acuñó [Andrej Karpathy el 2 de febrero de 2025](https://x.com/karpathy/status/1886192184808149383): un modo de armar software hablándole a un modelo, aceptando cambios y, en su descripción, olvidándote de que el código existe. Escribió: *«I just see stuff, say stuff, run stuff, and copy paste stuff, and it mostly works.»* También dijo que *«It's not too bad for throwaway weekend projects»* y que el código puede crecer más allá de su comprensión habitual.
+
+Traducido al dueño, sin burla: sirve para ir rápido cuando estás explorando. No es, en la boca de quien le puso el nombre, el método para un sistema de producción que no leés.
+
+[Claude Code](https://code.claude.com/docs/en/overview), en la documentación de Anthropic, es su agente de programación: vive en la terminal, en la app de escritorio o en un entorno de desarrollo, y puede planear, editar archivos, correr comandos y pruebas. No es lo mismo que un chat al que le pedís un texto. Hay otras herramientas (Cursor, GitHub Copilot y similares); acá no comparamos precios de esas alternativas.
+
+El 4 de noviembre de 2026, en el Forum Pyme 2026 (organizado por la Cámara Argentina de la Micro, Pequeña y Mediana Empresa, en el Hotel Quinto Centenario), Santiago Bilinkis nombró a Codex y a Claude Code como ejemplo de agentes, y dijo que las herramientas más potentes cuestan entre US$ 20 y US$ 200 por mes, lo mismo para una pyme que para una corporación, según la cobertura de [Julieta Romanazzi en InfoNegocios](https://infonegocios.info/plus/por-que-una-pyme-puede-transformarse-con-ia-en-una-semana-y-una-multinacional-no-segun-bilinkis-en-su-paso-por-forum-pyme-2026). Esa franja, a esta fecha, coincide con el arco Pro–Ultra que publica Anthropic. El abono de la herramienta no es el costo de tener un sistema en producción: faltan el mantenimiento, el hosting, los respaldos y el tiempo de alguien que lo entienda.
+
+También dijo que, si una pyme «decide encarar el cambio, su compañía se transforma en una semana». Es **una cita suya**, en el contexto de adoptar agentes de IA, no una promesa de que una pyme arma un sistema de gestión en siete días. Un sistema del que depende la facturación, el stock o una historia clínica no se «transforma» en una semana solo porque el abono de la herramienta sea accesible.
+
+Estos son los precios que publica Anthropic para clientes de Estados Unidos. Están en USD y **no incluyen impuestos**. En Argentina, el pago con tarjeta puede sumar IVA y percepciones; el monto exacto depende del medio de pago y de la jurisdicción. No calculamos un recargo en este post. Los precios y las condiciones pueden cambiar.
+
+| Plan (Anthropic, consulta 27/11/2026) | Precio publicado | Claude Code | Nota |
+| --- | --- | --- | --- |
+| Free | USD 0 | No, según la tabla de comparación de [claude.com/pricing](https://claude.com/pricing) | Uso limitado |
+| Pro | USD 20 por mes si se factura mes a mes; USD 17 por mes con plan anual (USD 200 por adelantado) | Sí | Pensado para uso individual cotidiano |
+| Max | USD 100 por mes | Sí | Anthropic lo presenta como 5 veces el uso de Pro, en ventanas de 5 horas y semanales |
+| Ultra | USD 200 por mes | Sí | Anthropic lo presenta como 10 veces el uso semanal de Pro; en cuentas verificadas, sin el tope de 5 horas |
+| Team, asiento Standard | USD 25 por miembro por mes (mensual) o USD 20 (anual) | Sí, en cada asiento | Mínimo 2 miembros; hasta 150 asientos |
+| Team, asiento Premium | USD 125 por miembro por mes (mensual) o USD 100 (anual) | Sí, con más uso | Se pueden combinar asientos Standard y Premium |
+
+Fuentes: [Planes y precios de Claude](https://claude.com/pricing); [qué es el plan Team](https://support.claude.com/en/articles/9266767-what-is-the-team-plan); [Claude Code en planes Team o Enterprise](https://support.claude.com/en/articles/11845131-using-claude-code-with-your-team-or-enterprise-plan) (la página redirige a la versión actual del artículo). Consulta del 27 de noviembre de 2026.
+
+## Lo que cuenta el caso Charles (y lo que no cuenta)
+
+El 2 de noviembre de 2026, Laura Mafud contó en [Forbes Argentina](https://www.forbesargentina.com/negocios/ia-trinchera-como-pymes-automatizan-sus-operaciones-reducir-costos-n101553) que Charles Centro Oftalmológico desarrolló «su propio software interno de gestión trabajando codo a codo con asistentes de programación de IA». La institución se fundó en 1998, reúne a alrededor de 300 personas (cuerpo médico, staff técnico y administrativo) y tiene cuatro sedes en la Ciudad de Buenos Aires. No es el retrato de un comercio de diez personas que lo resolvió un sábado.
+
+Isabel Charles, Gerenta General, dice: «La digitalización nos cruzó por completo al punto de que hoy desarrollamos nuestro propio software interno.» En lo administrativo, la nota habla de control de gestión y análisis financiero en tiempo real —compras, gastos y stock— y de IA para extraer y cargar facturas de proveedores. En lo médico y asistencial, menciona desde el WhatsApp del primer contacto hasta informes, cálculos de lentes, análisis de estudios como el OCT y resúmenes de historias clínicas, con un sistema de «semáforos» de confianza.
+
+El límite, en palabras de la misma nota: «la máquina propone, elabora borradores y agiliza datos, pero la IA no emite diagnósticos, no indica tratamientos, no elige lentes y no firma nada.» Esa regla sirve para cualquier pyme: la IA propone, una persona decide y firma.
+
+Forbes no dice qué herramienta usaron (no aparece Claude Code ni «vibe coding»), ni si había un equipo técnico propio, ni costos, ni plazos, ni quién lo mantiene. Eso no se inventa. El caso demuestra que se puede, en una institución concreta, y no mucho más.
+
+La misma nota muestra los otros dos caminos. Guillermo Filia, CEO de Xubio, presenta un software de gestión y contabilidad que ya suma IA para lo repetitivo: la carga de comprobantes está en producción y la lectura de extractos bancarios, en beta, al 2/11/2026, con un esquema de pago por uso en packs. Es un ejemplo de comprar un sistema que ya existe y prenderle la IA, no una reseña de ese producto.
+
+Del lado de encargarlo, Facundo Rancaño, CEO de Pont Solutions, dice que puertas adentro usan IA para acelerar el desarrollo y que pasaron de entregar un sistema a medida en más de un año a entregarlo en 90 días, «por menos de una quinta parte de lo que costaba antes». Es **su** afirmación, no un plazo ni un precio de Nimbo ni un promedio de mercado. La lección para el dueño: encargarlo también se volvió más rápido y, según ese proveedor, más barato gracias a la IA. Hay más de una forma de aprovechar esa baja de costo, y «hacérmelo yo» es solo una.
+
+El tema ya circula. [Duotach publicó el 20/2/2026 una guía en castellano para empresas](https://duotach.com/blog/vibe-coding-argentina), dirigida a founders, CTOs y decisores, con un apartado de cuándo no usarlo (datos sensibles sin supervisión, sin nadie técnico, compliance). El 28/2/2026, [El Cronista cubrió el vibe coding](https://www.cronista.com/infotechnology/innovacion-it/programar-con-ia-esta-en-auge-en-las-empresas-argentinas-que-pasa-con-el-factor-humano/) dentro de empresas de desarrollo argentinas (Flux IT, Ingenia, Varegos), no la decisión del dueño de una pyme. También hay comparativas de comprar un sistema o encargarlo a medida. Lo que suele faltar es juntar los tres caminos y mirar los riesgos de mantenimiento, seguridad, datos y que lo entienda una sola persona.
+
+## Comprar, armarlo con IA o encargarlo: cómo decidir
+
+:::flow
+{ "title": "Tres caminos, una pregunta: quién lo mantiene", "steps": [
+  { "title": "1. ¿Ya existe algo que cubra el proceso?", "text": "Si un sistema de estantería o un SaaS ya resuelve facturar, el stock, las cobranzas o un CRM común, suele convenir comprarlo e implementarlo bien." },
+  { "title": "2. ¿Es un prototipo o una herramienta chica?", "text": "Si es interno, acotado, no es la fuente de verdad de la facturación ni de datos sensibles, y hay quien pueda probarlo, documentarlo y corregirlo, tiene sentido armarlo con IA." },
+  { "title": "3. ¿Se usa todos los días y tiene que sobrevivir a una persona?", "text": "Si tu forma de trabajar no entra en lo que existe, guarda datos importantes y no puede quedar en una sola cabeza, suele convenir encargarlo a medida (o un híbrido)." },
+  { "title": "4. En los tres, preguntá por el después", "text": "Quién lo mantiene, quién revisa la seguridad, qué datos entran y qué pasa si se va quien lo armó." }
+] }
+:::
+
+| Situación | Suele convenir | Por qué |
+| --- | --- | --- |
+| El proceso es el de casi cualquier pyme (facturar, stock estándar, cobranzas, un CRM común) y un sistema de estantería o un SaaS ya lo cubre | **Comprar** e implementar bien lo que ya existe; prender la IA que traiga esa herramienta, si la tiene | Alguien más mantiene el producto, las actualizaciones impositivas y la seguridad. El costo de «hacérmelo yo» aparece después, mes a mes |
+| Querés entender qué necesitás, o resolver una herramienta interna acotada, con pocos usuarios, que no es la fuente de verdad de la facturación ni de datos sensibles, y hay alguien que puede probar, documentar y corregir | **Armarlo con IA**, primero como prototipo | Vas rápido, aprendés el proceso y no te casás con un proveedor. El prototipo no es, todavía, el sistema de la empresa |
+| Tu forma de trabajar no entra en un sistema de estantería sin torcer la operación; el sistema se va a usar todos los días; guarda datos importantes; tiene que sobrevivir si se va quien lo armó | **Encargarlo a medida** (o un híbrido: comprar el estándar y encargar lo que es propio), con entrega, documentación y mantenimiento | Hoy ese camino también se acelera con IA del lado de quien desarrolla. Pagás por un sistema que se puede mantener, no solo por el código que salió en una tarde |
+| Hay datos de pacientes, de sueldos, de cuentas o de clientes, o hay una obligación de facturación o regulatoria | No arrancar por un prototipo casero en una cuenta personal. Comprar un producto serio o encargarlo, con revisión de seguridad y de datos | El riesgo no es «que no compile». Es un dato mal resguardado o un comprobante mal emitido |
+
+Si lo que hace falta no existe hecho, o lo que existe te obliga a trabajar distinto, [Nimbo describe ese escenario en software a medida](/software-a-medida): sistemas de gestión, portales y apps internas. El proceso publicado es una charla de 20 minutos sin cargo, una propuesta por escrito, entregas por partes y un abono que cubre hosting, soporte y mejoras. No publica montos, y acá tampoco los inventamos. Encargarlo es una opción entre varias: a veces alcanza con comprar bien, o con conectar lo que ya tenés.
+
+Cuidado con no mezclar dos encargos distintos. Un [sitio web](/desarrollo-web-pymes) no es un sistema de gestión; [cuánto cuesta una página web](/blog/cuanto-cuesta-una-pagina-web-en-argentina-2026) es otra pregunta. Si el problema es pasar datos de un lado a otro, puede alcanzar una [automatización e integración](/automatizacion-e-integracion). Si lo que falta es ver ventas, stock y cobranzas, un [tablero](/datos-y-tableros) puede bastar. Un [agente de IA](/agentes-de-ia) atiende un canal o un proceso; no reemplaza, por sí solo, al sistema donde está la operación.
+
+## Los cuatro riesgos que no se ven en la demo
+
+La demo funciona. El problema aparece después: un viernes a fin de mes, un cambio de regla, un dato que no debería haber salido de la empresa, o la persona que lo armó de vacaciones.
+
+| Riesgo | Cómo se ve en la práctica (ejemplos, no métricas) | Qué pedir o qué decidir |
+| --- | --- | --- |
+| **Mantenimiento** | La demo funciona. A los dos meses cambia una regla de ARCA, un proveedor, una lista de precios, o aparece un error el día de facturar, y no hay quién lo arregle | ¿Quién lo corrige un viernes a la tarde? ¿Hay un abono, un responsable interno, documentación y un entorno en el que se pueda probar sin tocar lo que está en uso? |
+| **Seguridad** | El sistema «anda», pero nadie revisó el código: permisos abiertos, contraseñas mal guardadas, consultas a la base que exponen de más | Si hay datos reales, alguien técnico tiene que revisar. Duotach, en su propia [guía del 20/2/2026](https://duotach.com/blog/vibe-coding-argentina), dice que el código generado por IA puede tener vulnerabilidades si nadie lo audita, sobre todo en salud, finanzas o datos personales. Es un punto en el que coincidimos, no una cita para promocionarlos |
+| **Datos** | Para «entrenar» o armar el sistema se suben facturas, padrones, historias clínicas o sueldos a una cuenta personal de Claude o de ChatGPT | En planes para consumidores (Free, Pro, Max, y Claude Code usado con esas cuentas), Anthropic documenta un [ajuste de privacidad](https://privacy.claude.com/en/articles/12109829-how-do-i-change-my-model-improvement-privacy-settings) para permitir o no que chats y sesiones de código se usen para mejorar los modelos. En productos comerciales (Team, Enterprise, API), [por defecto no usa entradas ni salidas para entrenar](https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training), salvo feedback o un permiso explícito (consulta del 27/11/2026). Eso no reemplaza a la [Ley 25.326](https://www.argentina.gob.ar/normativa/nacional/norma-64790/actualizacion) ni es un dictamen de cumplimiento. Una regla práctica, sin asesoramiento legal: no cargues datos de clientes, pacientes o empleados en una cuenta personal para construir el sistema. Lo desarrollamos en [cómo pasar de la IA en las sombras a un agente oficial](/blog/ia-en-las-sombras-empleados-chatgpt-agente-oficial-pyme) |
+| **Una sola persona** | Lo armó el dueño, un hijo o un colaborador entusiasta. Nadie más tiene el acceso, el repositorio ni la explicación de cómo funciona | Es el mismo riesgo del [sistema viejo que entiende una sola persona](/blog/documentar-con-ia-sistema-viejo-pyme), solo que recién estrenado. Si esa persona se va, se enferma o deja de responder, la pyme queda rehén. Mínimo: documentación, accesos de un segundo responsable, y el código en un repositorio de la empresa, no en la notebook de alguien |
+
+Bilinkis marca, en esa misma charla, lo que llama *sedentarismo cognitivo*: delegar tanto que se pierde el juicio crítico. Aunque el sistema lo haya armado una IA, alguien de la pyme tiene que entender **qué decide** (un precio, un stock, un turno, un recálculo). El otro riesgo que nombra es la «trampa del cavernícola»: usar la herramienta para ir más rápido al mismo lugar de siempre.
+
+Un sistema de gestión suele guardar datos personales y, en salud, datos sensibles. La [Ley 25.326](https://www.argentina.gob.ar/normativa/nacional/norma-64790/actualizacion) establece deberes de seguridad y confidencialidad. Este post remite a la norma: no resuelve el cumplimiento, no dice dónde tiene que estar el servidor ni qué plan de Claude «alcanza» para cumplirla.
+
+## Si igual querés probar, empezá por acá
+
+Un camino posible, como orientación, no como receta universal:
+
+1. Elegí un proceso **interno y acotado** (un tablero para vos, un cargador de una planilla, una cola de pedidos que hoy está en un Excel). No empieces por la facturación a clientes, por sueldos ni por historias clínicas.
+2. Definí qué tiene que hacer, y qué no, en una página: entradas, salidas, quién lo usa, qué pasa si falla.
+3. Usá la herramienta en una cuenta de la empresa, con el ajuste de privacidad revisado, y **sin pegar padrones reales** hasta que alguien técnico mire el diseño.
+4. Guardá el código en un repositorio de la empresa (el lugar donde queda versionado, no en una carpeta suelta de una notebook), con respaldo, y que al menos otra persona sepa entrar.
+5. Probá con datos de ejemplo. Una persona del equipo usa el prototipo una semana y anota lo que falla.
+6. Recién ahí decidí: ¿alcanza y se puede mantener? ¿Conviene comprar algo que ya existe? ¿O encargo la versión seria, usando este prototipo como especificación?
+
+Señales de que ya no es un prototipo: lo usa más de una persona todos los días; guarda datos de terceros; sale un comprobante, un pago o una decisión médica o comercial; o nadie más que quien lo armó sabe corregirlo. Cuando aparece alguna, conviene comprar o encargar, no seguir apilando funciones sobre un armado que solo entiende una persona.
+
+## Checklist: qué preguntarte (o qué preguntarle a quien te lo arme)
+
+- [ ] ¿Esto ya lo resuelve un sistema que existe, aunque no sea perfecto?
+- [ ] ¿Cuál es la consecuencia si se cae un viernes a fin de mes?
+- [ ] ¿Quién lo mantiene dentro de seis meses, con nombre y apellido?
+- [ ] ¿Dónde está el código, quién tiene acceso y dónde está el respaldo?
+- [ ] ¿Qué datos de clientes, pacientes o empleados entran, y en qué cuenta o en qué plan de la herramienta se trabaja?
+- [ ] ¿Alguien técnico va a revisar seguridad y permisos, o solo vimos que «anda»?
+- [ ] ¿Qué queda documentado para que otra persona lo pueda retomar? En [cómo documentar con IA el software de tu pyme](/blog/documentar-con-ia-sistema-viejo-pyme) hay una guía para ese paso.
+- [ ] Si lo vamos a encargar, ¿qué se entrega, cómo se prueba y qué cubre el mantenimiento? Para elegir proveedor, [¿a quién contratar para automatizar tu pyme?](/blog/a-quien-contratar-para-automatizar-tu-pyme-argentina). El [desarrollo de aplicaciones web a medida](/software-a-medida) (sistemas de gestión, portales y apps internas) entra en esa conversación.
+
+Nimbo puede ayudarte a decidir el camino y, si corresponde, a encargar un [software a medida](/software-a-medida) con entrega, documentación y un abono de hosting, soporte y mejoras, o a [automatizar](/automatizaciones) un proceso sobre lo que ya usás. No decimos que ya esté integrado un sistema puntual, ni publicamos precios ni plazos. En [casos](/casos) hay ejemplos de proyectos, sin inventar resultados acá.
+
+Si querés ver si te conviene comprar, prototipar o encargarlo, el [diagnóstico](/diagnostico) es de 20 minutos y no tiene cargo.
+
+## En resumen
+
+Podés prototipar un sistema interno con un asistente de programación de IA. Eso no significa que convenga dejarlo como el sistema de la empresa. Hay tres caminos —comprar lo que ya existe, armarlo adentro con IA o encargarlo a medida— y en los tres hay que preguntar quién lo mantiene, quién lo audita, qué datos entran y qué pasa si se va la persona que lo armó. El caso de Charles Centro Oftalmológico, según Forbes Argentina (2/11/2026), muestra que se puede en una institución de alrededor de 300 personas y cuatro sedes en CABA; no dice con qué herramienta, ni cuánto salió, ni quién lo mantiene. La frase de Bilinkis de «transformarse en una semana» es suya, en el contexto de adoptar agentes, no una promesa de un sistema de producción en siete días.
+
+Información verificada el 27 de noviembre de 2026.
+
+Si querés mirar cuál de esos tres caminos encaja con tu operación, **[agendá un diagnóstico de 20 minutos, sin cargo](/diagnostico)**.
+
+## Preguntas frecuentes
+
+### ¿Puedo hacer mi propio sistema de gestión con IA?
+
+Sí podés prototipar un sistema interno describiéndole a un asistente de programación, como Claude Code, lo que necesitás. Eso se conoce como vibe coding. Conviene como prueba o como herramienta chica, no automáticamente como el sistema del que depende la facturación, el stock o los datos de tus clientes. Andrej Karpathy, que acuñó el término en febrero de 2025, lo describió como razonable para proyectos de fin de semana que se pueden tirar, y advirtió que el código puede crecer más allá de lo que uno comprende.
+
+### ¿Qué es el vibe coding y qué tiene que ver con Claude Code?
+
+Vibe coding es armar software hablándole a un modelo y aceptando el código que sale. Claude Code es el agente de programación de Anthropic (en la terminal, en la app de escritorio o en un entorno de desarrollo). Hay otras herramientas. El vibe coding explica *cómo* se escribe el código; no responde, por sí solo, si ese código puede ser el sistema de la empresa.
+
+### ¿Conviene desarrollar un sistema propio o comprar uno?
+
+Depende de qué tan estándar sea tu proceso y de quién lo va a mantener. Si un sistema de estantería o un SaaS ya cubre el trabajo, suele convenir comprarlo. Si tu forma de trabajar no entra en lo que existe y el sistema se va a usar todos los días, con datos importantes, suele convenir encargarlo a medida, con documentación y mantenimiento; hoy ese camino también se acelera con IA. Armarlo adentro con un asistente de IA tiene sentido para un prototipo o una herramienta acotada, siempre que alguien pueda probarlo, resguardarlo y retomarlo. La IA no elimina la pregunta de quién lo mantiene.
+
+### ¿El caso de Charles Centro Oftalmológico demuestra que cualquier pyme puede armar su sistema con IA?
+
+Demuestra que se puede, en una institución concreta, y no mucho más. Según Forbes Argentina (2 de noviembre de 2026), Charles, fundada en 1998, con alrededor de 300 personas y cuatro sedes en la Ciudad de Buenos Aires, desarrolló su software interno de gestión con asistentes de programación de IA. La nota no dice qué herramienta usaron, ni cuánto tardaron, ni quién lo mantiene. Ellos mismos fijaron un límite: la IA propone y arma borradores; no diagnostica, no indica tratamientos, no elige lentes y no firma nada.
+
+### ¿Cuáles son los riesgos de armar el sistema con IA?
+
+El mantenimiento (quién lo corrige cuando se rompe o cambia una regla), la seguridad del código, los datos de clientes, pacientes o empleados, y que lo entienda una sola persona. El abono de la herramienta no cubre eso.
+
+### ¿Puedo cargar facturas, padrones o sueldos en una cuenta personal para armar el sistema?
+
+No es una buena idea. En una cuenta personal de Claude o de ChatGPT el ajuste de privacidad es distinto al de un plan comercial, y eso no reemplaza a la Ley 25.326 ni es un dictamen de cumplimiento. Una regla práctica: usá una cuenta de la empresa y no pegues padrones reales hasta que alguien técnico mire el diseño.
+
+### ¿Por dónde empiezo si igual quiero probar?
+
+Por un proceso interno y acotado, que no sea la facturación, los sueldos ni una historia clínica, con datos de ejemplo, el código en un repositorio de la empresa y una segunda persona que sepa acceder. Recién después decidí si alcanza, si conviene comprar o si encargás la versión seria usando el prototipo como especificación.
+
+### ¿Encargar un software a medida también aprovecha la IA?
+
+Sí. Quien lo construye puede usar las mismas herramientas. En la nota de Forbes, el CEO de Pont Solutions afirma que pasaron a entregar un sistema a medida en 90 días, «por menos de una quinta parte de lo que costaba antes». Es su declaración, no un plazo ni un precio de Nimbo. «Hacérmelo yo» es una de varias formas de usar esa aceleración.
+`,
+  },
+
+  {
+    slug: 'agente-ia-pymes-exportadoras-consultas-cotizaciones',
+    title: 'Agente de IA para pymes exportadoras: consultas en inglés, cotizaciones en USD e Incoterms',
+    description:
+      'Cómo un agente de IA atiende consultas de importadores en inglés o portugués y arma el borrador de la cotización en USD con Incoterms, con tu visto bueno.',
+    date: '2026-12-14',
+    category: 'Automatización & IA',
+    readTime: '16 min',
+    content: `
+## Respuesta corta
+
+Sí: un agente de IA puede leer la consulta de un importador —casi siempre un mail, en inglés o en portugués—, dejar un borrador en su idioma y armar una cotización en USD a partir de tu lista de precios, con el Incoterm® 2020 que tu empresa tenga definido. Una persona revisa precio, plazo e Incoterm antes de enviar. El agente no presenta declaraciones en la Agencia de Recaudación y Control Aduanero (ARCA) ni trámites en la Ventanilla Única de Comercio Exterior (VUCE), no emite la Factura E y no decide si un envío es una muestra ante la Aduana.
+
+**Puntos clave**
+
+- Un agente de IA para una pyme exportadora puede leer la consulta de un importador, dejar un borrador en inglés o portugués y armar una cotización en USD a partir de la lista de precios, con el Incoterm® 2020 que la empresa tenga definido. Una persona revisa precio, plazo e Incoterm antes de enviar.
+- Si falta el flete, el seguro o hay una excepción, el agente lo marca para que lo veas vos. No inventa un costo que no esté en una tabla tuya.
+- Antes de mandar la oferta, una persona aprueba el precio final, el Incoterm, las cantidades y el plazo, y cualquier costo que no esté en tu lista. También si esa consulta es una venta, una muestra o algo que no se puede exportar.
+- Usar ChatGPT para traducir un mail, sumarse a una capacitación como la IAceleradora o consultar ICC One Click ayuda a orientarse. Implementar el circuito es conectarlo a tu lista, a tu correo y a una regla clara de qué se aprueba antes de comprometer un precio o un envío.
+- El agente no presenta declaraciones en ARCA ni trámites en la VUCE, no emite la Factura E y no decide si un envío es una muestra ante la Aduana. Ordena un checklist y sigue el estado de la muestra o del pedido con los datos que ya están cargados.
+- Los Incoterms® 2020 son once reglas de la Cámara de Comercio Internacional (ICC). FAS, FOB, CFR y CIF son solo para transporte marítimo o por vías navegables; el agente no elige el término solo.
+- Exporta Simple es un régimen aduanero simplificado, no un reemplazo del circuito comercial. El agente atiende la conversación *antes* y *alrededor* de ese trámite; no lo sustituye.
+
+¿Querés ver cómo encajaría este circuito en tu lista de precios y en tu correo? Lo vemos en un **[diagnóstico de 20 minutos, sin cargo](/diagnostico)**.
+
+## De la capacitación al mail que te llegó anoche
+
+Del 23 al 27 de noviembre de 2026, ConnectAmericas —la plataforma del Banco Interamericano de Desarrollo (BID)— hizo el ciclo virtual y gratuito «La IAceleradora 2026: en la era agéntica». Lo cubrió [ExportaPyMEs el 20/11/2026](https://www.exportapymes.com/capacitacion/como-usar-agentes-de-inteligencia-artificial-para-abrir-mercados-externos-y-automatizar-ventas-en-tu-pyme.html) (Fernando Paz) y lo confirma la [página oficial](https://connectamericas.com/es/iaceleradora): las sesiones eran a las 12:00 (hora de Argentina) y el miércoles 25 se lanzó CA Skills, para armar planes de exportación. Es una capacitación de una semana, no un producto que te responda el mail ni te emita la cotización.
+
+El problema de una pyme que ya tiene —o acaba de conseguir— un comprador en el exterior es más concreto. El mail llega a las 22 h, en inglés o en portugués. Hay que responder con un precio en dólares y un Incoterm® 2020 que no se eligió al azar. Después sale una muestra y durante semanas nadie sabe si llegó. Cuando el pedido se confirma, falta armar la carpeta.
+
+## Usar un chat para traducir no es implementar un agente de exportación
+
+Pegarle el hilo a ChatGPT ayuda a redactar un párrafo. El modelo no tiene tu lista de precios ni sabe qué puede prometer tu empresa, salvo que se lo pases cada vez: y ahí aparece el riesgo de la [IA en las sombras](/blog/ia-en-las-sombras-empleados-chatgpt-agente-oficial-pyme). Un [chatbot de catálogo](/blog/agentes-de-ia-vs-chatbots) tampoco es este circuito: no arma el borrador de cotización con tus reglas ni espera tu visto bueno.
+
+Tampoco lo resuelven, por sí solas, las piezas que ya circulan. [ICC One Click](https://iccwbo.org/es/business-solutions/services-for-small-business-and-entrepreneurship/grow-your-business-beyond-borders-with-icc-one-click/), de la ICC, ofrece un plan de acción, un asistente de IA que orienta hacia fuentes (cámaras, bancos, organismos) y un panel de recursos. Según [Revista Mercado (4/10/2026)](https://mercado.com.ar/tecnologia/icc-one-click-incorpora-un-asistente-de-ia-para-pymes-argentinas-exportadoras) e [Infonegocios (23/10/2026)](https://infonegocios.info/enfoque/una-ia-para-que-las-pymes-argentinas-exporten-que-hace-icc-one-click-y-como-se-accede-l), el acceso en Argentina se anunció como gratuito a partir del 2 de octubre de 2026, en [oneclick-go.iccwbo.org/ar/](https://oneclick-go.iccwbo.org/ar/). Sirve para orientarte; no está descripto como un agente conectado a *tu* lista. CA Skills, anunciada en la IAceleradora el 25/11, apunta a planes de exportación, no a atender tu casilla del día a día.
+
+Implementar el circuito es conectarlo a tu lista, a tu correo y a una regla clara de qué se aprueba antes de comprometer un precio o un envío.
+
+## El circuito: de la consulta a la cotización, la muestra y la carpeta
+
+El canal más habitual de un comprador del exterior es el mail. Si alguna consulta te llega por WhatsApp, el encuadre de ese canal está en [agente de IA de Meta o uno conectado a tu sistema](/blog/agente-de-ia-de-meta-whatsapp-vs-agente-integrado); acá el foco es la consulta, la cotización y el seguimiento. «Automático» es armar el borrador, no enviar la oferta ni presentar un trámite.
+
+:::flow
+{ "title": "De la consulta del importador a la carpeta, con una persona en el medio", "steps": [
+  { "title": "1. Entra la consulta", "text": "El agente lee el mail, detecta el idioma y el tipo de pedido: precio, ficha, muestra, reclamo u orden en firme." },
+  { "title": "2. Borrador de respuesta", "text": "Arma una respuesta en el idioma del comprador y pide lo que falte. Un saludo puede salir solo; el precio, no." },
+  { "title": "3. Borrador de cotización", "text": "Cruza tu lista y las reglas que configuraste, y deja un mail o un PDF listo para revisar. Si falta un dato, lo marca." },
+  { "title": "4. Aprobación", "text": "Una persona revisa precio, stock, Incoterm, plazo y excepciones, y autoriza el envío. Queda registro." },
+  { "title": "5. Seguimiento", "text": "Si hay muestra o pedido, registra destinatario, guía, fecha y próximo contacto, y avisa si no hay novedad." },
+  { "title": "6. Checklist documental", "text": "Arma la lista de lo que suele hacer falta y marca qué está y qué falta. No presenta ni emite comprobantes." }
+] }
+:::
+
+| Paso | Qué pasa | Qué no pasa |
+| --- | --- | --- |
+| 1. Entra la consulta | El agente lee el mail (o el mensaje) del importador, detecta el idioma y el tipo de pedido: precio, ficha técnica, muestra, reclamo u orden en firme | No «adivina» un comprador que no escribió. No promete un producto que no está en tu lista o en tu catálogo |
+| 2. Borrador de respuesta | Arma una respuesta en inglés o portugués (o en el idioma del mail), con el tono de la empresa, y pide lo que falte (cantidad, destino, Incoterm preferido, plazo) | No la envía sola si hay un compromiso comercial. Un acuse de recibo puede automatizarse; el precio, no |
+| 3. Borrador de cotización | Cruza la lista de precios y las reglas que configuraste (cantidad mínima, plazo, moneda USD, Incoterm por defecto, validez de la oferta) y deja un PDF o un mail listo para revisar | No inventa un flete, un seguro ni un derecho en destino. Si ese dato no está en una tabla tuya, lo deja marcado |
+| 4. Aprobación | Una persona revisa precio, stock, Incoterm, plazo y excepciones, y autoriza el envío. Queda registro en el sistema o en la planilla | El agente no «cierra la venta» ni modifica la lista de precios por su cuenta |
+| 5. Seguimiento de muestra o pedido | Si se aprueba una muestra o un pedido, registra destinatario, guía, fecha y próximo contacto; avisa si no hay novedad a los X días (**X es un ejemplo para calibrar**, no una regla) | No clasifica el envío como muestra ante la Aduana ni elige el régimen. No miente sobre una guía que no tiene |
+| 6. Checklist documental | Arma la lista de lo que suele hacer falta (factura comercial, packing list, Factura E si corresponde, certificado de origen si el destino lo pide, lo que exija la VUCE para *ese* producto) y marca qué está y qué falta | No presenta la destinación, no emite el comprobante en ARCA y no «habla» con la Aduana |
+
+Un ejemplo, solo para calibrar, no como estándar: un aviso a los 7 días de enviada la muestra y otro a los 15. Los plazos los define tu equipo.
+
+### 1. Entra la consulta
+
+La fuente es tu correo, no un lead inventado. El agente clasifica lo que llegó. Si el producto no está en tu lista, lo marca y no lo promete.
+
+### 2. Borrador de respuesta
+
+El texto sale en el idioma del mail, con el tono de tu empresa, y pide lo que falte para cotizar. Un «recibimos tu consulta» puede automatizarse. El mail que trae un precio, un plazo o un compromiso de envío queda en borrador.
+
+### 3. Borrador de cotización
+
+Entra tu lista en USD (o una regla de conversión que una persona controle), la cantidad mínima, el plazo, el Incoterm por defecto y la validez de la oferta. Si el flete, el seguro o un gasto en destino no están en una tabla tuya, no los inventa: los deja señalados.
+
+### 4. Aprobación
+
+Una persona mira el precio, el stock, el Incoterm, el plazo y las excepciones, y autoriza el envío. Queda registro de quién aprobó. El agente no cierra la venta ni cambia la lista por su cuenta.
+
+### 5. Seguimiento de muestra o pedido
+
+Con los datos que *ya* están cargados —destinatario, guía, fecha—, el agente recuerda el próximo contacto y avisa si no hay novedad. No decide si ese envío es una «muestra» ante la Aduana: eso lo define la normativa y lo ve tu despachante o el operador.
+
+### 6. Checklist documental
+
+El agente ordena qué suele hacer falta, qué falta todavía y en qué portal se tramita. No presenta la destinación, no emite la Factura E y no elige el régimen por vos.
+
+## Cotización en USD e Incoterms® 2020: lo que el agente puede prellenar y lo que no puede elegir solo
+
+Los Incoterms® 2020 son **once reglas** de la [Cámara de Comercio Internacional](https://iccwbo.org/business-solutions/incoterms-rules/incoterms-2020/) (consulta del 27/11/2026). En un contrato de compraventa definen el lugar de entrega, el traspaso del riesgo, quién contrata el transporte, en algunos casos el seguro, y quién se ocupa de los trámites de exportación e importación. La edición vigente es la de 2020.
+
+Se escriben con el **lugar acordado** y el año. Un ejemplo, no una recomendación: «FCA Buenos Aires, Incoterms® 2020». El agente **no elige el término solo**. Trabaja con el que tu empresa definió para ese producto, ese destino o esa negociación, y lo deja explícito en el borrador. Si el comprador pide otro —por ejemplo, DDP—, lo marca para revisión: DDP implica que el vendedor se hace cargo de la importación en destino, y no es un compromiso para tomar a la ligera.
+
+| Grupo | Reglas | Para tener presente |
+| --- | --- | --- |
+| Cualquier modo de transporte (incluye multimodal y contenedor) | EXW, FCA, CPT, CIP, DAP, DPU, DDP | FCA es de uso frecuente cuando la mercadería va en contenedor o combina camión y buque. CIP exige, en la edición 2020, una cobertura de seguro más amplia que CIF (la ICC lo explica en su página de cambios clave) |
+| Solo transporte marítimo o por vías navegables interiores | FAS, FOB, CFR, CIF | No usarlas como «precio genérico de exportación» si el tramo no es puerto a puerto. CIF, en 2020, mantiene por defecto una cobertura de seguro más limitada que CIP |
+
+En la misma página, la ICC aclara cambios de 2020 que conviven con este post: los costos de cada regla están reunidos en los artículos A9/B9; DAT pasó a llamarse **DPU**; y FCA contempla, si las partes lo acuerdan, un conocimiento de embarque con anotación «on board». Un [artículo de un formador certificado de la ICC Academy (19/11/2024)](https://academy.iccwbo.org/incoterms/article/incoterms-2020-fca-or-fob/) compara FCA y FOB, recuerda que FOB es solo marítimo y que FCA suele encajar mejor con contenedores y tramos multimodales. El propio artículo dice que la opinión del autor no es necesariamente la política oficial de la ICC.
+
+El portal de la [VUCE](https://www.argentina.gob.ar/vuce/institucional) incluye una sección informativa sobre Incoterms (hito 2024). Sirve como recordatorio local; la fuente de las reglas sigue siendo la ICC.
+
+## Qué cubren hoy las herramientas que ya existen
+
+El tema ya circula: hay capacitación, orientación, software de comercio exterior y notas con prompts. El hueco que cubre este post es más chico: el circuito operativo de una pyme argentina, conectado a su lista y a su correo, con un corte claro de qué aprueba una persona.
+
+| Herramienta | Qué cubre, según lo publicado | Qué no es |
+| --- | --- | --- |
+| ChatGPT u otro chat genérico | Redactar y traducir un mail, explicar un término, armar un borrador si le pegás los datos | No tiene tu lista de precios ni tu stock, salvo que se los pases cada vez |
+| Un CRM (HubSpot, Pipedrive, Kommo, Bitrix24 u otro) | Guardar el contacto, el historial y, en muchos casos, un presupuesto en PDF | No se encontró, en la consulta del 27/11/2026, que resuelvan por sí solos Incoterms® 2020, Factura E, VUCE o el régimen de una muestra |
+| ICC One Click | Plan de acción, asistente de IA que orienta y deriva a fuentes, y un panel de recursos. Acceso anunciado como gratuito en Argentina, octubre de 2026 | No es un agente conectado a *tu* lista ni un gestor de muestras y cotizaciones |
+| IAceleradora 2026 / CA Skills | Capacitación (23–27/11/2026) y, según la agenda oficial y ExportaPyMEs, una herramienta para planes de exportación | No atiende tu casilla ni emite tu oferta |
+| FX Informática (SICE Plus + Avyra) | Plataforma de comex, con conexión a Malvina y MOA (ARCA). Avyra consulta y sugiere en lenguaje natural; la CEO, Victoria Bertone, dijo que «responde, interpreta, sugiere, pero que todavía no hace» ([ITware Latam, 3/11/2026](https://itwarelatam.com/2026/11/03/fx-informatica-ia-comercio-exterior-sice-plus/)) | Pensado para operaciones de gran escala, no como la primera capa comercial de una pyme |
+| TradeSun (tradesun.ai) | Extracción de datos en documentos de comercio internacional, con foco en trade finance | No es un agente de ventas para una pyme exportadora argentina |
+| Exporta Simple (operador logístico) y VUCE | Trámite y ventanilla oficiales, no «agentes de IA» | No responden al importador ni arman tu oferta comercial |
+
+Esta capa **se apoya encima** de lo que ya existe. No reemplaza a ICC One Click, ni al despachante, ni al CRM, ni a Exporta Simple.
+
+## Documentación y portales oficiales: ARCA, Exporta Simple, VUCE, Factura E y muestras
+
+**Este texto no es asesoramiento legal, aduanero ni impositivo.** Describe un circuito comercial y apunta a las normas y a los portales oficiales (consulta del 27/11/2026). Ante una duda de régimen, posición arancelaria, Incoterm o factura, lo ves con tu despachante, el estudio o ARCA. Las normas pueden cambiar: hay que mirar el texto oficial.
+
+| Tema | Qué se puede afirmar (consulta del 27/11/2026) | Fuente oficial |
+| --- | --- | --- |
+| VUCE | La Ventanilla Única de Comercio Exterior centraliza de forma digital información y documentación para trámites de importación, exportación y tránsito. El régimen se estableció por el Decreto 1079/2016. El portal (2024) permite ingresar con CUIT y Clave Fiscal, consultar trámites y permisos, y tiene buscador de trámites, identificador de posiciones y una sección informativa de Incoterms | [Acerca de VUCE](https://www.argentina.gob.ar/vuce/institucional) |
+| Exporta Simple | Régimen de exportación simplificada (RG conjunta 4.458/2019 y modificatorias). La [RG conjunta 5846/2026](https://www.argentina.gob.ar/normativa/nacional/norma-425784/texto) (sanción 13/5/2026, Boletín Oficial del 14/5/2026; vigencia a los 20 días hábiles de la publicación) actualizó requisitos y topes | Texto en el Boletín Oficial; ficha de ARCA: [Exporta Simple](https://www.afip.gob.ar/exportaSimple/) |
+| Quién puede usarlo (5846) | CUIT, Clave Fiscal nivel 3 o superior, y alta en IVA, Ganancias o Monotributo. El usuario es responsable de emitir la factura | Art. 3° sustituido por la RG conjunta 5846/2026 |
+| Topes (5846) | Si, al oficializar, los bienes tienen en el régimen general una alícuota de derechos de exportación **superior al 0%**, rigen USD 15.000 FOB por operación y USD 600.000 FOB anuales por sujeto. Esos topes, en el texto, quedan atados a ese supuesto. Los bienes no deben estar alcanzados por prohibición, suspensión o cupo, ni por un tratamiento operativo específico de control aduanero | Mismo artículo 3° |
+| Estímulos | Las operaciones del régimen pueden acceder a los estímulos a la exportación que les correspondan | Art. 5° sustituido por la 5846/2026 |
+| Documento de Exportación Simplificada (DES) | El DES identifica la operación a partir de lo cargado en el portal, se comparte con ARCA y se vincula a la factura de exportación y a la declaración aduanera. Incluye el packing list, requisito documental para la declaración | [Procedimiento — DES](https://www.afip.gob.ar/exportaSimple/procedimiento/documento-de-exportacion-simplificada.asp) |
+| Factura de exportación (clase «E») | El régimen de factura electrónica de exportación está en la RG 2.758 y modificatorias (y alcanza, entre otros, a usuarios de Exporta Simple). La letra «E» es el comprobante de estas operaciones, no una Factura A «sin IVA» | RG 2.758 y modificatorias |
+| Muestras y envíos sin compraventa | Desde el 24/2/2026, la [RG 5827/2026](https://www.argentina.gob.ar/normativa/nacional/norma-423326/texto) (modifica la 2.758) dispone que **no es obligatoria** la emisión del comprobante clase «E» en ciertos envíos: régimen de muestras de los arts. 560 a 565 del Código Aduanero (código «MUESTRAEXPO»), cuando sea a título gratuito; compensación de mercadería con deficiencias (arts. 573 a 577); fines promocionales (Res. 772/92 ANA); y a título gratuito (con la excepción de la RG 5.815). Si se opta por emitir el comprobante, se puede consignar importe **cero** | Texto oficial de la RG 5827/2026, art. 1°. Vigencia: el día de su publicación en el Boletín Oficial (24/2/2026) |
+| Envíos postales comerciales | El Decreto 604/2026, anunciado el 17/7/2026, aprobó un régimen que, según el [comunicado oficial](https://www.argentina.gob.ar/noticias/el-gobierno-simplifica-las-exportaciones-por-correo-y-elimina-limites-de-valor-para), elimina los límites de valor para exportaciones comerciales por vía postal. ARCA debía dictar las normas operativas. No afirmamos el procedimiento vigente el 27/11 | Comunicado oficial, 17/7/2026 |
+
+Exporta Simple es una vía; el régimen general, con despachante, es otra. El agente ayuda a ordenar *qué vía está usando ya la empresa*, no a elegirla por su cuenta. Este post no define qué es una muestra ni bajo qué valor «pasa»: eso lo ve el despachante o el operador.
+
+## Qué entra solo y qué revisa una persona
+
+El corte entre lo que el agente puede dejar listo y lo que una persona tiene que firmar es el mismo de [qué puede hacer solo un agente de IA y qué tiene que aprobar una persona](/blog/que-puede-hacer-solo-un-agente-de-ia-y-que-aprueba-una-persona). Acá, aplicado a la exportación:
+
+| Puede entrar solo (o casi) | Queda en borrador, lo aprueba una persona | No lo hace el agente |
+| --- | --- | --- |
+| Registrar la consulta, clasificarla, traducir y dejar un acuse de recibo | El mail con precio, plazo o compromiso de envío | Firmar un contrato, aceptar un Incoterm distinto al acordado o cerrar una venta |
+| Armar el borrador de cotización con la lista y las reglas cargadas; marcar huecos (flete, seguro, destino) | Enviar la cotización; cambiar un precio o un descuento | Inventar un flete, un arancel en destino o una posición arancelaria «definitiva» |
+| Recordar el seguimiento de una muestra o un pedido (fechas y guía que *ya* están cargadas) | Decidir si ese envío va como muestra, como Exporta Simple o por el régimen general | Presentar declaraciones en ARCA o trámites en la VUCE |
+| Armar el checklist documental y avisar qué falta | Emitir la Factura E o autorizar el DES | Hablar en nombre de la empresa ante la Aduana, o ante el comprador, sobre un régimen que no está definido |
+
+## Cómo arrancar con un producto y un mercado
+
+No hace falta automatizar toda la exportación. Alcanza con probar el circuito en **un producto y un mercado**. En [cómo implementar un agente de IA](/blog/agentes-de-ia-para-pymes-como-implementarlos) está el encuadre general; acá, lo concreto para esta operación:
+
+1. Una lista de precios en USD (o una regla clara de conversión que una persona controle), con cantidad mínima y plazo de entrega.
+2. Dos o tres Incoterms® 2020 de uso real en la empresa, escritos con el lugar (no un FOB genérico si la carga va en contenedor).
+3. Un modelo de oferta (qué campos no pueden faltar: producto, cantidad, precio unitario, Incoterm y lugar, validez, plazo, condiciones de pago).
+4. La casilla o el canal donde llegan las consultas, y quién aprueba antes de enviar.
+5. Un registro simple de muestras y pedidos (destinatario, fecha, guía, próximo contacto).
+6. Claridad sobre la vía aduanera que ya usan (régimen general con despachante, Exporta Simple u otra) y un checklist de documentos, sin que el agente lo invente.
+7. Una regla de qué datos no se pegan en un chat genérico (listas, márgenes, datos del comprador).
+
+Nimbo arma [agentes de IA](/agentes-de-ia) e [integraciones](/automatizacion-e-integracion) sobre lo que la pyme ya usa, y [automatizaciones](/automatizaciones) de este tipo de procesos. El trabajo arranca por el circuito y por lo que una persona tiene que aprobar, no por «poner un bot». No decimos que ya esté conectado un correo, un sistema de gestión, un courier, ARCA ni la VUCE. Para ver si este circuito entra en tu operación, el [diagnóstico](/diagnostico) es de 20 minutos y no tiene cargo.
+
+## En resumen
+
+Un agente de IA puede leer la consulta de un importador, dejar un borrador en inglés o portugués y armar una cotización en USD a partir de tu lista, con el Incoterm® 2020 que tu empresa tenga definido. Una persona revisa precio, plazo e Incoterm antes de enviar. El agente no presenta declaraciones en ARCA ni trámites en la VUCE, no emite la Factura E y no decide si un envío es una muestra: ordena un checklist y sigue el estado con los datos que ya están cargados. Usar un chat, sumarse a una capacitación como la IAceleradora o consultar ICC One Click ayuda a orientarse; implementar el circuito es conectarlo a tu lista, a tu correo y a una regla clara de aprobación.
+
+Si querés ver cómo encajaría este circuito en tu lista de precios y en tu correo, **[agendá un diagnóstico de 20 minutos, sin cargo](/diagnostico)**.
+
+## Preguntas frecuentes
+
+### ¿Un agente de IA puede atender las consultas de un importador en inglés o portugués?
+
+Un agente de IA para una pyme exportadora puede leer la consulta de un importador, dejar un borrador en inglés o portugués y armar una cotización en USD a partir de la lista de precios, con el Incoterm® 2020 que la empresa tenga definido. Una persona revisa precio, plazo e Incoterm antes de enviar.
+
+### ¿Puede armar solo una cotización en USD con Incoterms a partir de mi lista de precios?
+
+Puede armar un **borrador** en USD a partir de tu lista, con el Incoterm® 2020 que tu empresa tenga definido para ese tipo de operación. Si falta el flete, el seguro o hay una excepción, lo marca para que lo veas vos. No la envía sola.
+
+### ¿Qué tiene que aprobar una persona antes de enviar la oferta?
+
+El precio final, el Incoterm, las cantidades y el plazo, y cualquier costo que no esté en una tabla tuya (flete, seguro, gastos en destino). También si esa consulta es realmente una venta, una muestra o algo que no se puede exportar.
+
+### ¿ChatGPT, un CRM o ICC One Click ya resuelven esto?
+
+Usar ChatGPT para traducir un mail, sumarse a una capacitación como la IAceleradora o consultar ICC One Click ayuda a orientarse. Un CRM guarda el contacto y puede armar un PDF. Implementar el circuito es conectarlo a tu lista, a tu correo y a una regla clara de qué se aprueba antes de comprometer un precio o un envío.
+
+### ¿El agente puede presentar la documentación en ARCA o en la VUCE?
+
+El agente no presenta declaraciones en ARCA ni trámites en la VUCE, no emite la Factura E y no decide si un envío es una muestra ante la Aduana. Ordena un checklist y sigue el estado de la muestra o del pedido con los datos que ya están cargados. La Factura E, el DES de Exporta Simple o una destinación ante ARCA las emite o presenta una persona, un operador logístico o el despachante, en los sistemas oficiales.
+
+### ¿Qué son los Incoterms® 2020 y por qué no conviene dejar que el agente elija uno solo?
+
+Once reglas de la ICC que reparten costos, riesgos y trámites entre vendedor y comprador. FOB, FAS, CFR y CIF son solo para transporte marítimo o por vías navegables; FCA, CPT, CIP, DAP, DPU, DDP y EXW sirven para cualquier modo. Un Incoterm mal elegido se copia a la oferta y a la factura. El agente trabaja con el que tu empresa definió y, si el comprador pide otro, lo marca para revisión.
+
+### ¿Cómo se sigue una muestra enviada al exterior?
+
+El agente registra a quién se envió, con qué guía, en qué régimen se tramitó y cuándo hay que preguntar si llegó o si sigue la negociación. Los plazos de aviso (por ejemplo, 7 y 15 días) son ejemplos para calibrar, no una regla. No decide por su cuenta si ese envío es una «muestra» ante la Aduana: eso lo define la normativa (Código Aduanero, arts. 560 a 565) y lo ve tu despachante o el operador.
+
+### ¿Exporta Simple reemplaza a un agente comercial?
+
+No. Exporta Simple es un **régimen aduanero simplificado** (RG conjunta 4.458 y su modificación 5846/2026) para tramitar envíos de menor complejidad a través de un operador logístico. El agente de este post atiende la conversación comercial *antes* y *alrededor* de ese trámite; no lo sustituye.
+`,
+  },
+
+  {
+    slug: 'usar-ia-no-es-implementarla-reclamos-mail-whatsapp',
+    title: 'Usar IA no es implementarla: un agente que clasifica, deriva y deja el borrador de los reclamos que te llegan por mail y WhatsApp',
+    description:
+      'Pedirle a ChatGPT que redacte un mail no es implementar IA. Un agente clasifica, resume, deriva y deja el borrador de cada reclamo; una persona lo aprueba.',
+    date: '2026-12-14',
+    category: 'Automatización & IA',
+    readTime: '16 min',
+    content: `
+## Respuesta corta
+
+No: pedirle a ChatGPT, a Gemini o a Copilot que te redacte el mail de un reclamo es usar la herramienta. Implementarla es un circuito que corre solo: el mensaje entra por mail o por WhatsApp, se clasifica por urgencia, se resume, se deriva al área, se cruza con tu sistema de gestión (pedido, factura o cuenta) y queda un borrador para que una persona lo revise y lo envíe. Todo queda registrado.
+
+**Puntos clave**
+
+- Usar la IA es pedirle, en el momento, que te arme un mail. Implementarla es un circuito que clasifica, resume, deriva, consulta el sistema y deja un borrador para aprobar.
+- El flujo es: entra el mensaje → se identifica al cliente y se cruza con el sistema → se clasifica por tipo y urgencia → se resume → se deriva al área → queda un borrador → una persona revisa y envía → queda registro.
+- El agente puede clasificar, resumir, sugerir el área y armar el borrador. Enviar la respuesta, ofrecer una devolución, reconocer una falla, cambiar una factura o tocar datos de otro cliente lo aprueba o lo hace una persona. Al principio, todo sale en amarillo: el agente propone y alguien confirma.
+- Zendesk, Freshdesk y HubSpot ya documentan, dentro de su herramienta, clasificación, derivación o borradores; Gmail y Outlook pueden resumir un hilo y redactar un mail para quien está frente a esa bandeja (consulta del 26/11/2026). Eso no une, por sí solo, el mail con el WhatsApp ni consulta el pedido en tu sistema, salvo que esa conexión ya esté armada.
+
+¿Querés ver si este circuito se puede armar sobre lo que ya usás? Lo vemos en un **[diagnóstico de 20 minutos, sin cargo](/diagnostico)**.
+
+## Usar IA no es implementarla
+
+El día empieza con la bandeja y el WhatsApp mezclados: un «¿dónde está mi pedido?», un reclamo por mail, una queja que en realidad es una consulta de factura. Una forma habitual de «usar IA» es pegar ese mensaje en ChatGPT, copiar la respuesta y mandarla. El mail sale. El caso sigue sin una cola, sin el dato del sistema y sin un registro de quién lo contestó.
+
+Eso no es lo mismo que implementarla. En una [nota de Punto Biz del 26 de noviembre de 2026](https://puntobiz.com.ar/negocios/lo-que-gana-una-empresa-cuando-la-ia-deja-de-ser-solo-un-chat-20261126600), Ignacio Pellizzón, de Tu Nueva Milla, lo planteó con la frase «Usar no es implementar»: el valor aparece cuando la IA ejecuta un trabajo, no cuando le pedís un texto como si fuera un buscador. El ejemplo de esa nota es casi el de este post: un tablero en el que las consultas llegan clasificadas por urgencia, con un resumen, una sugerencia de derivación al área y un borrador de respuesta en el correo, listo para revisar. El ejemplo sirve. Lo que acá bajamos es el circuito: cómo se conecta a tu sistema de gestión, qué se envía y qué no sale sin una persona.
+
+La misma nota trae otro ejemplo, el de detectar qué clientes dejaron de comprar: es otro circuito, de ventas, y no lo desarrollamos acá. Un CRM de WhatsApp, por su lado, ordena sobre todo la conversación comercial; este post es la cola de reclamos y consultas, que puede llegar también por mail.
+
+## El flujo de punta a punta
+
+«Conectado a tu sistema» no es magia: hace falta un permiso de lectura (el agente puede consultar el dato, no modificarlo). Si más adelante se carga el caso en el sistema, ese permiso de escritura tiene que estar acotado. Al 26 de noviembre de 2026 no afirmamos una ficha nativa entre un sistema de gestión como Tango, Xubio o Colppy y un helpdesk como Zendesk, Freshdesk o HubSpot: hay que verificarlo con el proveedor o con quien lo implemente.
+
+Un helpdesk, en criollo, es el software de tickets o de atención donde el equipo trabaja los casos. El mail y el WhatsApp tienen que caer en la misma cola: si siguen siendo dos mundos, el cliente que escribe por los dos canales aparece como dos reclamos distintos.
+
+| Paso | Qué pasa | Qué consulta o deja el agente | Qué no hace solo |
+| --- | --- | --- | --- |
+| 1. Entra el mensaje | Llega por mail, por WhatsApp o por los dos | Lo registra en una cola única, con fecha, canal y texto (o un adjunto: foto de un producto, PDF de una factura) | No lo deja solo en el teléfono de un vendedor |
+| 2. Identifica al cliente | Busca el número, el mail o el dato que el cliente ya dio (n.º de pedido, CUIT, razón social) | Cruza con el sistema de gestión: cliente, pedido, factura, estado de entrega o saldo, solo lo que el permiso permita leer | No inventa un pedido que no encontró; si no hay match, lo marca y lo deriva |
+| 3. Clasifica | Tipo (consulta, reclamo, garantía, facturación, otro) y urgencia (por ejemplo: plazo vencido, producto en mal estado, enojo evidente, consulta simple) | Etiqueta y prioridad, con un nivel de confianza. Si duda, la sube, no la baja | No cierra el caso ni le baja la prioridad a un reclamo grave para «dejarlo para después» |
+| 4. Resume | Arma un párrafo con lo que pide la persona, lo que ya se le contestó y el dato del sistema | El resumen viaja con el caso, para que quien lo tome no haga repetir al cliente | No oculta un mensaje anterior ni mezcla a dos clientes |
+| 5. Deriva | Sugiere el área (logística, facturación, ventas, taller / garantía, administración) | Asigna o deja la sugerencia en la cola de esa área | No deriva a un área que no existe en la empresa ni «resuelve» un tema de otra área contestando ella |
+| 6. Deja el borrador | Redacta una respuesta con el tono acordado, usando solo datos que encontró y políticas aprobadas | El borrador queda en el caso (mail, WhatsApp o la cola), sin enviarse | No promete fechas, devoluciones ni compensaciones que nadie aprobó |
+| 7. Una persona revisa | Lee el resumen, el dato del sistema y el borrador; corrige o escribe de nuevo | Envía, pide más información o escala | El agente no envía este paso, al menos al comienzo |
+| 8. Queda registro | Quién pidió, qué se clasificó, qué se consultó, quién aprobó, qué se envió y cuándo | Sirve para revisar errores y para un reclamo que vuelve | No se usa la conversación para entrenar un modelo de un tercero sin que la empresa lo sepa |
+
+:::flow
+{ "title": "Del mensaje al envío aprobado", "steps": [
+  { "title": "1. Entra el mensaje", "text": "Llega por mail, por WhatsApp o por los dos, y se registra en una sola cola." },
+  { "title": "2. Identifica al cliente", "text": "Cruza número, mail o n.º de pedido con el sistema. Si no hay match, lo marca y lo deriva." },
+  { "title": "3. Clasifica", "text": "Etiqueta tipo y urgencia. Si duda, sube la prioridad; no cierra el caso." },
+  { "title": "4. Resume", "text": "Deja un párrafo con lo que pide la persona, lo ya contestado y el dato del sistema." },
+  { "title": "5. Deriva", "text": "Sugiere el área (logística, facturación, ventas, garantía u otra) y deja el caso en esa cola." },
+  { "title": "6. Deja el borrador", "text": "Redacta con el tono acordado, sin enviarlo y sin prometer lo que nadie aprobó." },
+  { "title": "7. Una persona revisa", "text": "Corrige o escribe de nuevo, y recién ahí envía, pide más datos o escala." },
+  { "title": "8. Queda registro", "text": "Quién pidió, qué se consultó, quién aprobó y qué se envió. El caso no queda solo en un teléfono." }
+] }
+:::
+
+Un ejemplo ilustrativo, no un caso real: un cliente escribe por WhatsApp «el pedido 4521 no llegó» y, a la vez o después, manda un mail. El agente junta los dos mensajes en el mismo caso, busca el 4521 en el sistema, lo marca como urgente si el plazo de entrega ya pasó, lo deriva a logística y deja un borrador para que una persona lo revise. Si no encuentra ese pedido, no lo inventa: lo marca y lo pasa a alguien.
+
+El canal lo cubrimos en [cómo automatizar tu pyme con un chatbot de WhatsApp](/blog/automatizar-pyme-ia-chatbot-whatsapp); acá el proceso es la cola de reclamos y consultas, con el dato del sistema a la vista antes de responder.
+
+## Qué puede preparar el agente y qué no sale sin una persona
+
+Esta tabla es criterio editorial de Nimbo, no una norma. Se aplica a este flujo (clasificar, resumir, derivar, redactar, enviar).
+
+| Color | Qué hace el agente | Regla en este flujo | Ejemplos |
+| --- | --- | --- | --- |
+| Verde | Lo prepara solo y queda registrado | Frecuente, reversible, no compromete plata ni una posición de la empresa frente al cliente | Clasificar y etiquetar; resumir; sugerir el área; consultar el estado de un pedido o una factura con permiso de lectura; armar el borrador; avisar internamente que entró un caso urgente |
+| Amarillo | Lo deja listo y una persona confirma | Compromete una respuesta al cliente, un plazo o un dato sensible de *ese* cliente | Enviar la respuesta; mandar un acuse de «recibimos tu reclamo y te respondemos en X horas» (aunque el texto esté aprobado, al comienzo conviene confirmar); informar un saldo, una fecha de entrega o un número de seguimiento |
+| Rojo | No lo hace nunca solo | Irreversible, toca plata, admite una responsabilidad, o cruza datos de otra persona | Ofrecer una devolución, una nota de crédito o un descuento; reconocer una falla legal o de producto; cambiar o anular una factura; ver o reenviar datos de otro cliente; pedir DNI, claves o datos de una tarjeta por el mismo chat |
+
+Si se automatizan respuestas por WhatsApp, el cliente tiene que poder pedir hablar con una persona. El agente también deriva cuando no sabe o cuando el caso es amarillo o rojo.
+
+## Qué ya hacen el helpdesk y la bandeja
+
+Si ya tenés Zendesk, Freshdesk o HubSpot Service, el primer paso es prender y configurar lo que ya traen, con revisión humana. Si vivís en Gmail u Outlook y en el WhatsApp del teléfono, Gemini o Copilot ayudan a la persona que está frente a esa bandeja: no arman la cola del equipo ni consultan el sistema. La tabla resume lo que cada proveedor documenta, consultado el 26 de noviembre de 2026. No es un ranking ni una comparativa de precios.
+
+| Herramienta | Qué documenta al 26/11/2026 | Qué no es (o qué conviene aclarar) | Fuente |
+| --- | --- | --- | --- |
+| **Zendesk** | *Intelligent triage* clasifica tickets nuevos por tema, sentimiento, idioma y entidades; está en planes Suite y Support Professional o superiores; usarlo en flujos (derivar, priorizar) requiere el complemento Copilot. Incluye canales de mail y, en mensajería, WhatsApp. *Suggested first replies* propone el primer borrador a partir de macros y del centro de ayuda; la persona lo revisa, lo edita o lo descarta. | Zendesk anunció que discontinúa *suggested first replies* el 19 de enero de 2027; no es una función permanente. No afirmar que consulta solo un sistema de gestión argentino. | [Intelligent triage](https://support.zendesk.com/hc/en-us/articles/4550640560538-Automatically-classifying-tickets-with-intelligent-triage); [Suggested first replies](https://support.zendesk.com/hc/en-us/articles/7041677653914-Using-AI-to-generate-a-first-reply-in-a-ticket); [anuncio de retiro](https://support.zendesk.com/hc/en-us/articles/11371256838170-Announcing-the-removal-of-suggested-first-replies) (consulta 26/11/2026) |
+| **Freshdesk (Freddy AI)** | El Copilot documenta asistente de escritura, generador de resúmenes, *reply suggester*, análisis de sentimiento y *auto triage* (sugiere prioridad, grupo, estado, etc.). El *Agent Studio* permite agentes que responden en canales, entre ellos WhatsApp. Son funciones de los complementos Freddy AI, no «vienen solas en cualquier plan». | No copiamos precios. No decir que Freshdesk ya viene conectado al sistema de gestión argentino. | [Overview of Freddy AI for Ticketing](https://support.freshdesk.com/support/solutions/articles/50000010359-overview-of-freddy-ai-for-ticketing) (modificado 17/6/2026, consulta 26/11/2026) |
+| **HubSpot Service** | *Reply recommendations*: el *customer agent* lee la conversación y el contenido sincronizado (artículos, páginas, archivos o URLs) y sugiere una respuesta en el ticket; la persona la edita, la usa o la descarta. Está apagado por defecto, no consume créditos de HubSpot y pide un Service Seat. Se genera, según la ayuda, cuando el ticket lo abre por primera vez alguien con ese asiento, la consulta está formulada como pregunta y se puede responder con las fuentes sincronizadas. | No es un envío automático al cliente. No inventamos el precio del asiento. | [Use reply recommendations in help desk](https://knowledge.hubspot.com/help-desk/use-reply-recommendations-in-help-desk) (actualizado 19/11/2026, consulta 26/11/2026) |
+| **Gmail (Gemini)** | *AI Overview* resume hilos largos. *Help me write* redacta o pule un mail a partir de una indicación. El 10/11/2026 Google anunció que esas dos funciones (el resumen del hilo y *Help me write* no personalizado) se amplían a todos los clientes de Google Workspace, a Workspace Individual y a cuentas personales de 18 años o más con las funciones inteligentes de Gmail activadas; el despliegue es gradual y el administrador puede desactivarlas. | Ayuda a quien está frente a esa bandeja. No clasifica la cola del equipo, no deriva a un área y no consulta el pedido en el sistema de gestión. No afirmar que todas las pymes argentinas ya lo ven: depende de la cuenta, de la configuración y del administrador. | [Gmail is entering the Gemini era](https://blog.google/products-and-platforms/products/gmail/gmail-is-entering-the-gemini-era/) (8/1/2026); [ampliación a más cuentas](https://workspaceupdates.googleblog.com/2026/11/expanding-gemini-in-gmail-to-more-Google-Workspace-users.html) (10/11/2026) |
+| **Outlook (Copilot)** | Microsoft documenta que Copilot en Outlook ayuda a redactar mails y a resumir hilos largos. | Igual que Gmail: es asistencia para la persona en esa bandeja, no una cola de reclamos del equipo ni una consulta al sistema. Suele requerir la licencia de Copilot que corresponda; no afirmar que todo el que tiene Outlook ya lo tiene. | [Welcome to Copilot in Outlook](https://support.microsoft.com/en-us/outlook/welcome-to-copilot-in-outlook); [Draft an email with Copilot](https://support.microsoft.com/en-us/outlook/copilot-pages/draft-an-email-message-with-copilot-in-outlook) (consulta 26/11/2026) |
+| **CRM de WhatsApp** | Sirve para ordenar conversaciones comerciales en WhatsApp (y a veces otros canales). Si lo que necesitás es entender qué es un CRM, está en [Qué es un CRM y por qué tu pyme lo necesita](/blog/que-es-un-crm-y-por-que-tu-pyme-lo-necesita). | Un CRM de ventas no es, por sí solo, un helpdesk de reclamos ni un conector al stock o a la factura, salvo que esa integración exista y se haya verificado. No convertimos este apartado en una comparativa de CRM. | Post de Nimbo citado, consulta 26/11/2026 |
+
+*Información verificada el 26 de noviembre de 2026. Si al publicar cambiaron menús, planes o la fecha de retiro de suggested first replies, priman esas fuentes oficiales.*
+
+## Cuándo te alcanza lo que ya tenés y cuándo hace falta una capa en tu sistema
+
+Ni el helpdesk, ni la bandeja, ni un agente a medida son la mejor opción en todos los casos. Si el helpdesk ya está y se puede conectar al sistema, esa puede ser la capa. Si no hay helpdesk y los reclamos viven en el teléfono y en la bandeja general, el trabajo es ordenar el canal y después sumar el agente.
+
+| Situación | Suele alcanzar | Conviene una capa (o una conexión) sobre lo que ya usás |
+| --- | --- | --- |
+| Ya tenés Zendesk, Freshdesk o HubSpot Service y el equipo trabaja ahí | Prender y configurar la clasificación, la derivación y los borradores que el propio helpdesk documenta. Empezar con revisión humana. | Si el cliente pregunta por un pedido, una factura o un saldo que vive en tu sistema de gestión y el helpdesk no lo consulta; o si una parte importante de los reclamos entra por un WhatsApp que no está en esa cola. |
+| Los reclamos viven en Gmail u Outlook y en el WhatsApp del teléfono | Gemini o Copilot para resumir y redactar *ese* hilo, con una persona que envía. Una planilla o un buzón compartido para no perder casos. | Cuando ya no da el «lo veo yo en la bandeja»: hay que unificar mail y WhatsApp, clasificar urgencias, derivar a más de un área y mirar el sistema antes de responder. |
+| Ya tenés un CRM de WhatsApp para vender | Ordenar la conversación comercial; pasar a una persona las quejas, como regla. | Si los reclamos se mezclan con la venta y necesitás historial, urgencia, derivación a logística o facturación, y el dato del sistema. No forzar al CRM a ser un helpdesk si no lo es. |
+| El equipo es chico y casi todos los casos los resuelve la misma persona | Un circuito simple: una cola, clasificación y borrador, todo para que esa persona apruebe. | No hace falta un software de helpdesk «de libro» para empezar. Sí hace falta que el caso no quede solo en un teléfono. |
+
+Esa capa se puede pensar como [automatización e integración](/automatizacion-e-integracion) o como un [agente de IA](/agentes-de-ia) encima de las herramientas que ya usás, con revisión humana. Si hace falta un conector o una cola que la herramienta actual no trae, entra [software a medida](/software-a-medida). Eso no implica que Nimbo ya haya integrado un helpdesk o un sistema de gestión puntual.
+
+Qué hace un agente, y en qué se diferencia de un menú, está en [cómo implementar un agente de IA](/blog/agentes-de-ia-para-pymes-como-implementarlos) y en [agentes de IA vs. chatbots](/blog/agentes-de-ia-vs-chatbots). Si más adelante querés medir el efecto, arrancá por cómo está hoy el circuito, sin inventar horas ahorradas: [cómo medir el ROI de una automatización](/blog/como-medir-el-roi-de-una-automatizacion).
+
+## Cómo arrancar
+
+No empieces por todos los canales, todos los tipos de consulta y el envío directo.
+
+1. Medí, aunque sea a mano durante un par de semanas, cuántos reclamos y consultas entran, por qué canal y cuántos se contestan tarde o no se contestan. Sin inventar un retorno.
+2. Elegí un solo tipo (el más frecuente y reversible: «¿dónde está mi pedido?», «¿me pasan la factura?») o un solo canal.
+3. Definí áreas, urgencias y el texto base de los borradores. Definí el rojo: devoluciones, reconocimiento de fallas, cambios de factura.
+4. Corré el circuito en amarillo: el agente clasifica, resume, deriva y deja el borrador; una persona envía todo.
+5. Revisá los casos reales, corregí etiquetas y recién después, si corresponde, soltá alguna respuesta muy acotada (por ejemplo, un acuse de recibo ya aprobado).
+
+Si usás la API oficial de WhatsApp, los mensajes los cobra Meta aparte, según la categoría y el país. Ese costo no es el del circuito ni el de un helpdesk.
+
+### Datos de tus clientes (sin asesoramiento legal)
+
+Un reclamo puede traer nombre, teléfono, mail, un pedido, una factura o la foto de un producto. La [Ley 25.326](https://www.argentina.gob.ar/normativa/nacional/norma-64790/actualizacion) (texto actualizado) establece, entre otras cosas, deberes de seguridad y confidencialidad. Este post lo señala y remite a la norma. No dice si un proveedor «cumple la ley» ni dónde hospedar los datos.
+
+Si la pyme vende bienes alcanzados por la [Ley 24.240](https://www.argentina.gob.ar/normativa/nacional/ley-24240-638) de Defensa del Consumidor, un reclamo de garantía o de producto puede tener consecuencias legales. Por eso las respuestas que admiten una falla, ofrecen una reparación o una devolución van en rojo: las aprueba una persona. Este post no explica plazos de garantía ni cómo responder ante un reclamo formal. Para el caso puntual, la empresa consulta a un especialista.
+
+Reglas operativas, no jurídicas: el agente no pide ni guarda claves, datos de tarjetas o DNI por el chat, salvo un circuito aparte que una persona controle (y, en duda, que no lo pida por WhatsApp); no se pegan conversaciones de clientes en una herramienta de IA de uso general (ChatGPT u otra) por fuera del circuito de la empresa; el registro del caso queda asociado al cliente, con quién lo revisó.
+
+## Checklist: qué preguntarle a quien te arme este circuito
+
+- [ ] ¿El mail y el WhatsApp caen en la misma cola, o siguen siendo dos mundos?
+- [ ] ¿El agente consulta el sistema de gestión (pedido, factura, estado de entrega, cuenta)? ¿Con permiso de solo lectura, al menos al comienzo? ¿Qué pasa si no encuentra al cliente?
+- [ ] ¿Quién define los tipos, las urgencias y las áreas? ¿Qué hace el agente cuando duda?
+- [ ] ¿El borrador se envía solo o queda para que una persona lo apruebe? ¿Se puede empezar con todo en aprobación?
+- [ ] ¿El cliente puede pedir hablar con una persona? ¿Qué se le deriva, con qué resumen, para no hacerlo repetir?
+- [ ] ¿Qué queda registrado (clasificación, datos consultados, quién aprobó, qué se envió)?
+- [ ] ¿Se pegan conversaciones en ChatGPT u otra herramienta de uso general? (la respuesta esperable es no).
+- [ ] ¿Se usa el contenido de los reclamos para entrenar un modelo de un tercero?
+- [ ] Si ya hay un helpdesk (Zendesk, Freshdesk, HubSpot u otro), ¿se aprovecha lo que ya trae y se conecta el sistema, o se propone cambiar de herramienta sin necesidad?
+- [ ] ¿Cuánto cuesta, aparte, el canal de WhatsApp si se usa la API oficial?
+
+Nimbo arma [agentes de IA](/agentes-de-ia) e [integraciones](/automatizacion-e-integracion) sobre las herramientas que la pyme ya usa, y [automatizaciones](/automatizaciones) de este tipo de procesos. El trabajo arranca por el flujo y por lo que una persona tiene que aprobar, no por «poner un bot». No decimos que ya esté conectado un helpdesk o un sistema puntual. En [IA para pymes argentinas](/blog/ia-para-pymes-argentinas-guia-2026) hay más contexto para ubicar este circuito.
+
+## En resumen
+
+Usar la IA en el momento no ordena la cola: pega un texto y el caso sigue en el teléfono o en la bandeja. El circuito sí la ordena, si el mail y el WhatsApp caen juntos, se consulta el sistema y una persona sigue decidiendo lo que se envía. Zendesk, Freshdesk, HubSpot, Gmail y Outlook ya cubren partes de ese trabajo, según su documentación al 26 de noviembre de 2026; el valor extra aparece cuando se unen los canales y el dato de tu sistema, con un corte claro entre lo verde, lo amarillo y lo rojo.
+
+Si querés ver si este circuito se puede armar sobre el helpdesk, la bandeja y el sistema que ya usás, **[agendá un diagnóstico de 20 minutos, sin cargo](/diagnostico)**.
+
+## Preguntas frecuentes
+
+### ¿Usar ChatGPT para responder un reclamo es lo mismo que implementar IA en la atención al cliente?
+
+No. Usar la IA es pedirle, en el momento, que te redacte una respuesta. Implementarla es armar un circuito que corre solo: el reclamo o la consulta entra por mail o por WhatsApp, se clasifica por urgencia, se resume, se deriva al área que corresponde, se cruza con el sistema de la pyme (pedido, factura o cuenta) y queda un borrador para que una persona lo revise y lo envíe. La frase «usar no es implementar» la planteó Ignacio Pellizzón, de Tu Nueva Milla, en una nota de Punto Biz del 26 de noviembre de 2026; el ejemplo era ese tablero de reclamos, sin explicar cómo se arma.
+
+### ¿Cómo funciona un agente de IA para reclamos y consultas por mail y WhatsApp?
+
+Entra el mensaje, se identifica al cliente y se consulta el sistema de gestión, se clasifica por tipo y urgencia, se arma un resumen, se deriva al área (logística, facturación, ventas, garantía u otra) y queda un borrador. Una persona revisa, corrige y envía. El agente no ofrece una devolución, no admite una falla ni cambia una factura sin esa aprobación. Al comienzo, conviene que todo el envío pase por una persona.
+
+### ¿Zendesk, Freshdesk, HubSpot, Gmail o Outlook ya resuelven esto?
+
+Cada uno cubre una parte, según su propia documentación (consulta del 26 de noviembre de 2026). Zendesk clasifica tickets (intelligent triage) y puede proponer un primer borrador; Freshdesk documenta auto triage, resúmenes y sugerencias de respuesta en Freddy AI; HubSpot Service sugiere respuestas a partir del contenido sincronizado, para que una persona las edite o las envíe. Gmail (Gemini) y Outlook (Copilot) resumen hilos y ayudan a redactar un mail, pero para quien está frente a esa bandeja. Eso no une, por sí solo, el mail con el WhatsApp ni consulta el pedido en tu sistema de gestión, salvo que esa conexión ya esté armada. Si ya usás un helpdesk, el primer paso es aprovechar lo que trae y ver qué falta conectar; no hace falta cambiar de herramienta para empezar. Zendesk discontinúa suggested first replies el 19 de enero de 2027.
+
+### ¿Hace falta cambiar de sistema de gestión o de helpdesk?
+
+No, para empezar. Si ya tenés un helpdesk, usá lo que documenta y, si hace falta, conectá el sistema o el WhatsApp a esa misma cola. Si vivís en la bandeja y en el teléfono, unificá el canal y corré todo en aprobación. Cambiar de herramienta no es un requisito.
+
+### ¿El agente puede enviar la respuesta sin que la mire nadie?
+
+Al comienzo, no. Enviar la respuesta es amarillo: el agente deja el borrador y una persona confirma, aunque el texto base ya esté aprobado. Ofrecer una devolución, reconocer una falla o cambiar una factura es rojo y no sale solo. Recién después, si el registro da bien, se puede soltar un acuse de recibo ya aprobado.
+
+### ¿Qué pasa si el mismo cliente escribe por WhatsApp y después por mail?
+
+Los dos mensajes tienen que caer en la misma cola y en el mismo caso. Si siguen siendo dos mundos, esa persona aparece dos veces y se le pide que repita. El agente lo identifica (número, mail o n.º de pedido), junta el hilo y deja un solo resumen para quien lo tome.
+
+### ¿Qué pasa con los datos de los clientes que llegan en un reclamo?
+
+Un reclamo puede traer datos personales y, a veces, de facturación o de una garantía. La Ley 25.326 establece deberes de seguridad y confidencialidad; este post remite a la norma y no resuelve el cumplimiento ni dice dónde hospedar los datos. En la operación: no se pegan conversaciones en una IA de uso general por fuera del circuito de la empresa; el agente no pide DNI, claves ni datos de una tarjeta por el mismo chat; y el registro queda asociado al cliente, con quién lo revisó.
+
+### ¿Por dónde empiezo si hoy contesto todo a mano?
+
+Medí un par de semanas qué entra y qué se atrasa, elegí un solo tipo de consulta o un solo canal, definí el rojo y corré todo en amarillo: el agente deja el borrador y una persona envía. Recién después ampliá. No empieces por todos los reclamos, todos los canales y el envío directo.
+    `.trim(),
+  },
+
+  {
+    slug: 'clientes-que-dejaron-de-comprar-alerta-whatsapp',
+    title: 'Qué clientes dejaron de comprar: una alerta automática en tu sistema y un mensaje de reactivación por WhatsApp',
+    description:
+      'Cómo enterarte a tiempo de qué clientes dejaron de comprar o están comprando menos, con una alerta en tu sistema y un WhatsApp de reactivación en regla.',
+    date: '2026-12-14',
+    category: 'Automatización & IA',
+    readTime: '15 min',
+    content: `
+## Respuesta corta
+
+Sí, te podés enterar a tiempo. Una alerta lee el historial de ventas de tu sistema de gestión y te arma una lista: quién no compra hace más días que *su* ritmo habitual y quién sigue comprando, pero menos. Una persona revisa esa lista antes de escribir. El WhatsApp de reactivación pide el número, un permiso (opt-in) y, si el cliente no te escribió en las últimas 24 horas, una plantilla aprobada. En la práctica, ese mensaje entra como plantilla de marketing. La alerta no manda sola.
+
+**Puntos clave**
+
+- La lista sale del historial de ventas (última factura, intervalo y volumen), no de una planilla armada a mano ni solo de los chats del CRM.
+- También entra quien sigue comprando, pero menos que lo habitual. Un corte único de «cero compras» llega tarde.
+- No hay un número único de días. Los 30, 60 o 90 días, o «el doble de su intervalo habitual», son **ejemplos para calibrar**, no una regla.
+- Tango Live, Xubio, Colppy y Contabilium ya publican rankings, saldos o consultas que se pueden armar y exportar. No encontramos, en las páginas oficiales consultadas el 26/11/2026, un informe nativo de «clientes inactivos» ni una alerta automática por WhatsApp. Esta capa se apoya encima, no reemplaza al sistema.
+- Para escribirle por WhatsApp hace falta el número, un opt-in y, fuera de la ventana de 24 horas, una plantilla aprobada. Un mensaje de reactivación se cobra, en la práctica, como plantilla de marketing.
+- Para destinatarios con código +54, la tarifa oficial de marketing vigente desde el 1/10/2026 es USD 0,0618 (ARS 89,562 en cuentas facturadas en pesos), consulta del 14/12/2026. Puede cambiar; no convertir por tu cuenta.
+- La alerta arma la lista; una persona saca a quien no corresponde y aprueba el envío.
+
+¿Querés ver cómo encajaría esta alerta en tu sistema? Lo vemos en un **[diagnóstico de 20 minutos, sin cargo](/diagnostico)**.
+
+## Qué significa que un cliente «dejó de comprar»
+
+En una distribuidora o un mayorista, el hueco no suele estar en conseguir un lead nuevo: está en el cliente que ya compraba y un día dejó de aparecer, o empezó a pedir menos sin avisar. Ese dato ya está en el sistema de gestión (la fecha de la última factura, lo que compraba, el vendedor). Lo que falta, en la mayoría de las pymes, es enterarte a tiempo y que el primer contacto no sea un mensaje genérico ni una ráfaga sin permiso.
+
+«Dejó de comprar» no es solo el que está en cero. También es el que pasó de un pedido semanal a uno cada tanto: sigue siendo tu cliente, y conviene mirarlo antes de que deje de comprar del todo. El umbral de días y el de caída de volumen se calibran con el ritmo de *cada* cliente; no hay un estándar de la industria ni una cifra de Nimbo.
+
+El tema ya circula. El 22 de noviembre de 2026, [Signos Agency publicó una guía](https://signos.agency/post/como-recuperar-clientes-inactivos) para recuperar clientes inactivos sin descuentos: arma la lista a mano, desde el CRM o una planilla, y explica el WhatsApp con opt-in y plantilla. El 25/11 sacó una nota de [lead nurturing](https://signos.agency/post/lead-nurturing) para acompañar a una consulta nueva hasta que esté lista para comprar: es otra conversación. El 26/11, en [Punto Biz](https://puntobiz.com.ar/negocios/lo-que-gana-una-empresa-cuando-la-ia-deja-de-ser-solo-un-chat-20261126600), Tu Nueva Milla nombra de pasada «qué cliente dejó de comprar» como ejemplo de pedirle a la IA las ventas del último año: es un análisis puntual, no una alerta que corre sola ni un WhatsApp de reactivación. Lo que suma este post es unir tres cosas: la alerta automática *desde el sistema de gestión*, la caída de volumen (no solo el cero compras) y las reglas y la tarifa oficiales de un WhatsApp proactivo.
+
+Nutrir leads es acompañar a quien todavía no compró. Esto es volver a hablarle a quien ya te compró y se enfrió. Tampoco es un recordatorio de cobranza: quien no compra no es lo mismo que quien debe. Y no es una guía de tableros: un [tablero](/datos-y-tableros) puede mostrar la lista; acá la novedad es la alerta y el mensaje.
+
+## El circuito: de la factura a la alerta y al WhatsApp
+
+El agente cruza y propone; una persona decide. «Automático» es armar la lista y el borrador, no mandar el WhatsApp ni cargar un pedido.
+
+:::flow
+{ "title": "De la factura al WhatsApp, con una persona en el medio", "steps": [
+  { "title": "1. Leer el historial", "text": "La capa mira, en el sistema de gestión, la fecha de la última venta, el intervalo y el volumen habitual. No se adivina desde los chats." },
+  { "title": "2. Armar la lista", "text": "Dos entradas, las dos con umbral calibrado: sin compras respecto de su ritmo, o volumen reciente por debajo de lo habitual." },
+  { "title": "3. Revisar", "text": "Una persona saca disputas, clientes de estación y quienes pidieron no ser contactados, y prioriza por valor o por vendedor." },
+  { "title": "4. Escribir", "text": "Plantilla aprobada, con un motivo concreto, solo a quien tiene opt-in. La alerta no manda sola." },
+  { "title": "5. Registrar", "text": "La respuesta, la baja si la pide y si volvió a comprar quedan anotadas, para no escribir dos veces." }
+] }
+:::
+
+| Paso | Qué pasa | Qué no pasa |
+| --- | --- | --- |
+| 1. Leer el historial | La capa mira, en el sistema de gestión, la fecha de la última venta, lo que suele comprar (intervalo y volumen) y, si está, el vendedor y los productos frecuentes | No se «adivina» desde los chats del WhatsApp. Si el pedido no está facturado o no está cargado, no aparece |
+| 2. Armar la lista | Dos entradas, las dos con umbral calibrado: (a) sin compras desde hace X días respecto de *su* ritmo; (b) volumen reciente por debajo de lo habitual | Un único corte de «más de 6 meses» para toda la cartera suele llegar tarde en una distribuidora de reposición frecuente, y genera ruido en la estacional |
+| 3. Revisar | Una persona saca disputas abiertas, clientes de estación, cuentas que pidieron no ser contactadas, y prioriza por valor o por vendedor | La alerta no manda el WhatsApp sola |
+| 4. Escribir | Plantilla aprobada, con un motivo concreto (última compra, un cambio real de entrega o de lista), solo a quien tiene opt-in | No es un descuento masivo ni un «hace tiempo que no te vemos» sin contexto. No se usa un mensaje libre si la ventana de 24 h está cerrada |
+| 5. Registrar | La respuesta (o la falta de respuesta), la baja si la pide, y si volvió a comprar, quedan en el sistema o en el CRM, para no escribir dos veces | No se promete una tasa de reactivación |
+
+### 1. Leer el historial
+
+La fuente es tu sistema de gestión, no los chats. Si el pedido no está facturado o no está cargado, no aparece en la alerta. Esta capa se apoya en lo que ya registrás; no lo reemplaza.
+
+### 2. Armar la lista
+
+Hay dos entradas, las dos calibradas a cada cliente: quién no compra hace más días que su ritmo, y quién está comprando menos que lo habitual (en unidades, no solo en pesos). Un único corte para toda la cartera suele llegar tarde en quien repone todas las semanas, y llena de ruido la lista en temporada baja.
+
+### 3. Revisar
+
+Una persona saca a quien no corresponde: una disputa abierta, un cliente de estación, alguien que pidió no ser contactado, un dato que no cierra. Recién ahí se prioriza a quién escribirle, por valor o por vendedor.
+
+### 4. Escribir
+
+Fuera de la ventana de 24 horas hace falta una plantilla aprobada, con un motivo concreto y solo a quien tiene opt-in. Un ejemplo ilustrativo, no un texto para copiar ni un resultado de campaña: «Hola, Paula. La última factura que te hicimos fue de aceite de girasol, a principios de mes. Esta semana actualizamos la lista de esa línea: ¿querés que te la pase?». El tono es nombre, lo que compró y una pregunta; no un descuento masivo ni un «hace tiempo que no te vemos» sin contexto.
+
+### 5. Registrar
+
+La respuesta, la falta de respuesta, una baja y si volvió a comprar tienen que quedar anotadas: en el sistema, en un [CRM](/blog/que-es-un-crm-y-por-que-tu-pyme-lo-necesita) o, al principio, en una planilla. El CRM puede guardar el seguimiento; la lista de quién se enfrió sale del historial de ventas, no solo de los chats.
+
+## Cómo calibrar el umbral (sin una regla única)
+
+**Estos números son ejemplos para discutir con el equipo, no un estándar ni una recomendación de Nimbo.** En una distribuidora que repone todas las semanas, esperar 6 meses suele ser tarde. En un cliente estacional, 60 días pueden ser un falso positivo.
+
+Como *punto de partida que publica Signos* (no como cifra de Nimbo), esa guía propone «más del doble del intervalo habitual» y, para armar la primera lista, un corte práctico de más de 6 meses. En una distribuidora de reposición frecuente, 6 meses suele ser tarde; por eso la alerta tiene que usar el ritmo de *cada* cliente, no un único corte.
+
+| Situación (ejemplo) | Posible regla de alerta (ejemplo) | Por qué no es una regla general |
+| --- | --- | --- |
+| Un kiosco o un bar que te pide todas las semanas | Avisar si pasaron, por ejemplo, 14 o 21 días sin compra (más o menos el doble de su ritmo) | Si le aplicás 6 meses, te enterás cuando ya se fue |
+| Un comercio que te compra una o dos veces al mes | Avisar, por ejemplo, a los 45 o 60 días | Un corte de 15 días te llena la lista de falsos positivos |
+| Un cliente de estación (verano, fiestas, rentrée) | Mirar el mismo período del año anterior, no los últimos 30 días | Un «60 días sin compra» en temporada baja es ruido |
+| Sigue comprando, pero menos | Avisar, por ejemplo, si el volumen de los últimos 60 días está un 40% por debajo de su promedio de los 6 meses previos (en unidades, no solo en pesos) | En pesos, la inflación distorsiona. El 40% y los 60 días también se calibran |
+
+Si comparás montos en pesos de hace varios meses, mirá también las unidades. El 40%, los 14 días o los 60 días no son un estándar: se prueban con un grupo chico y se ajustan.
+
+## Qué ves hoy en Tango, Xubio, Colppy y sistemas parecidos
+
+Estos sistemas no están vacíos: publican rankings, saldos o consultas que se pueden armar y exportar. No los presentamos como si no pudieran listar ventas por cliente. Lo que no encontramos, en las páginas oficiales consultadas el 26 de noviembre de 2026, es un informe nativo llamado «clientes inactivos» o «RFM» (recencia, frecuencia y monto), ni una alerta automática por WhatsApp. No afirmamos que eso «no exista en el producto»; afirmamos que no está documentado en esas fichas. Si usás otro sistema, la lógica es la misma: la alerta se apoya en el historial de ventas que ya está cargado.
+
+| Sistema | Qué dice la fuente oficial (consulta 26/11/2026) | Qué no afirmar |
+| --- | --- | --- |
+| **Tango Live** | En la [página oficial de Tango Live](https://www.axoft.com/tango/software-de-gestion/soluciones/live.php): consultas predefinidas por módulo, consultas propias eligiendo campos y filtros, envío a Excel, Word o mail, y suscripciones a consultas para envío por correo con la frecuencia que se defina (esta última, según la misma página, requiere estar al día con el abono y usar una de las dos últimas versiones). También menciona Tango Tablero para consultar indicadores en tiempo real, sin detallar un informe de inactivos | No decir que Tango «no puede listar quién no compra». No afirmar que exista un informe nativo llamado «clientes inactivos» o «RFM»: no lo encontramos en esa página |
+| **Xubio** | La ayuda [«¿Cómo veo mi ranking de clientes?»](https://ayuda.xubio.com/es-ar/como-veo-mi-ranking-de-clientes/) documenta *Reportes / Ranking de clientes*: gráfico y grilla por período, ordenados por importe facturado; la grilla incluye transacciones e importe bruto (neto de descuentos, sin impuestos, en pesos, sin bienes de uso), con un tope de 30 clientes en esa grilla. También publica [saldos de clientes](https://ayuda.xubio.com/es-ar/como-veo-saldos-clientes/) y cuentas a cobrar | No presentar el ranking como un informe de inactivos: muestra a quién más se le facturó en un período, no a quién dejó de comprar. No afirmar un campo de «última venta» ni una alerta por WhatsApp: no están en esas fichas |
+| **Colppy** | En [Gestión de Clientes y Proveedores](https://colppy.com/gestion-clientes-proveedores): cuenta corriente, quién debe, recordatorios de cobranza, informes de antigüedad de saldos y comportamiento de pagos, listado de facturas filtrable por cliente o fecha | No confundir un recordatorio de *deuda* con una alerta de *recompra*. No afirmar un informe de clientes inactivos o RFM: no lo encontramos en esa página |
+| **Contabilium** | La ayuda [Reportes de gestión](https://ayuda.contabilium.com/hc/es/articles/1500003345382-Reportes-de-gesti%C3%B3n) (actualización 27/7/2026) documenta *Ranking de clientes* (ordena por total abonado en ventas, filtrable por fechas), *Saldos de clientes* y *Cobranzas pendientes* (con recordatorio por mail) | Igual que en Xubio: el ranking no es una lista de inactivos. No afirmar alerta por WhatsApp ni RFM |
+
+Esta capa no pisa al sistema. Si ya exportás un ranking o armás una consulta en Tango Live y la recibís por mail, eso vale como primer paso. Lo que suma la alerta es que corra sola, que mire el ritmo de cada cliente, que detecte la caída de volumen y que, con revisión, dispare un WhatsApp en regla.
+
+*Información verificada el 26 de noviembre de 2026. Si al publicar cambiaron menús o páginas de ayuda, priman esas fuentes oficiales.*
+
+## Cómo escribir por WhatsApp sin quemar el número
+
+El canal de WhatsApp para una pyme ya está en [Cómo automatizar tu pyme con IA y un chatbot de WhatsApp](/blog/automatizar-pyme-ia-chatbot-whatsapp). Acá entra solo lo que hace falta para un mensaje *proactivo* de reactivación: permiso, plantilla, categoría y tarifa.
+
+Para *iniciar* una conversación cuando el cliente no te escribió (la ventana de 24 horas está cerrada), hace falta una **plantilla** aprobada. Los mensajes libres (texto, imágenes, etc.) solo se pueden mandar dentro de esa ventana, que se abre y se reinicia con cada mensaje del usuario. Lo dice la página oficial [Pricing on the WhatsApp Business Platform](https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing), consultada el 26/11/2026.
+
+Un mensaje de reactivación («¿querés la lista actualizada?», una novedad, un recordatorio de lo que compraba) tiene objetivo comercial. En la clasificación de Meta, las plantillas de **marketing** son las de objetivo promocional; las de **utilidad** son transaccionales o informativas (por ejemplo, un aviso de pedido o de envío *después*, si corresponde). No presentes la reactivación como plantilla de utilidad para pagar menos: si Meta la clasifica como marketing, se cobra como marketing.
+
+Meta exige permiso antes de escribir. La página [Get opt-in for WhatsApp](https://developers.facebook.com/documentation/business-messaging/whatsapp/getting-opt-in) (actualizada el 16/6/2026) dice, con la actualización de política de noviembre de 2024, que el permiso puede ser general y no específicamente de WhatsApp, siempre que se cumpla la ley local; hace falta (a) el número y (b) un opt-in que confirme que quiere recibir mensajes o llamados de esa empresa. Hay que decir con claridad el nombre del negocio. El método (web, papel, teléfono, SMS, etc.) lo define la empresa, y es responsable de que esté en regla. Conviene dejar una forma clara de darse de baja y respetarla. Si la calidad del número baja, WhatsApp puede limitar el envío. La [política de WhatsApp Business](https://business.whatsapp.com/policy/) reitera número más opt-in, y que la empresa es responsable de obtenerlo.
+
+En Argentina, la [Ley 25.326](https://www.argentina.gob.ar/normativa/nacional/ley-25326-64790) de protección de datos personales habla de consentimiento y del derecho a pedir que no te escriban más. Este post no es asesoramiento legal: no dice qué vale como consentimiento en tu caso. Si un cliente pide la baja, se lo saca de la lista y queda registrado. Ante una duda, que lo vea su asesor.
+
+**Tarifas oficiales para destinatarios en Argentina (+54), vigentes desde el 1/10/2026.** Se cobran por mensaje *entregado*. La tarifa depende del país del número que recibe, no de dónde está la empresa. No convertimos USD a pesos: si se muestra ARS, es la columna oficial. El 89,562 son ochenta y nueve pesos con 562 milésimos, no ochenta y nueve mil.
+
+| Tipo de mensaje | Para qué (en este post) | USD por mensaje entregado | ARS por mensaje (cuentas facturadas en pesos) |
+| --- | --- | --- | --- |
+| Marketing (plantilla) | Reactivación, novedades, «¿te paso la lista?» | 0,0618 | 89,562 |
+| Utilidad (plantilla) | Transaccional (por ejemplo, confirmar un pedido *después*, si corresponde) | 0,026 | 37,6798 |
+| Servicio (mensaje libre) | Respuestas dentro de la ventana de 24 h, a partir del mensaje 1.001 del mes por número | 0,026 | 37,6798 |
+
+Fuente: tarifarios oficiales de Meta “USD list rates” y “ARS list rates”, vigentes desde el 1/10/2026, enlazados desde [Pricing on the WhatsApp Business Platform](https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing), descargados y leídos el 26/11/2026 y vueltos a chequear el 14/12/2026 (sin cambios). Marketing 0,0618 USD / 89,562 ARS; utilidad y servicio 0,026 USD / 37,6798 ARS, para Argentina. Meta puede actualizar tarifas el 1/1, 1/4, 1/7 y 1/10. Los 1.000 mensajes gratis por número y por mes aplican solo a servicio, no a plantillas de marketing.
+
+Lo que escribe el cliente sigue siendo gratis. Si responde, se abre la ventana y el vendedor (o un agente, con revisión) puede continuar.
+
+Para ilustrar solo el costo del *envío*, no el resultado de una campaña: 100 plantillas de marketing entregadas a números +54 son 100 × 0,0618 USD = USD 6,18 (o 100 × 89,562 ARS = ARS 8.956,20 en cuentas facturadas en pesos), sin impuestos ni el costo de la plataforma, y sin decir cuántos vuelven a comprar.
+
+## Qué entra solo y qué revisa una persona
+
+Mandar marketing a toda la base «por las dudas» es el camino más corto a un bloqueo o a una queja. La alerta propone; una persona aprueba.
+
+| Entra en la lista automática | Lo revisa una persona antes de mandar | No lo hace el sistema solo |
+| --- | --- | --- |
+| Cruce de última compra e intervalo habitual | Sacar clientes de estación, con reclamo abierto o que pidieron la baja | Decidir el tono, una excepción de precio o una visita |
+| Caída de volumen frente al promedio reciente (en unidades) | Priorizar por valor o por vendedor; completar un dato que falte | Cargar un pedido o facturar |
+| Armar el borrador de la plantilla con nombre, última compra y un motivo real | Aprobar el envío; chequear que haya opt-in | Mandar marketing a toda la base «por las dudas» |
+
+## Cómo arrancar con un grupo chico
+
+**Qué necesitás para empezar, sin cubrir toda la cartera el primer día**
+
+1. Historial de ventas usable en el sistema (fecha de última compra, unidades, cliente y, si se puede, el vendedor).
+2. Acordar, para 2 o 3 tipos de cliente, un umbral de prueba (ejemplo, no regla) y uno de caída de volumen.
+3. Una lista corta de prueba (por ejemplo, los de mayor valor de un vendedor), no toda la cartera el primer día.
+4. Registro de opt-in y de bajas, y una plantilla de marketing aprobada, con un motivo concreto.
+5. Una persona que revisa y aprueba el envío.
+6. Un lugar donde quede anotado a quién se le escribió, cuándo y qué respondió (el sistema, un CRM, o al principio una planilla).
+7. Medir, sin inventar metas: cuántos había en la lista, cuántos se sacaron en la revisión, cuántos se enviaron, cuántos respondieron, cuántos pidieron baja, cuántos volvieron a comprar. Si más adelante querés medir el cambio, partí de cómo lo hacés hoy, como en [cómo medir el ROI de una automatización](/blog/como-medir-el-roi-de-una-automatizacion).
+
+Arrancá por un vendedor y un tipo de cliente, mirá si la lista llega a tiempo y si la revisión saca ruido de más, y recién ahí ensanchá. Un [tablero](/datos-y-tableros) puede mostrar esa lista; no reemplaza la alerta ni el mensaje. En [IA para pymes argentinas](/blog/ia-para-pymes-argentinas-guia-2026) y en [agentes de IA para pymes](/blog/agentes-de-ia-para-pymes-como-implementarlos) hay más contexto de cómo encarar este tipo de procesos.
+
+Nimbo puede ayudarte a armar esta capa sobre el sistema que ya usás: la alerta, la revisión de una persona y el WhatsApp en regla. Eso entra en [automatización e integración](/automatizacion-e-integracion), en [automatizaciones](/automatizaciones) y en [agentes de IA](/agentes-de-ia). No decimos que el sistema ya venga conectado, ni prometemos una tasa de reactivación, ni que la alerta recupere la cartera sin que mires.
+
+Si querés ver cómo encajaría esta alerta en tu sistema, el [diagnóstico](/diagnostico) es de 20 minutos y no tiene cargo.
+
+## En resumen
+
+Te podés enterar a tiempo de qué clientes dejaron de comprar —o están comprando menos— con una alerta que lee el historial de ventas de tu sistema y te arma una lista. Los umbrales de días y de caída de volumen se calibran al ritmo de cada cliente; no hay una regla única. Tango Live, Xubio, Colppy y Contabilium ya dejan listar o exportar ventas, rankings o saldos; lo que no encontramos documentado es una alerta de inactivos por WhatsApp. El mensaje de reactivación pide opt-in, plantilla aprobada y se cobra, en la práctica, como marketing: USD 0,0618 o ARS 89,562 por mensaje entregado a un número +54, según los tarifarios oficiales vigentes desde el 1/10/2026 (consulta del 14/12/2026). La alerta no manda sola: una persona revisa y aprueba.
+
+Si querés ver cómo está hoy tu cartera y qué parte de esta alerta se puede armar con lo que ya tenés, **[agendá un diagnóstico de 20 minutos, sin cargo](/diagnostico)**. Lo vemos con tu sistema.
+
+## Preguntas frecuentes
+
+### ¿Cómo me entero de qué clientes dejaron de comprar?
+
+Con una alerta que lee el historial de ventas de tu sistema de gestión y te arma una lista: quién no compra hace más días que *su* ritmo habitual y quién está comprando menos. Una persona revisa esa lista antes de escribir. Los 30, 60 o 90 días son ejemplos para calibrar, no una regla.
+
+### ¿Cuántos días hay que esperar para considerar inactivo a un cliente?
+
+No hay un número único. Un comercio que repone todas las semanas se enfría antes que uno que compra cada tanto. Los 30, 60 o 90 días, o «el doble de su intervalo habitual», son ejemplos para calibrar, no una regla ni un estándar de Nimbo.
+
+### ¿Qué hago si el cliente sigue comprando, pero menos?
+
+También entra en la lista. Un cliente que pasó de un pedido semanal a uno cada tanto sigue siendo tu cliente, y conviene mirarlo antes de que deje de comprar del todo. El umbral de caída (por ejemplo, un 40% menos que su promedio reciente, en unidades) también se calibra; no es un estándar.
+
+### ¿Tango, Xubio o Colppy ya me dan esa lista?
+
+Esos sistemas, y también Contabilium, publican rankings, saldos o consultas que se pueden armar y exportar. No encontramos un informe nativo de «clientes inactivos» ni una alerta automática por WhatsApp en las páginas oficiales consultadas el 26/11/2026. Esta capa se apoya encima, no reemplaza al sistema. Un ranking de «quién más compró» no es una lista de «quién dejó de comprar».
+
+### ¿Se puede reactivar a un cliente inactivo por WhatsApp?
+
+Sí, si tenés su número y un permiso para escribirle, y si respetás la baja si la pide. Si pasaron más de 24 horas desde su último mensaje, WhatsApp exige una plantilla aprobada. Un mensaje de reactivación, en la práctica, es una plantilla de marketing.
+
+### ¿Cuánto cobra Meta por un WhatsApp de reactivación en Argentina?
+
+Por cada plantilla de marketing entregada a un número +54, la tarifa oficial vigente desde el 1 de octubre de 2026 es USD 0,0618, o ARS 89,562 si la cuenta se factura en pesos (tarifarios oficiales de Meta, consulta del 14/12/2026). No incluye impuestos ni la plataforma. Las tarifas pueden cambiar el 1/1, 1/4, 1/7 y 1/10.
+
+### ¿La alerta manda el WhatsApp sola?
+
+No. La alerta arma la lista; una persona saca a quien no corresponde y aprueba el envío. Mandar marketing sin revisión es el camino más corto a un bloqueo o a una queja.
+
+### ¿En qué se diferencia esto de nutrir leads nuevos o de pedirle un análisis a un tablero?
+
+Nutrir leads es acompañar a quien todavía no compró. Esto es volver a hablarle a quien ya te compró y se enfrió. Pedirle a un tablero, o a la IA, las ventas del año es un análisis puntual. Acá la alerta corre sola sobre el historial, una persona revisa y, si corresponde, se manda un WhatsApp en regla.
+`,
+  },
+
+  {
+    slug: 'cuanto-gasta-en-ia-una-pyme-por-mes',
+    title: 'Cuánto gasta en IA una pyme por mes: los costos que siguen corriendo y cómo controlarlos',
+    description:
+      'Qué costos de IA y WhatsApp siguen cada mes después de implementar: cómo verlos juntos, poner avisos antes que topes y medir el costo por consulta resuelta.',
+    date: '2026-12-14',
+    category: 'Automatización & IA',
+    readTime: '10 min',
+    content: `
+## Respuesta corta
+
+No hay una cifra única: depende de tu operación. Lo que sí podés hacer es sumar, todos los meses, cuatro cuentas que siguen corriendo después de implementar un bot o un agente de IA: los mensajes de WhatsApp que cobra Meta, el consumo del modelo de IA, las herramientas y el mantenimiento. Y hay dos situaciones en las que el servicio se puede cortar sin que te enteres: una cuenta de la API de WhatsApp sin método de pago cuando se termina el tramo gratis, y un tope duro de gasto en el proveedor de IA.
+
+**Puntos clave**
+
+- Cuatro cuentas mensuales: Meta (WhatsApp), IA, herramientas y mantenimiento.
+- Según Meta, si la cuenta de la API no tiene método de pago, entrega los mensajes de servicio del tramo gratis (1.000 por número y por mes) y no los siguientes. No es «a fin de mes»: es cuando se termina el tramo.
+- Un **aviso** te cuenta que el gasto llegó a un monto y el servicio sigue. Un **tope duro** corta. Conviene un aviso antes de cualquier tope.
+- Para saber si el gasto vale la pena, dividí el costo del mes por las consultas que el agente resolvió, no por el precio por token.
+
+¿Ya tenés un bot andando y no sabés cuánto te cuesta por mes? Lo vemos en un **[diagnóstico de 20 minutos, sin cargo](/diagnostico)**.
+
+*Información verificada el 8 de diciembre de 2026; la tarifa de Meta, vuelta a chequear el 14 de diciembre de 2026.*
+
+## Los costos que siguen corriendo después de implementar
+
+Las cuatro facturas que conviene mirar juntas:
+
+| Cuenta mensual | Quién la cobra | De qué depende | Dónde la ves |
+| --- | --- | --- | --- |
+| Mensajes de WhatsApp | Meta (directo o a través de tu proveedor) | Cuántos mensajes entrega tu negocio, su categoría y el país de quien recibe. Los primeros 1.000 de servicio por número y por mes, gratis | Centro de facturación de Meta o panel de tu proveedor |
+| Consumo de IA | El proveedor del modelo (OpenAI, Anthropic, Google u otro), o tu proveedor si lo incluye | El modelo, cuánto texto lee y escribe por respuesta, cuántas respuestas | Consola del proveedor de IA o resumen de tu proveedor |
+| Herramientas y plataformas | Cada herramienta (bandeja, automatizador, hosting) | Plan, usuarios, ejecuciones | Factura de cada herramienta |
+| Mantenimiento | Tu proveedor o tu equipo | Ajustes, errores, cambios | Abono mensual |
+
+La implementación es un pago de arranque; estas cuatro se repiten todos los meses. El consumo de IA se mide en **tokens**, la unidad en la que el modelo «lee» y «escribe» texto. Acá no hay precios por token: cambian según el modelo y envejecen rápido. Lo que importa es cuánto cuesta resolver una consulta (más abajo lo calculamos).
+
+Gleering, en su página de [automatizaciones](https://gleering.com.ar/automatizaciones/), separa implementación, mantenimiento opcional y «herramientas y consumos externos». Al pedir un presupuesto, preguntá qué es pago único y qué se repite.
+
+## WhatsApp: el tramo gratis, el método de pago y cuándo Meta deja de entregar
+
+Las tarifas, el cambio del 1 de octubre de 2026 y cómo mandar menos mensajes están en [WhatsApp Business API ya no es gratis dentro de las 24 horas](/blog/whatsapp-business-api-precio-2026-ventana-24-horas-agente-ia). Acá vamos al control mensual.
+
+La documentación de Meta ([Pricing on the WhatsApp Business Platform](https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing), sección «Nivel gratuito de mensajes de servicio mensuales») dice que cada número del negocio tiene 1.000 mensajes de servicio entregados por mes sin cargo y que Meta cobra desde el 1.001. Y agrega: si la empresa no tiene un método de pago para su cuenta de mensajes, Meta entrega los mensajes de servicio dentro del tramo gratis, pero no los entrega después de que se usó. Desde afuera, se ve como un bot que «dejó de contestar». Con tres límites:
+
+| Situación | Qué dice Meta | Qué no hay que dar por hecho |
+| --- | --- | --- |
+| Cuenta de la API **con** método de pago | Entrega los mensajes de servicio del tramo gratis y, desde el 1.001 del mes, los cobra | Que responder dentro de las 24 horas es gratis sin tope |
+| Cuenta de la API **sin** método de pago | Entrega los mensajes de servicio dentro del tramo gratis, pero **no los entrega** después | Que se corta todo, o que se corta a fin de mes |
+| Cuándo se termina el tramo | Cuando el número llega a los 1.000 mensajes de servicio del mes: puede ser antes de que termine el mes | Que siempre pasa a fin de mes |
+| Reinicio | Cada mes, a las 00:00 según la zona horaria de la cuenta de mensajes; no se acumula | Que lo no usado pasa al mes siguiente |
+| App de WhatsApp Business (la del celular) | No es la plataforma de la API | Que la app cobra con esta tarifa |
+
+En criollo: la regla es **solo para mensajes de servicio** (tus respuestas a quien te escribió primero), **depende de tu volumen y no del calendario** y es **solo de la API oficial**, no de la app del celular.
+
+Qué hacer: verificá en el Centro de facturación de Meta que la cuenta tenga un método de pago; si tu proveedor la administra, preguntale. La tarifa de Argentina desde el 1 de octubre de 2026 es de ARS 37,6798 (USD 0,026) por mensaje de servicio desde el 1.001 (es la tarifa de la API, no algo que cobre la app de WhatsApp Business); el tarifario que Meta publicó para el 1 de enero de 2027 mantiene ese valor para Argentina (consultado el 14 de diciembre de 2026), pero Meta puede actualizarlo, así que revisá sus tarifarios oficiales.
+
+## IA: tokens, avisos y topes
+
+Del lado de la IA hay dos controles que se parecen pero hacen cosas distintas. Un **aviso** es un timbre: cuando el gasto llega al monto que elegiste, te llega una notificación y todo sigue funcionando. Un **tope duro** es un fusible: al llegar al monto, el proveedor deja de atender las solicitudes. Protege tu bolsillo, pero el agente deja de responder.
+
+Así lo documentan OpenAI y Anthropic (consultado el 8 de diciembre de 2026):
+
+| Control | Qué pasa al llegar al monto | Ejemplo oficial |
+| --- | --- | --- |
+| Aviso / alerta de gasto | Te llega un aviso; el servicio sigue | OpenAI: la alerta de gasto envía una notificación y el tráfico de la API continúa. Anthropic: si factura directo a tu organización, podés configurar alertas por email cuando el gasto llega a un monto que elegís |
+| Tope duro de gasto | Las solicitudes afectadas fallan | OpenAI: límite duro mensual por organización, proyecto o clave; su documentación advierte que puede interrumpir el tráfico de producción. Anthropic: límite mensual de gasto por espacio de trabajo (workspace) |
+
+Fuentes: [OpenAI, Spend limits](https://developers.openai.com/api/docs/guides/spend-limits) y [Anthropic, Workspaces](https://platform.claude.com/docs/en/manage-claude/workspaces). Según OpenAI, el corte no es instantáneo, y subir o quitar el límite permite reanudar; si no, se reinicia con el mes siguiente.
+
+Recomendación práctica: **primero un aviso y, si hace falta, un tope duro más alto**. Y si ponés un tope, decidí de antemano qué pasa con las conversaciones si el agente se corta: que las tome una persona. Hikai, por ejemplo, describe en su guía de precios que al alcanzarse su tope mensual de IA el agente deja de contestar y las charlas quedan para el equipo (es regla de esa plataforma, no de Meta ni de OpenAI o Anthropic).
+
+## ¿Quién puede cortar un proceso?
+
+Un aviso sirve poco si nadie sabe qué hacer cuando salta. Definí por escrito quién puede pausar o reanudar un agente (y su reemplazo), quién revisa cada factura y qué pasa con las conversaciones en curso.
+
+Duotach, en [Control de costos de API de IA](https://duotach.com/blog/control-costos-api-ia-empresa), pide algo parecido: qué se detiene al superar un límite, quién interviene y cómo se prueba. Para decidir qué resuelve solo un agente y qué aprueba una persona, tenés el semáforo de [Qué puede hacer solo un agente de IA y qué aprueba una persona](/blog/que-puede-hacer-solo-un-agente-de-ia-y-que-aprueba-una-persona). Y para los gastos generales de la empresa (presupuesto contra real), está [Controlá los gastos de tu pyme con IA](/blog/controlar-gastos-de-mi-pyme-con-ia): ese es sobre todo lo que gasta la pyme; este, sobre lo que gasta el bot.
+
+## Medí el costo por consulta o pedido resuelto, no por token
+
+El precio por token o por mensaje no te dice si el gasto vale la pena. La cuenta útil es esta:
+
+**Costo por consulta resuelta del mes** = (mensajes de WhatsApp cobrados por Meta + consumo de IA + parte proporcional de herramientas y mantenimiento) ÷ consultas o pedidos que el agente resolvió ese mes.
+
+- Contá como «resuelta» solo la que terminó bien. Anotá aparte las derivadas a una persona y los reintentos: también cuestan.
+- Incluí la revisión humana: si tu equipo corrige más, el costo real subió.
+- Comparalo mes a mes, no contra un precio de lista.
+
+Ejemplo ilustrativo, para completar con tus números: si pagaste **A** a Meta, **B** de IA, **C** de herramientas y **D** de mantenimiento, y el agente resolvió **E** consultas, tu costo por consulta resuelta es (A + B + C + D) ÷ E. Un [tablero](/datos-y-tableros) lo deja a la vista, y para comparar ese costo con el beneficio, la fórmula está en [Cómo medir el ROI de una automatización](/blog/como-medir-el-roi-de-una-automatizacion).
+
+## Checklist mensual de control de costos de IA y WhatsApp
+
+1. Revisá que la cuenta de mensajes de WhatsApp (API) tenga un **método de pago** en el Centro de facturación de Meta.
+2. Mirá cuántos mensajes de **servicio** manda cada número por mes y si pasa los 1.000.
+3. Anotá las **cuatro cuentas** del mes: Meta, IA, herramientas y mantenimiento.
+4. En el proveedor de IA, poné un **aviso** antes de cualquier **tope duro** y decidí qué pasa con las conversaciones si el agente se corta.
+5. Definí **quién** puede pausar o reanudar un agente o flujo, y quién revisa la factura.
+6. Calculá el **costo por consulta o pedido resuelto** una vez por mes.
+7. Con dos o tres meses medidos, reservá la **línea mensual** de IA y WhatsApp en el presupuesto 2027.
+
+## La línea mensual en el presupuesto 2027
+
+No lo pienses como «un monto por token»: pensalo como una línea mensual de IA y WhatsApp, separada del mantenimiento y de la implementación. Con dos o tres meses medidos podés proyectar tu volumen y dejar margen.
+
+## Qué ya cubren Duotach, Botias, Gleering, Signos y Hikai
+
+Este tema ya tiene buenas lecturas:
+
+- **Duotach**: control de costos de API de IA para equipos de IT. [Guía](https://duotach.com/blog/control-costos-api-ia-empresa).
+- **Botias**: novedades de la API de WhatsApp, con los 1.000 mensajes de servicio y el método de pago. [Nota](https://botias.io/blog/novedades-whatsapp-business-api-diciembre-2026).
+- **Gleering**: implementación, mantenimiento y consumos externos por separado. [Automatizaciones](https://gleering.com.ar/automatizaciones/).
+- **Signos**: qué cobra Meta, el proveedor y el software de atención. [Precio de la API de WhatsApp](https://signos.agency/post/whatsapp-api-precio).
+- **Hikai**: plataforma, IA y mensajes por separado, y su tope de IA. [Guía de precios](https://www.hikai.io/guias/cuanto-cuesta-un-chatbot-de-whatsapp).
+
+Acá juntamos todo en una rutina mensual para el dueño. En Nimbo ayudamos a pymes a ver juntas esas cuentas y a definir avisos y responsables; mirá cómo trabajamos [agentes de IA](/agentes-de-ia) y [automatización e integración](/automatizacion-e-integracion).
+
+## Conclusión
+
+Tres acciones alcanzan para empezar: revisar el método de pago en el Centro de facturación de Meta, poner un aviso antes de cualquier tope duro en el proveedor de IA y medir una vez por mes el costo por consulta resuelta. No garantizan que nada se corte, pero hacen más difícil enterarte por un cliente.
+
+Si querés revisar tu caso, agendá un **[diagnóstico de 20 minutos, sin cargo](/diagnostico)**. Lo vemos con lo que tengas hoy.
+
+## Preguntas frecuentes
+
+### ¿Cuánto gasta en IA una pyme por mes?
+
+No hay una cifra única: depende de cuántos mensajes manda tu negocio, del modelo de IA y de lo que cobre tu proveedor. Sumá las cuatro cuentas cada mes con tus números y dividí por las consultas resueltas.
+
+### ¿Qué costos siguen corriendo después de implementar un bot o un agente de IA?
+
+Los mensajes de WhatsApp que cobra Meta (si usás la API), el consumo de IA, las herramientas y el mantenimiento. Se repiten todos los meses.
+
+### ¿Por qué un bot de WhatsApp puede dejar de responder?
+
+Dos causas documentadas: una cuenta de la API sin método de pago, a la que Meta deja de entregarle mensajes de servicio después del tramo gratis de 1.000 por número y por mes; y un tope duro de gasto en el proveedor de IA, que puede hacer fallar las solicitudes. También hay causas técnicas ajenas a los costos.
+
+### ¿Qué pasa si mi cuenta de WhatsApp no tiene un método de pago?
+
+Según Meta, si usás la API, entrega los mensajes de servicio dentro del tramo gratis pero no los siguientes. Aplica solo a mensajes de servicio, depende de cuándo se termina el tramo (no del fin de mes) y no afecta a la app del celular.
+
+### ¿Cuál es la diferencia entre un aviso y un tope de gasto?
+
+Un aviso te notifica cuando el gasto llega a un monto y el servicio sigue. Un tope duro corta las solicitudes afectadas. Conviene un aviso antes del tope.
+
+### ¿Quién puede cortar un proceso o un agente?
+
+Quien definas por escrito: un responsable con reemplazo, que sepa pausar y reanudar, y con claro qué pasa con las conversaciones en curso.
+
+### ¿Cómo mido el costo por consulta o pedido resuelto en vez del costo por token?
+
+Sumá lo que pagaste en el mes por WhatsApp, IA, herramientas y mantenimiento, y dividilo por las consultas resueltas. Contá solo las que terminaron bien.
+
+### ¿Qué línea reservo en el presupuesto 2027 para IA y WhatsApp?
+
+Una línea mensual propia, separada del mantenimiento y de la implementación, armada con lo medido en dos o tres meses y con margen.
+    `.trim(),
+  },
+  {
     slug: 'flujo-de-caja-proyectado-pyme',
     title: 'Flujo de caja proyectado para tu pyme: cobranzas, pagos y aguinaldo a 13 semanas',
     description:
