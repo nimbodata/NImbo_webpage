@@ -1,5 +1,345 @@
 export const posts = [
   {
+    slug: 'imputar-cobranzas-automaticamente-una-transferencia-varias-facturas',
+    title: 'Un cliente te paga cinco facturas con una sola transferencia: cómo imputar las cobranzas automáticamente (con retenciones y sin imputar mal)',
+    description:
+      'Si un cliente te paga cinco facturas con una transferencia, no las imputes a mano: cruzá por CUIT, cargá la retención y revisá solo lo dudoso. Guía para pymes.',
+    date: '2026-12-15',
+    category: 'Automatización & IA',
+    readTime: '10 min',
+    content: `
+## Respuesta corta
+
+Cuando un cliente te paga cinco facturas con una sola transferencia, se puede imputar automáticamente lo que cierra con claridad, con registro, y revisar a mano solo lo dudoso. Son seis pasos: identificar al pagador por el CUIT, proponer qué facturas suma el importe, aceptar una tolerancia chica, cargar las retenciones con su certificado, revisar lo dudoso y avisarle al cliente qué se imputó.
+
+**Puntos clave**
+
+- El CUIT es la llave para saber quién pagó, no el nombre. Revisá si el extracto de tu banco lo trae.
+- Una retención no es una diferencia sin explicar: se carga con su certificado, no se tapa con tolerancia.
+- La tolerancia es chica, la fija administración y sirve solo para redondeos.
+- Si hay más de una combinación posible, el sistema propone y una persona elige.
+- Después de imputar, avisale al cliente qué quedó cancelado y qué sigue abierto.
+
+¿Querés ver cómo imputás hoy? Lo revisamos en un **[diagnóstico de 20 minutos, sin cargo](/diagnostico)**.
+
+*Información verificada el 15 de diciembre de 2026.*
+
+## Por qué una transferencia no cierra con una factura
+
+Abrís el extracto y hay una transferencia de un cliente con cinco facturas abiertas. El importe no coincide con ninguna sola, el concepto dice «pago» y, si además te hicieron una retención, tampoco coincide con la suma de las cinco. Buscás el CUIT, probás combinaciones en una planilla y cargás un recibo con cinco renglones. Si vendés a cuenta corriente, seguro conocés la escena.
+
+**Ejemplo ilustrativo.** Las cifras están inventadas para explicar el caso: no son alícuotas ni datos de un cliente.
+
+| Concepto | Importe (ejemplo) |
+| --- | --- |
+| Factura A (vence 3/12) | $ 118.000 |
+| Factura B (vence 7/12) | $ 245.500 |
+| Factura C (vence 10/12) | $ 96.300 |
+| Factura D (vence 14/12) | $ 310.000 |
+| Factura E (vence 18/12) | $ 72.200 |
+| **Total de las cinco facturas** | **$ 842.000** |
+| Retención sufrida, según certificado que el cliente envía (cifra inventada) | – $ 9.500 |
+| **Importe que debería entrar** | **$ 832.500** |
+| Transferencia recibida el 15/12 (extracto) | $ 832.500 |
+| Diferencia | $ 0 |
+
+Sin la retención cargada, la transferencia quedaría $ 9.500 por debajo de las cinco facturas y nada cerraría. Con el certificado cargado, la cuenta corriente queda en cero. Si el certificado no llegó, va a revisión: lo que no se hace es forzar el importe.
+
+[Fonder](https://docs.fonder.la/docs/conciliar/casos-especiales), una fintech argentina, abre su documentación de casos especiales con este caso: «el cliente junta cinco facturas y realiza una sola transferencia». Y AtomPay, otra fintech argentina, cuenta en [iProUP](https://www.iproup.com/startups/73928-startup-argentina-permite-automatizar-cobros-y-pagos-con-ia-para-pymes) (Sofía Calegari, 13 de diciembre de 2026) que con IA identifica qué facturas cancela un cliente que transfiere por varios conceptos, incluso si los importes no coinciden exactamente. Es lo que dice la empresa; no verificamos cómo funciona. [Emprendar](https://www.emprendar.com/atompay-fintech-cobros-pymes-ia/) resumió la nota el 14 de diciembre y aclaró que las cifras de eficiencia son de la propia compañía.
+
+Esta guía es un paso a paso que no depende del sistema que uses.
+
+## Paso 1: identificá quién pagó por el CUIT
+
+El nombre del extracto puede no coincidir con la razón social de tu sistema; AtomPay lo cuenta entre los problemas habituales en su [guía de buenas prácticas](https://atompay.com.ar/recursos/blog/buenas-practicas-conciliacion-cobranzas-masivas.html) (15 de junio de 2026). Por eso la llave es el CUIT.
+
+**En el banco.** El BCRA dispuso en 2017 (nota del 9 de marzo, [Comunicación «A» 6200](https://www.bcra.gob.ar/noticias/el-bcra-facilita-la-identificacion-de-las-transferencias-recibidas-3/)) que los bancos incluyan en los resúmenes, como mínimo, el nombre del originante de cada transferencia y su CUIT, CUIL o CDI. La fuente es de 2017: no verificamos que hoy siga igual ni que el CSV o Excel de tu banco traiga esa columna. Revisá si tu extracto trae el CUIT o el nombre de quien transfirió.
+
+**En Mercado Pago.** El [reporte de cobros](https://www.mercadopago.com.ar/developers/es/docs/reports/activities-reports/report-fields) tiene campos para el documento del comprador y el nombre de la contraparte, pero la documentación aclara que un campo admitido no garantiza que todas las operaciones traigan el dato.
+
+**Si el pagador no es tu cliente** (un tercero, otra razón social, un CUIT que no está en tu sistema), no se imputa: va a revisión y una persona decide si crea el cliente o consulta. Para que el cruce funcione, tené cargado el CUIT correcto de cada cliente.
+
+## Paso 2: proponé qué facturas cancela la transferencia
+
+Con el CUIT identificado, tomás solo las facturas abiertas de ese cliente, no toda la cartera. Se prueban combinaciones cuya suma dé el importe recibido, más las retenciones y menos las notas de crédito, y se propone la más probable. Si hay una sola, es candidata a imputarse sola. Si hay más de una (por ejemplo, facturas del mismo importe), el sistema propone y una persona elige.
+
+Dos ejemplos ilustrativos, no casos de clientes:
+
+- Una distribuidora que le vende a una cadena de ferreterías recibe una transferencia por varias remesas: con el CUIT de la cadena se miran solo sus remesas abiertas.
+- Un estudio que factura mensualmente recibe el pago de tres meses juntos. Si los honorarios son iguales y hay cuatro meses abiertos, el importe no dice cuáles tres se pagaron: cancelar los más antiguos es una política que decide administración.
+
+Una regla alcanza cuando el importe coincide justo con una suma única; la IA ayuda cuando hay muchas facturas o importes que no cierran exacto, pero devuelve una propuesta con el motivo a la vista, no una decisión.
+
+## Paso 3: tolerancia chica y retenciones con certificado
+
+**La tolerancia** es la diferencia máxima, por redondeos, que la empresa acepta imputar sin revisión. La fija quien administra y conviene que sea chica; acá no damos un número (un ejemplo inventado: «hasta $ 500 se acepta»). Fonder advierte en su documentación que es preferible cargar la retención en la ficha del cliente antes que ampliar la tolerancia: «la tolerancia amplia machea cualquier cosa, la retención cargada machea lo correcto».
+
+**La retención** es otra cosa: el cliente te paga menos que el total y te manda un certificado. [Colppy](https://ayuda.colppy.com/es/articles/15925415-como-cargar-retenciones-iibb-iva-ganancias-suss-en-cobros-y-pagos) (17 de julio de 2026) permite cargarla dentro del recibo, con jurisdicción, número de certificado e importe, y el neto a cobrar se ajusta; [Contabilium](https://ayuda.contabilium.com/hc/es/articles/360012975154--C%C3%B3mo-cargo-la-cobranza-de-una-venta) tiene un paso para las retenciones sufridas al cargar la cobranza. Según [ARCA](https://arca.gob.ar/sire/percepciones-retenciones/certificados.asp), los certificados emitidos por el SIRE son los únicos comprobantes válidos para acreditar la retención o percepción que ese servicio genera.
+
+**Esto es una guía de proceso, no asesoramiento impositivo ni contable.** Cuánto corresponde retener, con qué alícuota y cómo se asienta y computa lo define el contador de cada empresa.
+
+| Diferencia entre lo facturado y lo recibido | Qué suele ser | Qué se hace (criterio de la empresa, no consejo impositivo) |
+| --- | --- | --- |
+| Centavos o pesos por redondeo | Diferencia de redondeo | Se imputa si entra en la tolerancia definida; la diferencia queda anotada |
+| Un monto que coincide con una retención del cliente | Retención sufrida | Se carga con el número de certificado; sin certificado, va a revisión |
+| Un monto menor sin explicación | Pago parcial, descuento no pactado o factura faltante | A revisión: se decide si es pago parcial o a cuenta, y se consulta al cliente |
+| Un monto mayor | Pago duplicado o de una factura que no estaba en el sistema | A revisión: no se imputa y se consulta |
+| Neto de Mercado Pago contra factura por el bruto | Comisión e impuestos de Mercado Pago | Se compara con el bruto del reporte de cobros |
+
+No las mezcles con las de Mercado Pago: aplica las suyas de Ingresos Brutos a los responsables inscriptos que cobran con Mercado Pago, según [Mercado Libre Vendedores](https://vendedores.mercadolibre.com.ar/nota/retencion-iibb-para-responsables-inscriptos-en-mercado-pago), y son otra cosa.
+
+## Paso 4: que una persona revise solo lo dudoso
+
+La idea no es revisar cada cobro: lo claro entra solo y lo dudoso llega ordenado a una bandeja.
+
+| Caso | Qué hace el sistema | Quién interviene |
+| --- | --- | --- |
+| CUIT identificado y una sola combinación de facturas abiertas suma el importe | Imputa y deja registro | Nadie; se revisa por muestreo |
+| El importe coincide con la suma menos la retención, con certificado cargado | Imputa y registra la retención | Nadie; el contador ve el certificado |
+| Diferencia de redondeo dentro de la tolerancia | Imputa y anota la diferencia | Administración revisa el informe de diferencias |
+| Hay más de una combinación posible (facturas de igual importe) | Propone, no imputa | Una persona elige |
+| El CUIT no existe en el sistema o el pagador no es el cliente | No imputa | Una persona decide si crea el cliente o consulta |
+| Importe menor o mayor sin explicación | No imputa | Una persona consulta al cliente |
+| Hay una nota de crédito o una factura anulada de por medio | No imputa | Una persona revisa |
+| Retención sin certificado | Marca «a la espera de certificado» | Una persona reclama el certificado |
+| La misma transferencia aparece dos veces | No imputa dos veces | Una persona confirma |
+
+Cada imputación deja un registro: qué transferencia, qué facturas, qué regla, quién la aprobó y cuándo. Sin eso, si un cliente discute su saldo no hay cómo reconstruirlo. El criterio es el de [qué puede hacer solo un agente de IA y qué aprueba una persona](/blog/que-puede-hacer-solo-un-agente-de-ia-y-que-aprueba-una-persona), y la bandeja prolonga lo que contamos en [conciliación bancaria automática con IA](/blog/conciliacion-bancaria-automatica-ia-pyme), que no trata el caso de varias facturas por transferencia.
+
+## Paso 5: avisale al cliente qué se imputó
+
+El aviso incluye las facturas canceladas, la retención registrada (con el número de certificado) y el saldo que sigue abierto. Así el cliente confirma o corrige, y lo ves ese día y no al cierre de mes. Un mensaje ilustrativo:
+
+> Hola, recibimos tu transferencia del 15/12 y la imputamos a las facturas A, B, C, D y E, con la retención según el certificado que nos enviaste. Tu cuenta corriente queda en cero. Si algo no coincide con tus registros, avisanos.
+
+Podés mandarlo por mail o por el canal que ya usan; si es WhatsApp, rigen las reglas de Meta de plantillas y consentimiento. Y no es un recordatorio de pago: no los mezcles.
+
+## Paso 6: usá el historial para estimar cuándo paga cada cliente
+
+Con la fecha de cada factura y de cada cobro, calculás en cuántos días suele pagar cada cliente y proyectás cuánta plata entra. Es una estimación, no una promesa: con pocos pagos es poco firme, y cualquiera puede cambiar de hábito. Según iProUP, AtomPay también estima, con el comportamiento histórico, cuándo es más probable que se concrete un pago. Sirve para saber a quién llamar primero.
+
+## Mercado Pago: el neto no es la factura
+
+Lo que entra a tu cuenta de Mercado Pago es el neto, después de comisiones e impuestos, pero la factura es por el bruto: comparados directos, nunca coinciden. El reporte de cobros trae el bruto («transaction_amount»), el neto («net_received_amount») y la comisión («mercadopago_fee»). Fonder lo explica igual, y es la misma lógica de la guía de [conciliación bancaria](/blog/conciliacion-bancaria-automatica-ia-pyme).
+
+## Qué trae ya tu sistema y qué dicen otras herramientas
+
+Antes de sumar nada, mirá qué trae tu sistema. Según sus ayudas, [Colppy](https://ayuda.colppy.com/es/articles/7198362-como-generar-una-cobranza) muestra las facturas impagas del cliente para elegir cuáles cobrar; [Contabilium](https://ayuda.contabilium.com/hc/es/articles/360012975154--C%C3%B3mo-cargo-la-cobranza-de-una-venta) admite una cobranza sobre uno o más comprobantes del cliente; [Xubio](https://ayuda.xubio.com/es-ar/como-cobro-masivamente-comprobantes-venta/) deja tildar varios comprobantes e indicar los importes a cobrar; y [Alegra](https://ayuda.alegra.com/arg/conciliacion-bancaria-a-facturas-en-alegra) permite asociar un movimiento del banco a varias facturas. Un [blog de Tango Gestión de 2016](https://www.tangogestionblog.com.ar/2016/02/ventas-cobranzas-masivas.html) explica un parámetro de selección automática de comprobantes según el importe cobrado en las cobranzas masivas; es viejo y puede haber cambiado.
+
+Eso muestra cómo cobrar varias facturas, no que todos propongan solos la combinación, ni con qué sistemas funciona AtomPay: preguntalo antes de asumirlo. Lo que suele faltar es el criterio: qué se imputa solo, qué tolerancia se acepta y quién aprueba lo dudoso.
+
+## Checklist para imputar cobranzas sin imputar mal
+
+1. Tené en tu sistema el **CUIT correcto de cada cliente** (y de la razón social o el grupo que paga).
+2. Revisá si el extracto de tu banco y el reporte de Mercado Pago traen **quién pagó** (nombre y CUIT o documento).
+3. Cruzá la transferencia con las **facturas abiertas de ese CUIT**, no con toda la cartera.
+4. Definí una **tolerancia chica**, solo para redondeos; la fija administración.
+5. Cargá las **retenciones con su certificado**; no las tapes con tolerancia.
+6. Dejá que se **impute solo lo que cierra** con claridad y con una sola combinación posible.
+7. Mandá a **revisión** lo dudoso: varias combinaciones, CUIT desconocido, importe de más o de menos, nota de crédito.
+8. Guardá un **registro**: transferencia, facturas, regla, quién aprobó y cuándo.
+9. **Avisale al cliente** qué quedó imputado y qué sigue abierto.
+10. Usá el **historial de pagos** para estimar cuándo paga cada cliente, sin tomarlo como promesa.
+
+## En resumen
+
+Imputar una transferencia que cubre varias facturas se ordena: CUIT, propuesta de combinación, tolerancia chica, retenciones con certificado y revisión humana de lo dudoso.
+
+Nimbo arma automatizaciones que conectan el sistema de gestión, el banco y Mercado Pago, con reglas de control y revisión humana: más en [automatización e integración](/automatizacion-e-integracion). Para ver cómo imputás hoy y qué parte se puede cruzar con controles, pedí un **[diagnóstico de 20 minutos, sin cargo](/diagnostico)**.
+
+## Preguntas frecuentes
+
+### ¿Cómo imputo un pago que cubre varias facturas?
+
+Identificá al cliente por el CUIT, tomá sus facturas abiertas y buscá la combinación cuya suma coincide con el importe recibido, más las retenciones o menos las notas de crédito. Si hay una sola, imputala con registro; si hay más de una o la diferencia no se explica, que decida una persona.
+
+### ¿Se puede imputar automáticamente una cobranza?
+
+En parte. Hay sistemas y herramientas de conciliación que asocian un cobro a varias facturas, y algunas lo proponen con IA. Lo que cierra con claridad puede entrar solo, con registro; lo dudoso, que lo revise una persona.
+
+### ¿Cómo sé quién hizo una transferencia?
+
+Por el nombre y el CUIT, CUIL o CDI de quien la envió. Desde 2017 el BCRA dispuso que los bancos informen esos datos en los resúmenes de quien recibe. Revisá si el extracto que descargás de tu banco lo incluye.
+
+### ¿Qué hago si el importe no coincide por una retención?
+
+Cargá la retención en el cobro, con el número de certificado y el importe, para que el neto a cobrar coincida. Así la cuenta corriente cierra sin ampliar la tolerancia. Cuánto corresponde retener y cómo se computa lo define tu contador.
+
+### ¿Qué es una tolerancia en la imputación de cobranzas?
+
+Es la diferencia máxima, por redondeos, que se acepta imputar sin revisión. La fija administración y conviene que sea chica.
+
+### ¿Cómo sé cuándo me va a pagar un cliente?
+
+Con el historial: cuántos días pasan, en promedio, entre la factura y el cobro de cada cliente. Es una estimación, no una promesa.
+
+### ¿Qué pasa con Mercado Pago?
+
+Mercado Pago acredita el neto, después de comisiones e impuestos, y la factura suele ser por el bruto. Su reporte de cobros trae el bruto, el neto y la comisión para cruzarlos.
+
+### ¿Conviene que la IA impute sola?
+
+Solo lo que cierra con claridad y deja registro. Imputar cambia la cuenta corriente del cliente: lo dudoso lo decide una persona.
+    `.trim(),
+  },
+
+  {
+    slug: 'dots-de-chatgpt-pymes-seguimiento-comercial',
+    title: 'Dots de ChatGPT en tu pyme: qué seguimiento comercial pueden hacer solos y cuándo conviene un agente conectado a tu sistema',
+    description:
+      'Qué seguimiento de clientes y presupuestos hace solo un dot de ChatGPT, qué no ve de tu sistema, precios o WhatsApp y cuándo conviene un agente conectado.',
+    date: '2026-12-15',
+    category: 'Automatización & IA',
+    readTime: '10 min',
+    content: `
+## Respuesta corta
+
+Un dot de ChatGPT puede acordarse de lo que le prometiste a cada prospecto, avisarte qué negociaciones se enfriaron y dejarte listo el mensaje de seguimiento. Pide tu aprobación antes de enviar o comprar. Lo que no hace por sí solo es mirar tu sistema de gestión, tu lista de precios ni tu WhatsApp: para eso necesita una conexión, y cuando el seguimiento depende de esos datos conviene un agente conectado a tu sistema.
+
+**Puntos clave**
+
+- **Qué es:** un asistente de ChatGPT con computadora propia en la nube que sigue una tarea y te avisa. OpenAI lo presentó el 29 de septiembre de 2026 y el 2 de diciembre lo llevó a Plus, además de Pro, Business Standard y Business Premium.
+- **Disponibilidad:** OpenAI habla de disponibilidad global y despliegue gradual, sin lista de países. Fijate en chatgpt.com/dots si te aparece.
+- **Seguimiento comercial:** sigue lo que prometiste a cada prospecto, marca las negociaciones en silencio y redacta seguimientos.
+- **Aprobaciones:** pedirle un borrador no lo autoriza a enviarlo. Transferir dinero o cambiar una contraseña lo termina una persona.
+- **Qué no ve solo:** tu sistema de gestión, tu lista de precios, tus saldos ni tu WhatsApp, salvo que se los conectes.
+
+¿Querés ver qué seguimiento conviene dejarle a una herramienta personal y cuál tiene que estar conectado a tu sistema? Lo charlamos en un **[diagnóstico de 20 minutos, sin cargo](/diagnostico)**.
+
+*Información verificada el 15 de diciembre de 2026.*
+
+## Qué son los dots de ChatGPT y qué anunció OpenAI
+
+Un **dot** es un asistente proactivo de ChatGPT. Sigue una tarea aunque cierres el chat y usa las apps que le conectes: correo y calendario de Google, Microsoft o iCloud, Google Drive, Slack y los **plugins** (conexiones con otras aplicaciones) del directorio de ChatGPT. Se le habla en ChatGPT o en Slack, y en la pestaña Actividad de su perfil ves qué hace y qué vigila.
+
+Lo presentó [OpenAI el 29 de septiembre de 2026](https://openai.com/index/introducing-dots/) y el [2 de diciembre](https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/) lo llevó a Plus.
+
+## ¿En qué planes está y llega a Argentina?
+
+Esto dice OpenAI, sin precios:
+
+| Fecha o plan | Qué dice OpenAI |
+| --- | --- |
+| 29 de septiembre de 2026 | Presentación. Arrancan en Pro, Business Premium y Enterprise, en mercados elegibles |
+| 2 de diciembre de 2026 | Llegan a Plus en todo el mundo. Disponibles en Plus, Pro, Business Standard y Business Premium; en Enterprise, activados por defecto |
+| 14 de diciembre de 2026 | OpenAI actualiza el anuncio: disponibles a nivel global en Plus, Pro y todos los planes Business |
+| Plus | Incluido, con **despliegue gradual**: según la [ayuda](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot), puede que tu cuenta todavía no lo tenga. El uso está ampliado de forma temporal y ese límite puede bajar |
+| Business Standard y Premium | Un dot personal por miembro, con límites de uso, en regiones compatibles y según la elegibilidad del espacio de trabajo |
+| Argentina | OpenAI no publica lista de países. [MDZ](https://www.mdzol.com/tecnologia/2026/12/4/chatgpt-suma-dots-los-agentes-llegan-a-los-usuarios-plus-1999664.html) y [Nelbytes](https://nelbytes.com/dots-chatgpt-plus-argentina/) dicen que alcanza a quienes pagan Plus, lo deducen del «en todo el mundo» |
+
+No podemos asegurarte que ya esté en tu cuenta: entrá a chatgpt.com/dots desde una computadora y fijate.
+
+## Qué seguimiento comercial le podés dejar a un dot
+
+Entre los ejemplos de trabajo de OpenAI está seguir lo que le prometiste a cada prospecto, marcar los tratos que se enfrían y redactar seguimientos que retoman donde lo dejaste. El dot trabaja sobre lo que *ve*: correo, calendario, chat y notas de reunión conectados. Esta tabla lo traduce a una pyme con ejemplos ilustrativos, que no son casos de clientes:
+
+| Tarea de seguimiento | ¿Lo hace solo un dot? | Qué hace falta |
+| --- | --- | --- |
+| Acordarse de lo que le prometiste a cada prospecto | Sí, sobre lo que haya en el correo, el calendario, Slack o Teams y las notas que conectes | Conectar esas apps y revisar que haya entendido bien |
+| Marcar negociaciones en silencio | Sí, si la conversación está en esas fuentes | Que el hilo esté en el correo o el chat conectado; si la venta vive en tu CRM, el plugin |
+| Redactar el mensaje de seguimiento | Sí, como borrador | Que lo leas |
+| Enviar el seguimiento | Con aprobación; por adelantado solo si indicás a quién, qué dice y cuándo | Una regla clara; Auto-review, la revisión de seguridad de OpenAI, sigue activa |
+| Resumen de la mañana: qué cambió y qué decisiones esperan | Sí, como tarea programada | Calendario y correo conectados |
+| Avisar si sube una factura recurrente | Sí, si las facturas llegan al correo conectado | Revisar el aviso |
+| Saber el saldo de un cliente, el stock o el precio vigente | No por sí solo | Plugin o MCP conectado a tu sistema, o integración a medida |
+| Cargar el presupuesto o el pedido en tu sistema | No por sí solo | Conexión con permiso de escritura, aprobación y registro |
+| Leer o responder los WhatsApp de tus clientes | No por sí solo | Conexión de terceros o un agente conectado a WhatsApp |
+| Cobrar, pagar o transferir | No: transferir dinero lo termina una persona | Un proceso de pagos con aprobación humana |
+
+Sobre la factura: OpenAI usa ese aviso para la factura de internet de una casa. Es un ejemplo de la vida cotidiana, no comercial; aplicarlo a facturas de proveedores es idea nuestra.
+
+## Qué no ve un dot de tu negocio
+
+Tu negocio vive en otros lugares: el sistema de gestión (saldos, cuentas corrientes), la lista de precios, el stock, los pedidos de Mercado Libre o Tiendanube y el WhatsApp.
+
+**Ejemplo ilustrativo, armado por nosotros y no de un cliente:** le mandaste un presupuesto a una distribuidora y pasaron tres días sin respuesta. El dot redacta un seguimiento prolijo, con el precio del correo original. No sabe que la lista cambió el viernes ni que ese cliente tiene una factura vencida. El mensaje sale bien escrito, pero con datos viejos.
+
+¿Se puede conectar? Sí, pero no es automático. Hay plugins del directorio, servidores **MCP** propios (un estándar abierto para que un asistente consulte y use otra herramienta, como un enchufe común) e integraciones a medida sobre la API de tu sistema. Según la [ayuda de OpenAI](https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt), los MCP propios están en Business y Enterprise y los publica un administrador o un desarrollador autorizado. No pudimos verificar si un dot los usa con el sistema de gestión de una pyme argentina: hay que revisar permisos y conexión.
+
+Con WhatsApp existen conexiones de terceros en el directorio; no las evaluamos y no te recomendamos ninguna. Antes de conectar el WhatsApp del negocio, revisá qué permisos pide, quién ve los mensajes de tus clientes y qué dicen las reglas de Meta ([agente de Meta o uno conectado a tu sistema](/blog/agente-de-ia-de-meta-whatsapp-vs-agente-integrado)).
+
+Si tu sistema es Xubio, Colppy, Contabilium o Alegra, mirá [cómo conectarlo con un agente de IA](/blog/conectar-xubio-colppy-contabilium-alegra-con-whatsapp-e-ia). Para empezar por tus ventas, stock y cobranzas: [preguntarles a tus datos en castellano](/blog/preguntarle-a-tus-datos-con-ia-ventas-stock-cobranzas).
+
+## Reglas de aprobación que conviene poner antes de conectarle el correo
+
+Según la [ayuda de privacidad y seguridad de OpenAI](https://help.openai.com/en/articles/20001529-dots-privacy-security-and-safety-faqs), cambiar una contraseña o **transferir dinero** lo tiene que terminar la persona. Borrar datos para siempre o instalar software pueden pedir aprobación cada vez. Para enviar mensajes recurrentes se puede dar una **aprobación por adelantado**, acotada a lo que autorizaste, y aprobar un mensaje no da permiso permanente para escribirle a nadie. Las **reglas personalizadas** (Custom Rules) definen qué hace solo, qué necesita tu aprobación y qué no hace, pero no apagan Auto-review.
+
+El criterio general lo explicamos en [qué puede hacer solo un agente de IA y qué aprueba una persona](/blog/que-puede-hacer-solo-un-agente-de-ia-y-que-aprueba-una-persona). Acá lo bajamos a un dot:
+
+- [ ] **¿Quién es el responsable de este dot?** Uno por persona; si alguien se va, el administrador le saca el acceso.
+- [ ] **¿Usamos la cuenta de trabajo para datos de clientes?** En Business OpenAI no usa tus datos para entrenar por defecto; en Plus depende del ajuste «Mejorar el modelo para todos».
+- [ ] **¿Qué conecta?** Solo el correo y el calendario del área comercial, no el de administración ni todo el Drive.
+- [ ] **Regla de envío:** «redactá, pero no envíes sin mi OK». Aprobación por adelantado solo para un mensaje concreto.
+- [ ] **Precios, descuentos, plazos y saldos** salen de tu lista y tu sistema, no del dot.
+- [ ] **Plata:** nada de pagos ni transferencias.
+- [ ] **Revisión semanal de Actividad.** Pausar un dot no frena las tareas programadas por separado.
+- [ ] **Instrucciones escondidas:** un correo o documento externo puede traer órdenes ocultas (prompt injection). El dot está diseñado para distinguirlas, pero OpenAI aclara que la protección no es total.
+- [ ] **Prueba piloto:** una sola tarea, como presupuestos sin respuesta a los tres días, revisada por una persona.
+
+Para las reglas del equipo: [la IA en las sombras](/blog/ia-en-las-sombras-empleados-chatgpt-agente-oficial-pyme).
+
+## Dot, agente de Gemini o agente a medida: cuándo conviene cada uno
+
+El [agente de Gemini en Google Workspace](https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace) es la alternativa de Google (ampliada el 9 de diciembre). Sin precios:
+
+| | Dot de ChatGPT | Agente de Gemini en Workspace | Agente conectado a tu sistema (a medida) |
+| --- | --- | --- | --- |
+| Para quién trabaja | Una persona: cada miembro crea su dot | Una persona; los minis, un equipo o proyecto | El negocio y sus clientes, con roles |
+| Dónde trabaja | Su computadora en la nube, con apps y plugins; en ChatGPT y Slack | Gmail, Drive, Docs, Sheets, Slides y Calendar | Tu sistema, tu tienda y tu WhatsApp, según lo que se conecte |
+| Qué ve de entrada | Lo que le conectes | Lo que hay en Workspace y los conectores que apruebe el administrador | Lo que se diseñe: precios, saldos, stock, pedidos |
+| Aprobaciones | Reglas personalizadas, aprobación por adelantado acotada y Auto-review; el dinero y las contraseñas los termina la persona | Tarjeta de aprobación antes de enviar un correo, compartir un archivo o modificar datos externos; rechaza pagos por diseño | Las que se definan, con registro de cada acción |
+| Habla con tus clientes | Puede escribir por correo a quienes le indiques, con revisión | Con aprobación antes de enviar | Sí, por WhatsApp o Instagram, si se conecta |
+| Conviene cuando | El seguimiento es personal y vive en correo, calendario y chat | El equipo ya trabaja en Google Workspace | Depende de tus precios, saldos o stock, o atiende clientes |
+
+También conviene un agente conectado si hay varios vendedores y hace falta registro. Se combinan: el dot para el seguimiento del dueño y un agente conectado para lo que toca el sistema y los clientes. Misma disyuntiva en otro caso: [cuándo alcanza un CRM de WhatsApp y cuándo no](/blog/crm-whatsapp-kommo-bitrix24-o-agente-ia). Ninguno reemplaza a la persona que decide descuentos y condiciones.
+
+Nimbo trabaja con [automatización e integración](/automatizacion-e-integracion) y con [agentes de IA](/agentes-de-ia) que atienden por WhatsApp e Instagram.
+
+## Qué ya explican otros
+
+El tema ya está cubierto. [MDZ](https://www.mdzol.com/tecnologia/2026/12/4/chatgpt-suma-dots-los-agentes-llegan-a-los-usuarios-plus-1999664.html) lo contó el 4 de diciembre, [Nelbytes](https://nelbytes.com/dots-chatgpt-plus-argentina/) el 2, [Infobae](https://www.infobae.com/tecno/2026/12/03/chatgpt-plus-sumo-un-asistente-de-ia-que-vigila-facturas-y-precios-y-compra-con-aprobacion-del-usuario/) entre el 2 y el 3, y [MDL](https://somosmdl.com/blog/chatgpt-dots-asistente-plus/) publicó el 9 una guía para negocios. Acá sumamos qué queda afuera para una pyme argentina y cuándo hace falta un agente conectado.
+
+## En resumen
+
+Un dot es un buen asistente personal para el dueño o el vendedor: se acuerda de lo prometido, avisa qué se enfrió y deja el borrador. No ve tu sistema, tu lista de precios ni tu WhatsApp. Poné reglas de aprobación y probá con una tarea. Para decidir qué delegar y qué conectar, pedí un **[diagnóstico de 20 minutos, sin cargo](/diagnostico)**.
+
+## Preguntas frecuentes
+
+### ¿Qué son los dots de ChatGPT?
+
+Asistentes proactivos de ChatGPT con computadora propia en la nube: siguen una tarea entre conversaciones, usan las apps que les conectes y te avisan.
+
+### ¿Un dot puede hacer el seguimiento de presupuestos?
+
+Puede acordarse de lo que le prometiste a cada prospecto, marcar las negociaciones en silencio y redactar el seguimiento, sobre lo que vea en lo que le conectes. El mensaje queda para tu aprobación.
+
+### ¿Los dots mandan mensajes solos?
+
+Piden tu aprobación antes de acciones sensibles. Un borrador no autoriza el envío, y una aprobación por adelantado vale solo para lo que autorizaste.
+
+### ¿Un dot ve mi sistema de gestión, mi lista de precios o mi WhatsApp?
+
+No por sí solo. Ve lo que le conectes. Para saldos, stock o precios vigentes hace falta una conexión a tu sistema o un agente conectado.
+
+### ¿Los dots ya están disponibles en Argentina?
+
+OpenAI habla de disponibilidad global y despliegue gradual, sin lista de países. MDZ y Nelbytes dicen que llega a quienes pagan Plus. Verificá en chatgpt.com/dots.
+
+### ¿Cuánto cuesta usar un dot?
+
+Viene incluido en Plus, Pro y Business con uso ampliado de forma temporal. OpenAI avisó que ese límite puede bajar. Acá no ponemos cifras.
+
+### ¿Puede un dot pagar o comprar por mí?
+
+ChatGPT Wallet, el pago con la tarjeta protegida, hoy es solo para Plus y Pro en EE. UU. Un dot también puede comprar con una tarjeta guardada en el sitio del comercio, con tu aprobación, que puede darse por adelantado si cubre esa compra. Transferir dinero lo termina una persona. En una pyme, no le encargues pagos.
+
+### ¿Qué conviene: un dot, el agente de Gemini o un agente a medida?
+
+El dot, para el seguimiento personal; el agente de Gemini, si el equipo trabaja en Workspace; un agente conectado, cuando el seguimiento depende de tus precios, saldos o stock, o atiende clientes por WhatsApp.
+    `.trim(),
+  },
+
+  {
     slug: 'varios-agentes-de-ia-en-la-empresa',
     title: 'Tenés un bot en WhatsApp, el agente de Tiendanube y el del CRM: cómo evitar que tus agentes de IA se contradigan',
     description:
