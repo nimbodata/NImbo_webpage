@@ -1,5 +1,321 @@
 export const posts = [
   {
+    slug: 'vencimientos-arca-23-diciembre-alertas-automaticas',
+    title: 'ARCA adelantó vencimientos al 23 de diciembre: armá alertas automáticas para que el cierre de año no te agarre sin presentar ni pagar',
+    description:
+      'La RG 5934/2026 pasa al 23/12 el IVA de noviembre de las CUIT terminadas en 8 y 9. Qué cambia y cómo armar alertas automáticas para presentar y pagar a tiempo.',
+    date: '2026-12-16',
+    category: 'Automatización & IA',
+    readTime: '8 min',
+    content: `
+## Respuesta corta
+
+ARCA adelantó al **miércoles 23 de diciembre de 2026** seis obligaciones que vencían el 24 o el 29. Para la mayoría de pymes, el cambio que importa es el **IVA de noviembre de las CUIT terminadas en 8 y 9**, que pasa del 24 al 23. Para no perder la fecha, armá una sola lista de vencimientos, programá avisos a quien presenta y a quien paga, chequeá el saldo y confirmá que se presentó y se pagó.
+
+**Puntos clave**
+
+- La [RG 5934/2026](https://www.argentina.gob.ar/normativa/nacional/norma-433242/texto) (Boletín Oficial del 11/12/2026) fija el 23/12/2026 para seis obligaciones que vencían el 24 o el 29 de diciembre.
+- Si tu CUIT termina en 8 o 9 y sos responsable inscripto, el IVA de noviembre vence el **23/12**.
+- Es una **excepción para diciembre de 2026**, no un cambio permanente.
+- **Monotributo, autónomos e ingresos brutos** no cambian por esta resolución.
+- Una alerta automática sirve si llega **a tiempo, a quien presenta y a quien paga**, y si alguien **confirma** que se presentó y se pagó.
+
+¿Cómo se avisan hoy los vencimientos en tu empresa? Lo revisamos en un **[diagnóstico de 20 minutos, sin cargo](/diagnostico)**.
+
+*Información verificada el 16 de diciembre de 2026. Esto es una guía de organización, no asesoramiento impositivo: qué obligación te toca, cuánto pagar y cómo presentarla lo define tu contador.*
+
+## Qué vencimientos pasan al 23 de diciembre
+
+La [Resolución General 5934/2026 de ARCA](https://www.argentina.gob.ar/normativa/nacional/norma-433242/texto) (BO 11/12/2026) fija, «con carácter de excepción», el 23 de diciembre para obligaciones que vencían el 24 y el 29. Son seis:
+
+| Obligación | Período | CUIT | Vencimiento original | Nuevo vencimiento |
+| --- | --- | --- | --- | --- |
+| IVA, régimen general: DDJJ y pago del saldo | Noviembre 2026 | 8 y 9 | 24/12/2026 | **23/12/2026** |
+| IVA, micro y pequeñas empresas: ingreso diferido del saldo | Septiembre 2026 | 8 y 9 | 24/12/2026 | **23/12/2026** |
+| IVA, actividad agropecuaria: DDJJ e ingreso anual (ejercicios cerrados en noviembre 2026) | Noviembre 2026 | 8 y 9 | 24/12/2026 | **23/12/2026** |
+| Impuestos internos a los cigarrillos (solo fabricantes e importadores) | Operaciones del 11 al 20/12/2026 | Todas | 24/12/2026 | **23/12/2026** |
+| Impuesto adicional de emergencia a los cigarrillos (solo fabricantes e importadores) | Operaciones del 11 al 20/12/2026 | Todas | 24/12/2026 | **23/12/2026** |
+| Impuestos sobre los combustibles líquidos y al dióxido de carbono: segundo anticipo | Diciembre 2026 | Todas | 29/12/2026 | **23/12/2026** |
+
+Fuente: RG 5934/2026 de ARCA (BO 11/12/2026); fechas originales según [Errepar](https://documento.errepar.com/actualidad/arca-adelanta-al-23-de-diciembre-vencimientos-impositivos-previstos-para-fines-de-2026-20261211091304631).
+
+Los impuestos a los cigarrillos alcanzan solo a **fabricantes e importadores**; la resolución no mueve otros impuestos. Según [El Cronista](https://www.cronista.com/economia-politica/atencion-contribuyentes-arca-cambio-el-calendario-de-diciembre-y-adelanta-el-pago-de-estos-impuestos/) (11/12/2026), los alcanzados tendrán «entre uno y seis días menos para presentar y pagar», según cuál fuera la fecha original.
+
+## ¿Te toca? Mirá el último número de tu CUIT
+
+Si tu CUIT termina en **8 o 9** y sos responsable inscripto, el IVA de noviembre vence el **miércoles 23/12/2026**, igual que el ingreso diferido de micro y pequeñas empresas y el IVA agropecuario.
+
+Las demás terminaciones mantienen su fecha. La [página de vencimientos de ARCA](https://www.argentina.gob.ar/arca/vencimientos) muestra, para el IVA de noviembre: 0 y 1, el 18/12; 2 y 3, el 21/12; 4 y 5, el 22/12; 6 y 7, el 23/12.
+
+**Ojo con el 24.** Al 16/12/2026, esa página todavía muestra el **24/12/2026** para el IVA de las CUIT terminadas en 8 y 9, la fecha original. En cambio, la [agenda de vencimientos de ARCA](https://seti.afip.gob.ar/av/viewVencimientosSuplemento.do), actualizada al 15/12/2026, ya muestra el 23/12 para los impuestos a los cigarrillos (operaciones del 11 al 20/12) y el segundo anticipo de combustibles. Si un calendario todavía muestra el 24, la fecha que rige es la de la RG 5934/2026: el **23**.
+
+**Qué no cambia.** La resolución solo nombra esas seis obligaciones. [Rankia](https://www.rankia.com.ar/noticias/fiscalidad/7585916-arca-adelanta-vencimientos-si-cuit-termina-8-9-iva-noviembre-vence-miercoles-23-diciembre) señala que no nombra el monotributo ni los aportes de autónomos y que no toca los impuestos provinciales; [Contadores en Red](https://contadoresenred.com/arca-adelanta-al-23-de-diciembre-determinados-vencimientos/) resume que las restantes fechas del calendario se mantienen sin cambios. Según ARCA, el monotributo de diciembre vence el 21/12/2026. Los ingresos brutos tienen el calendario de cada provincia o de Convenio Multilateral: revisá el de tu empresa.
+
+## Pasos 1 y 2: una sola lista de vencimientos, con la terminación de CUIT
+
+El problema no suele ser la fecha en sí, sino que está repartida: una en el calendario del estudio, otra en un mail, otra en la cabeza de quien lleva administración.
+
+**Paso 1: juntá todo en una sola lista.** En una planilla, sumá las obligaciones de ARCA de diciembre y principios de enero, con el 23/12 donde corresponda, y los ingresos brutos de tu provincia o de Convenio Multilateral. Si una fecha no coincide entre fuentes, consultá a tu contador.
+
+**Paso 2: marcá a qué CUIT le toca cada fecha.** Si administrás más de una CUIT, poné una columna por CUIT, así cada aviso sale con la fecha de su terminación.
+
+Columnas mínimas: obligación, período, terminación de CUIT, vencimiento, quién presenta, quién paga, saldo chequeado y confirmado.
+
+## Pasos 3 y 4: avisos con anticipación a quien presenta y a quien paga
+
+**Paso 3: programá los avisos con anticipación.** Por ejemplo, uno unos días antes y otro el día anterior; la anticipación la define cada empresa. Lo importante es que salgan solos.
+
+**Paso 4: que llegue a quien presenta y a quien paga.** Muchas veces son personas distintas: el contador o el estudio presenta, y el dueño o administración paga. Si el aviso le llega a uno solo, el otro puede enterarse tarde.
+
+Cada aviso dice la obligación y el período, la fecha según tu CUIT, quién presenta, quién paga y qué falta. El canal puede ser el que ya usan: mail, calendario compartido o WhatsApp interno.
+
+**Ejemplo ilustrativo.** Es un caso inventado para mostrar el formato, no un cliente de Nimbo. Una pyme con CUIT terminada en 9 podría programar estos avisos:
+
+| Cuándo | A quién | Mensaje (ejemplo) |
+| --- | --- | --- |
+| Viernes 18/12 | Administración y contador | «IVA de noviembre: vence el miércoles 23/12 (RG 5934/2026). Contador: ¿necesitás algo? Administración: revisá el saldo.» |
+| Martes 22/12 | Quien paga y contador | «Mañana vence el IVA de noviembre. ¿Está presentada la DDJJ? ¿Está hecho el pago?» |
+| Miércoles 23/12, a la mañana | Quien presenta y quien paga | «Hoy vence el IVA de noviembre. Confirmá presentación y pago, y guardá los comprobantes.» |
+| Si nadie confirmó | Los mismos, más el dueño | «Todavía no hay confirmación del IVA de noviembre. ¿Se presentó y se pagó?» |
+
+## Paso 5: chequeá que haya saldo antes de la fecha
+
+Un aviso a tiempo no sirve si el día del vencimiento no hay fondos. Conviene mirar el saldo disponible unos días antes, en el primer aviso, y no el mismo 23. Si no alcanza, hay margen para decidir cómo cubrirlo; eso lo decide una persona.
+
+Para ver qué entró y qué salió, ayuda tener la cuenta conciliada: mirá la guía de [conciliación bancaria automática con IA](/blog/conciliacion-bancaria-automatica-ia-pyme). Y un flujo de caja proyectado te muestra los pagos que se vienen antes de que lleguen.
+
+## Paso 6: confirmá que se presentó y se pagó
+
+La alerta no termina cuando se manda: termina cuando alguien confirma que la declaración se presentó y que el pago se hizo, y quedan guardados el acuse y el comprobante. Definí quién confirma y dónde lo anota, y si en un horario definido nadie confirmó, que el aviso se repita, incluso a otra persona. Presentar o pagar fuera de término puede traer multas e intereses, así que conviene cerrar el circuito antes de la fecha.
+
+## Qué se puede hacer automático y qué hace una persona
+
+| Tarea | Qué puede hacer solo el sistema | Qué hace una persona |
+| --- | --- | --- |
+| Armar la lista de vencimientos | Mostrar las fechas cargadas para tu CUIT | Cargar o revisar las fechas contra la RG y el calendario de ARCA y de IIBB |
+| Avisar con anticipación | Mandar el aviso en la fecha programada | Definir con cuánta anticipación |
+| Avisar a quien presenta y a quien paga | Mandar a los destinatarios definidos | Definir quiénes son |
+| Chequear saldo | Mostrar el saldo o avisar si no alcanza | Decidir cómo cubrirlo |
+| Confirmar presentación y pago | Volver a avisar si nadie confirmó | Presentar, pagar y confirmar |
+| Guardar comprobantes | Archivar el acuse en una carpeta | Revisar que esté |
+
+El sistema avisa, ordena y recuerda; una persona decide y ejecuta lo que tiene consecuencias. Ese criterio aplicado a un agente está en [agentes de IA](/agentes-de-ia).
+
+## Qué ya hacen los calendarios y los sistemas de gestión
+
+[Errepar](https://documento.errepar.com/actualidad/arca-adelanta-al-23-de-diciembre-vencimientos-impositivos-previstos-para-fines-de-2026-20261211091304631) y [Contadores en Red](https://contadoresenred.com/arca-adelanta-al-23-de-diciembre-determinados-vencimientos/) publicaron el 11/12/2026 la tabla con las fechas originales y las nuevas, y hay calendarios fiscales online, como [GenioContable](https://geniocontable.com/vencimientos/mes/2026-12). Algunos sistemas de gestión ya muestran el calendario por CUIT: según su ayuda, [Xubio](https://ayuda.xubio.com/es-ar/como-configuro-los-impuestos-de-mi-empresa/) calcula los vencimientos por número de CUIT y los exporta a Excel, y [Finnegans](https://bc.finneg.com/t/portal-de-impuestos-calendario-de-vencimientos-y-suscripciones/7281) muestra los próximos vencimientos según la terminación de CUIT y permite recordatorios por mail a un equipo.
+
+Lo que suele quedar en manos de la empresa es el circuito completo: lista única, destinatarios, saldo y confirmación. En [automatización e integración](/automatizacion-e-integracion) contamos cómo trabaja Nimbo conectando sistemas y automatizando avisos y tareas repetitivas.
+
+## Checklist: no perder un vencimiento en diciembre
+
+- [ ] Mirá el último número de tu CUIT.
+- [ ] Si termina en 8 o 9 y sos responsable inscripto, anotá el IVA de noviembre el **23/12/2026**.
+- [ ] Revisá si alguna de las otras cinco obligaciones de la RG te alcanza.
+- [ ] Sumá los ingresos brutos de tu provincia o de Convenio Multilateral con su propio calendario.
+- [ ] Juntá todo en una sola lista.
+- [ ] Programá avisos con anticipación.
+- [ ] Que el aviso llegue a quien presenta y a quien paga.
+- [ ] Chequeá el saldo disponible unos días antes.
+- [ ] Confirmá que se presentó y se pagó, y guardá el comprobante.
+- [ ] Ante cualquier duda, consultá a tu contador.
+
+## En resumen
+
+La RG 5934/2026 adelantó al miércoles 23/12/2026 seis obligaciones que vencían el 24 o el 29, como excepción para diciembre. Para la mayoría de las pymes, lo que importa es el IVA de noviembre de las CUIT terminadas en 8 y 9. Monotributo, autónomos e ingresos brutos no cambian, y si un calendario todavía muestra el 24 para esas obligaciones, rige el 23. Con una sola lista, avisos con anticipación a quien presenta y a quien paga, el saldo chequeado y una confirmación final, la fecha no depende de que alguien se acuerde.
+
+Para ver qué parte de tus avisos de vencimiento se puede automatizar, pedí un **[diagnóstico de 20 minutos, sin cargo](/diagnostico)**.
+
+## Preguntas frecuentes
+
+### ¿Qué vencimientos de ARCA pasaron al 23 de diciembre de 2026?
+
+La RG 5934/2026 (BO 11/12/2026) fijó el miércoles 23/12/2026 para seis obligaciones que vencían el 24 o el 29: el IVA de noviembre (régimen general, micro y pequeñas empresas y actividad agropecuaria) de las CUIT terminadas en 8 y 9, los impuestos a los cigarrillos de fabricantes e importadores por las operaciones del 11 al 20/12 y el segundo anticipo de diciembre de los impuestos a los combustibles y al dióxido de carbono.
+
+### Si mi CUIT termina en 8 o 9, ¿cuándo vence el IVA de noviembre?
+
+El miércoles 23 de diciembre de 2026, un día antes de la fecha original (24/12), según la RG 5934/2026. Si tenés dudas sobre tu caso, confirmalo con tu contador.
+
+### ¿Cambia el monotributo o ingresos brutos?
+
+No por esta resolución. La RG 5934/2026 solo nombra las seis obligaciones de su artículo 1, y tampoco cambia los aportes de autónomos. Los ingresos brutos tienen el calendario de cada provincia o de Convenio Multilateral.
+
+### ¿Cómo armo un recordatorio automático de vencimientos impositivos?
+
+Juntá en una sola lista los vencimientos de ARCA y de IIBB con la fecha que corresponde a tu terminación de CUIT, programá avisos con anticipación para quien presenta y quien paga, chequeá el saldo antes de la fecha y pedí confirmación de que se presentó y se pagó.
+
+### ¿A quién le tiene que llegar la alerta?
+
+A quien presenta la declaración (el contador o el estudio) y a quien hace el pago.
+
+### ¿Cómo sé que la declaración se presentó y se pagó?
+
+Cuando alguien lo confirma y queda guardado el acuse o el comprobante. Si nadie confirma, conviene que el aviso se repita.
+    `.trim(),
+  },
+
+  {
+    slug: 'rappi-lina-agente-ia-restaurantes',
+    title: 'Rappi te da un agente de IA gratis (LINA): ¿alcanza para tu restaurante?',
+    description:
+      'LINA es el agente de IA gratis de Rappi para restaurantes: cambiás menús y campañas por WhatsApp o web. Qué resuelve dentro de Rappi y qué sigue afuera.',
+    date: '2026-12-16',
+    category: 'Automatización & IA',
+    readTime: '9 min',
+    content: `
+## Respuesta corta
+
+Se te termina un plato en pleno turno y la app de Rappi lo sigue ofreciendo: así abre [Nelbytes](https://nelbytes.com/rappi-lina-restaurantes-whatsapp-argentina/) su nota sobre LINA. Para acortar esa espera, el 9 de diciembre de 2026 Rappi lanzó LINA, un agente de IA gratis para sus restaurantes aliados, disponible en Argentina.
+
+Lo primero que conviene aclarar: **LINA la usás vos como restaurante, no tus clientes**. Sirve para gestionar tu local dentro de Rappi (cambiar el menú, sumar productos, ajustar horarios o gestionar campañas) por WhatsApp o por la web. No atiende a los comensales ni toma sus pedidos.
+
+**Puntos clave**
+
+- **Qué es:** un agente de IA de Rappi para restaurantes aliados, lanzado el 9/12/2026, sin costo y disponible en Argentina. Funciona por WhatsApp y por la web, las 24 horas.
+- **Quién la usa:** el dueño o quien administra el local. El cliente final sigue pidiendo por la app de Rappi como siempre.
+- **Cifras de Rappi:** según la empresa, una actualización de menú que podía tardar hasta tres días se resuelve en unos 15 minutos, y LINA resuelve sola el 75% de las solicitudes que atiende.
+- **Qué no hace:** no toma pedidos de tus clientes, no atiende tu WhatsApp ni tu Instagram y no toca la carta impresa, la caja ni otras apps, según lo anunciado.
+- **Cuándo alcanza:** si querés manejar tu local en Rappi más rápido, LINA te alcanza. Si querés pedidos directos, reservas o conexión con tu sistema, hace falta algo más.
+
+¿Querés ver qué conviene dejarle a la herramienta de la plataforma y qué a un canal propio? Lo charlamos en un **[diagnóstico de 20 minutos, sin cargo](/diagnostico)**.
+
+*Información verificada el 16 de diciembre de 2026.*
+
+## Qué es LINA de Rappi y cómo funciona
+
+Según el [comunicado de Rappi](https://cdn.uc.assets.prezly.com/02a315f3-df05-4307-a7b1-5ad1d56a14a9/-/inline/no/Rappi_Dic2026_Lanzamiento%20LINA.pdf) del 9 de diciembre de 2026, LINA es su «primera solución de inteligencia artificial agéntica desarrollada para comercios aliados». Permite a los restaurantes actualizar menús, incorporar productos y gestionar campañas, las 24 horas y sin costo, desde WhatsApp o la web. Está disponible en ocho países de América Latina, incluida Argentina, como informó [Canal-AR](https://www.canal-ar.com.ar/34722-Rappi-lanza-LINA-un-agente-de-IA-gratuito-para-que-los-restaurantes-gestionen-menus-y-campanas.html).
+
+Según Rappi, la desarrolló un equipo interno de 11 ingenieros, pensada sobre todo para los micro, pequeños y medianos restaurantes: más de 100.000 unidades de negocio en la plataforma.
+
+**¿Qué significa «agéntica»?** Que no solo responde preguntas: ejecuta la tarea. Según [Zirene](https://zirene.com.ar/inteligencia-artificial/rappi-lina-asistente-inteligencia-artificial-restaurantes-whatsapp-menus-campanas-paulo-rebolledo-coo), el dueño escribe lo que necesita, por ejemplo un cambio de horario, el asistente pide confirmación y deja la modificación hecha en la plataforma.
+
+**Ojo con el canal.** Que LINA funcione por WhatsApp no quiere decir que tus clientes te pidan por ahí. Quien le escribe a LINA es el restaurante. Nelbytes lo resume bien: está pensada para quienes administran comercios dentro de Rappi.
+
+**Cómo se activa.** En las fuentes que revisamos no está publicado el paso a paso para empezar a usarla. [ENTER.CO](https://www.enter.co/chips-bits/apps-software/lina-la-nueva-ia-de-rappi-que-permite-actualizar-menus-en-15-minutos-y-sin-costo/) aclara que el local tiene que estar registrado como restaurante aliado. Para saber cómo acceder, consultá con Rappi.
+
+Rappi presentó a LINA como «el primer paso» y anunció un asistente personal para consumidores, previsto para los próximos meses. Es otra cosa, todavía no está disponible y no hay que confundirlo con LINA.
+
+## Qué podés hacer con LINA
+
+Todo lo que hace LINA pasa en el catálogo y la operación de tu local dentro de Rappi:
+
+| Tarea | ¿La hace LINA? | Fuente |
+| --- | --- | --- |
+| Actualizar el menú en Rappi (precios, platos que se terminaron) | Sí, dentro de Rappi | Comunicado de Rappi; Canal-AR |
+| Incorporar productos nuevos al catálogo de Rappi | Sí, dentro de Rappi | Comunicado de Rappi; Canal-AR |
+| Gestionar campañas en Rappi | Sí, dentro de Rappi | Comunicado de Rappi; Canal-AR |
+| Cambiar horarios de operación | Sí, según el ejemplo que muestra Zirene | Zirene |
+| Sugerir promociones o ajustes de horarios | Lo mencionan algunos medios, no el comunicado de Rappi | Nelbytes; El Ecosistema Startup |
+| Usarla por WhatsApp o por la web, las 24 horas y sin costo | Sí | Comunicado de Rappi |
+
+Sobre las sugerencias, conviene ir con cuidado. Nelbytes y [El Ecosistema Startup](https://ecosistemastartup.com/rappi-lanza-lina-ia-gratis-para-100-000-restaurantes/) dicen que LINA también puede sugerir promociones, identificar lo más vendido o proponer ajustes de horarios, pero el comunicado de Rappi no lo menciona. Y Nelbytes marca una diferencia útil: corregir un precio que ya decidiste ahorra un trámite, pero aceptar una campaña donde Rappi y el local comparten el costo supone mirar cuánto pone cada parte y tu margen.
+
+### Las cifras de Rappi, con su fuente
+
+| Dato | Qué dice Rappi | Fuente |
+| --- | --- | --- |
+| Tiempo de actualización de menú | De hasta tres días a unos 15 minutos | Comunicado de Rappi, 9/12/2026 |
+| Resolución automática | 75% de las solicitudes que atiende | Comunicado de Rappi |
+| Satisfacción | 4,3 sobre 5 | Comunicado de Rappi |
+| Alcance | Ocho países de América Latina, incluida Argentina; más de 100.000 unidades de negocio micro, pequeñas y medianas | Comunicado de Rappi; Canal-AR |
+| Desarrollo | Equipo interno de 11 ingenieros | Comunicado de Rappi |
+
+Son datos de la propia Rappi: como señala Nelbytes, no hay una medición independiente publicada ni un desglose por país.
+
+## Lo que LINA no hace: tu restaurante fuera de Rappi
+
+Tu restaurante también vive en tu WhatsApp, tu Instagram, el salón, la carta, la caja, otras apps y el stock de insumos. Según lo anunciado, eso queda afuera de LINA. Decimos «según lo anunciado» porque Rappi la presentó como un primer paso.
+
+| Necesidad del restaurante | ¿La cubre LINA? | Qué haría falta |
+| --- | --- | --- |
+| Que tus clientes pidan directo por tu WhatsApp o Instagram | No: LINA la usa el restaurante, no el cliente | Un agente o bot propio en tu WhatsApp o Instagram |
+| Carta impresa o menú QR del salón | No (Nelbytes) | Actualizarla aparte, o desde una sola fuente |
+| Sistema de caja o comandas | No (Nelbytes) | Integración con tu sistema |
+| Menú en otras apps (por ejemplo, PedidosYa) | No. Nelbytes: los menús de otras aplicaciones quedan por separado | Gestión en cada plataforma |
+| Reservas de mesa | No figura en lo anunciado | Agenda o agente propio conectado a tus reservas |
+| Reseñas de Google o de la app | No figura en lo anunciado | Un proceso propio de respuesta |
+| Stock de insumos y costo por plato | No figura en lo anunciado | Tu sistema de gestión o planilla |
+
+**¿Y tomar pedidos por WhatsApp con IA?** Es la pregunta del canal propio del restaurante, y LINA no la responde: por WhatsApp le escribís vos a LINA, no tus clientes. Para que tus clientes pidan directo por tu WhatsApp, necesitás otra herramienta o un agente propio. La diferencia entre el agente de una plataforma y uno conectado a lo tuyo la explicamos en [el agente de IA de Meta en WhatsApp o uno conectado a tu sistema](/blog/agente-de-ia-de-meta-whatsapp-vs-agente-integrado).
+
+**¿PedidosYa tiene algo parecido?** No encontramos un anuncio verificado de un asistente equivalente de PedidosYa para restaurantes en Argentina. No lo afirmamos en un sentido ni en el otro.
+
+## ¿Te alcanza LINA o necesitás un agente propio?
+
+Depende de dónde esté tu problema:
+
+| Tu situación | Qué conviene |
+| --- | --- |
+| Vendés sobre todo por Rappi y lo que te molesta es tardar en cambiar precios o pausar platos | LINA te alcanza: es gratis y está pensada para eso |
+| Recibís muchos pedidos o consultas por tu propio WhatsApp o Instagram | LINA no lo cubre: evaluá un agente propio en ese canal |
+| Tenés salón y tomás reservas por WhatsApp o por teléfono | LINA no lo cubre: una agenda o un agente de reservas |
+| Tenés varios canales y cada uno tiene precios o disponibilidad distinta | Un agente o sistema conectado a una sola fuente de datos |
+| Querés saber cuánto te cuesta cada plato o qué insumos se están terminando | Tu sistema de gestión; LINA no ve tus insumos |
+
+**Ejemplo ilustrativo** (situación inventada, no un caso de cliente): si a una casa de comidas se le agota un plato y sigue publicado en Rappi, LINA le sirve para pausarlo. Si sus mensajes de WhatsApp del mediodía quedan sin respuesta, LINA no cambia nada.
+
+Nimbo trabaja con [agentes de IA](/agentes-de-ia) y con [automatización e integración](/automatizacion-e-integracion) conectadas a los canales y sistemas de pymes argentinas.
+
+## Si sumás un agente propio: que todos digan lo mismo
+
+Si terminás con LINA para Rappi y un bot en tu WhatsApp, conviene que precios, productos disponibles y horarios salgan de **una sola fuente**. Si cada herramienta tiene su copia de la carta, tarde o temprano una va a ofrecer algo agotado o a un precio viejo.
+
+## Qué ya cubren otros
+
+LINA tuvo cobertura desde el lanzamiento: [Canal-AR](https://www.canal-ar.com.ar/34722-Rappi-lanza-LINA-un-agente-de-IA-gratuito-para-que-los-restaurantes-gestionen-menus-y-campanas.html) (9/12), [Nelbytes](https://nelbytes.com/rappi-lina-restaurantes-whatsapp-argentina/) (10/12), [Zirene](https://zirene.com.ar/inteligencia-artificial/rappi-lina-asistente-inteligencia-artificial-restaurantes-whatsapp-menus-campanas-paulo-rebolledo-coo) (12/12) y [Revista Mercado](https://mercado.com.ar/tecnologia/rappi-presento-lina-asistente-de-ia-para-restaurantes-aliados-y-designo-nuevo-coo) (14/12), además de [El Ecosistema Startup](https://ecosistemastartup.com/rappi-lanza-lina-ia-gratis-para-100-000-restaurantes/) y [ENTER.CO](https://www.enter.co/chips-bits/apps-software/lina-la-nueva-ia-de-rappi-que-permite-actualizar-menus-en-15-minutos-y-sin-costo/). Nelbytes es la que mejor marca hasta dónde llega. Sobre pedidos directos, [Botias](https://botias.io/blog/bot-whatsapp-para-restaurantes-argentina-2026) y [SODI](https://sodi.com.ar/blog/automatizar-whatsapp-restaurantes) tienen guías de bots de WhatsApp para restaurantes, y [Tiki](https://www.tiki.ar/) presenta un asistente de restaurante con IA que, según su web, recibirá pedidos por WhatsApp desde enero de 2027.
+
+Lo que suma esta guía es juntar la novedad de LINA con la pregunta práctica del dueño: qué te resuelve dentro de Rappi y qué sigue quedando en tus manos fuera de la app.
+
+## Checklist: cómo sacarle provecho a LINA y decidir qué falta
+
+- [ ] **Restaurante aliado.** Confirmá que tu local está registrado como aliado de Rappi y consultá cómo acceder a LINA.
+- [ ] **Primera prueba.** Probá LINA con lo que hace: pausar un plato que se terminó, cambiar un precio, sumar un producto.
+- [ ] **Control del cambio.** Después de cada cambio, fijate que se haya aplicado al producto correcto y en cuánto tiempo se ve en la app.
+- [ ] **Campañas y margen.** Si aceptás una campaña, mirá cuánto pone cada parte y cómo queda tu margen.
+- [ ] **Consultas por fuera.** Anotá qué consultas de clientes te llegan por fuera de Rappi (WhatsApp, Instagram, reservas) y quién las responde hoy.
+- [ ] **Mismos datos en todos lados.** Revisá si tu carta, tu caja y las otras apps tienen los mismos precios y productos que Rappi.
+- [ ] **Decisión.** Si hay diferencias o consultas sin responder fuera de Rappi, evaluá un agente propio conectado a tus canales y a tu sistema.
+
+## En resumen
+
+LINA es una buena noticia para quien administra un restaurante en Rappi: gratis, las 24 horas, por WhatsApp o por la web. Pero la usás vos, no tus clientes, y trabaja dentro de Rappi. Si necesitás atender pedidos directos, reservas o conectar tu carta con tu caja y tu sistema, hace falta algo más. Para ver qué te conviene en tu caso, pedí un **[diagnóstico de 20 minutos, sin cargo](/diagnostico)**.
+
+## Preguntas frecuentes
+
+### ¿Qué es LINA de Rappi?
+
+Un agente de IA de Rappi para sus restaurantes aliados, lanzado el 9/12/2026, que permite actualizar menús, incorporar productos y gestionar campañas dentro de Rappi, por WhatsApp o web, sin costo.
+
+### ¿LINA es gratis?
+
+Sí. Según Rappi, está disponible sin costo para los restaurantes aliados en ocho países de América Latina, incluida Argentina.
+
+### ¿LINA atiende a mis clientes o la uso yo como restaurante?
+
+La usás vos: el dueño o quien administra el restaurante, para gestionar su local en Rappi. Los clientes siguen pidiendo por la app de Rappi.
+
+### ¿Qué puedo hacer con LINA?
+
+Según Rappi, actualizar menús, incorporar productos y gestionar campañas dentro de la plataforma. Zirene muestra también un ejemplo de cambio de horario, y algunos medios mencionan sugerencias de promociones.
+
+### ¿LINA sirve para tomar pedidos por WhatsApp o Instagram?
+
+No para los pedidos de tus clientes. WhatsApp es el canal por el que el restaurante le pide cambios a LINA. Para recibir pedidos directos hace falta otra herramienta o un agente propio.
+
+### ¿LINA actualiza mi carta impresa, mi caja o PedidosYa?
+
+No, según lo anunciado. Según Nelbytes, su alcance se limita a lo publicado en Rappi: la carta impresa, la caja y otras apps quedan por separado.
+
+### ¿Cuándo me alcanza LINA y cuándo me conviene un agente propio?
+
+Si necesitás administrar tu local dentro de Rappi (precios, productos, campañas), LINA te alcanza. Si necesitás pedidos directos, reservas o conexión con tu caja o stock, conviene evaluar un agente propio.
+
+### ¿PedidosYa tiene algo parecido?
+
+No encontramos un anuncio verificado de un asistente equivalente de PedidosYa para restaurantes en Argentina.
+    `.trim(),
+  },
+  {
     slug: 'imputar-cobranzas-automaticamente-una-transferencia-varias-facturas',
     title: 'Un cliente te paga cinco facturas con una sola transferencia: cómo imputar las cobranzas automáticamente (con retenciones y sin imputar mal)',
     description:
