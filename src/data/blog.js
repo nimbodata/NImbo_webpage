@@ -155,6 +155,373 @@ Cuando alguien lo confirma y queda guardado el acuse o el comprobante. Si nadie 
   },
 
   {
+    slug: 'whatsapp-prohibe-asistentes-ia-proposito-general-pymes',
+    title: 'WhatsApp sacó de su API a los asistentes de IA de propósito general: ¿afecta al agente de IA de tu pyme?',
+    description:
+      '¿Tu bot de WhatsApp puede dejar de funcionar? Qué prohíbe Meta, qué sigue permitido para una pyme argentina y qué revisar en tu agente y con tu proveedor.',
+    date: '2026-12-17',
+    category: 'Automatización & IA',
+    readTime: '8 min',
+    content: `
+## Respuesta corta
+
+Leés que «WhatsApp sacó a las IA» y, si tu pyme tiene un agente que contesta pedidos, turnos o presupuestos, te preguntás si va a dejar de responder.
+
+**Respuesta corta:** en principio, no, si el agente está al servicio de tu negocio. La regla de Meta, que rige para los proveedores existentes desde el **15 de enero de 2026**, apunta a los **asistentes de IA de propósito general**: servicios donde lo que se ofrece es la IA misma, como un «ChatGPT por WhatsApp» que responde cualquier cosa. La IA que un negocio usa para atender a sus clientes es «incidental o accesoria». El 14 de diciembre de 2026 no empezó ninguna prohibición nueva: ese día [Instinct, un asistente personal, dejó de funcionar en WhatsApp](https://www.infobae.com/tecno/2026/12/13/meta-bloqueara-desde-el-14-de-diciembre-a-asistentes-de-ia-rivales-en-whatsapp-en-la-mayoria-de-los-paises/) en la mayoría de los países.
+
+**Puntos clave**
+
+- **La regla no es nueva:** desde el 15/1/2026, la [documentación de Meta](https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing/ai-providers) indica que los proveedores de IA solo pueden ofrecer asistentes de propósito general donde Meta está obligada por ley.
+- **El 14/12/2026** Instinct dejó de atender por WhatsApp en la mayoría de los países. Twin tiene plazo hasta el 4/1/2027 fuera de los mercados exceptuados.
+- **Tu agente de negocio sigue permitido, en principio,** si la IA es accesoria: pedidos, turnos, presupuestos o soporte de tu empresa.
+- **Excepciones para los asistentes generales:** Espacio Económico Europeo (incluida Italia), Brasil, Turquía y, desde el 15/12/2026, el Reino Unido. **Argentina no está**, pero eso no afecta al agente de tu negocio.
+- **Meta decide caso por caso,** a su discreción, qué cuenta como «funcionalidad principal».
+
+¿Tu agente está bien acotado a las tareas de tu negocio? Lo vemos en un **[diagnóstico de 20 minutos, sin cargo](/diagnostico)**.
+
+*Información verificada el 17 de diciembre de 2026. Explica una política comercial de Meta; no es asesoramiento legal. Ante un caso dudoso, consultá a tu proveedor o a un abogado.*
+
+## Qué pasó con los asistentes de IA en WhatsApp (y desde cuándo)
+
+| Fecha | Qué pasó | Fuente |
+| --- | --- | --- |
+| 15/10/2025 | Meta cambia los términos de la API de WhatsApp Business y suma la sección de «AI Providers» (proveedores de IA) | [TechCrunch](https://techcrunch.com/2025/10/18/whatssapp-changes-its-terms-to-bar-general-purpose-chatbots-from-its-platform/); [Infobae](https://www.infobae.com/tecno/2026/12/13/meta-bloqueara-desde-el-14-de-diciembre-a-asistentes-de-ia-rivales-en-whatsapp-en-la-mayoria-de-los-paises/) |
+| 15/1/2026 | La restricción se aplica a los proveedores existentes; ChatGPT, Copilot y Perplexity dejan WhatsApp en la mayoría de los países | [Meta](https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing/ai-providers); [TechCrunch](https://techcrunch.com/2025/10/18/whatssapp-changes-its-terms-to-bar-general-purpose-chatbots-from-its-platform/); [Infobae](https://www.infobae.com/tecno/2026/01/14/whatsapp-elimina-a-chatgpt-y-copilot-dejaran-de-funcionar-desde-el-15-de-enero/) |
+| 4/12/2026 | Meta le da a Twin 30 días, hasta el 4/1/2027, para dejar de enviar mensajes libres fuera del Espacio Económico Europeo, Turquía y Brasil | [ppc.land](https://ppc.land/meta-gives-ai-startup-twin-30-days-to-stop-whatsapp-chats-in-most-markets/) |
+| 10/12/2026 | El fundador de Instinct anuncia que el 14/12 Meta restringe a los asistentes personales; Instinct sigue en Europa, Brasil y Turquía | [Engadget](https://www.engadget.com/2342919/meta-is-banning-instinct-from-whatsapp-in-the-us-and-most-other-countries-founder-says/) |
+| 14/12/2026 | Instinct deja de atender por WhatsApp en la mayoría de los países; la autoridad de competencia británica (CMA) impone medidas cautelares | [Infobae](https://www.infobae.com/tecno/2026/12/13/meta-bloqueara-desde-el-14-de-diciembre-a-asistentes-de-ia-rivales-en-whatsapp-en-la-mayoria-de-los-paises/); [GOV.UK](https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp) |
+| 15/12/2026 | Meta suma al Reino Unido a los mercados donde se permiten los proveedores de IA | [Meta](https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing/ai-providers) |
+| 4/1/2027 | Vence el plazo de Twin | [ppc.land](https://ppc.land/meta-gives-ai-startup-twin-30-days-to-stop-whatsapp-chats-in-most-markets/); [Infobae](https://www.infobae.com/tecno/2026/12/13/meta-bloqueara-desde-el-14-de-diciembre-a-asistentes-de-ia-rivales-en-whatsapp-en-la-mayoria-de-los-paises/) |
+
+ChatGPT, Copilot y Perplexity son antecedentes de enero. Instinct y Twin son la aplicación de la misma regla a asistentes nuevos: según [Engadget](https://www.engadget.com/2342919/meta-is-banning-instinct-from-whatsapp-in-the-us-and-most-other-countries-founder-says/), el fundador de Instinct escribió que «el 14 de diciembre, Meta restringe cómo pueden usar WhatsApp los asistentes personales». No encontramos una fuente que diga que Twin ya dejó WhatsApp; tiene plazo hasta el 4/1/2027.
+
+## Qué dice exactamente la regla de Meta
+
+La regla está en la **sección 4.7, «AI Providers»**, de los [términos de la solución de WhatsApp Business](https://www.whatsapp.com/legal/business-solution-terms) (última modificación: 23/9/2026). En criollo:
+
+- **Qué prohíbe:** que los proveedores de IA usen la plataforma de WhatsApp Business cuando esas tecnologías son «la funcionalidad principal (en lugar de incidental o accesoria)» de lo que se ofrece.
+- **Quién decide:** Meta, «a su entera discreción».
+- **Excepción por país:** esas tecnologías pueden ofrecerse en ciertos países.
+- **Proveedores contratados:** un negocio puede contratar a un proveedor de IA como su proveedor de soluciones, pero no puede dejar que los datos de la plataforma se usen para entrenar modelos de IA, salvo para ajustar un modelo de uso exclusivo de ese negocio.
+
+Para una pyme, lo que importa no es si tu agente usa IA, sino **para qué la usa**: si atiende pedidos, turnos o consultas sobre tu servicio, la IA cumple una función de apoyo; si lo que se ofrece es conversar con la IA sobre cualquier tema, es el servicio principal.
+
+Según [TechCrunch](https://techcrunch.com/2025/10/18/whatssapp-changes-its-terms-to-bar-general-purpose-chatbots-from-its-platform/) (2025), Meta confirmó que el cambio no afecta a las empresas que usan IA para atender a sus clientes, y dio como ejemplo una empresa de viajes con un bot de atención. [Infobae](https://www.infobae.com/tecno/2026/12/13/meta-bloqueara-desde-el-14-de-diciembre-a-asistentes-de-ia-rivales-en-whatsapp-en-la-mayoria-de-los-paises/) (13/12/2026) lo dice así: «La restricción no afecta a los chats entre personas ni a las empresas que usan IA de forma accesoria, como una aerolínea que responde consultas de pasajeros».
+
+**El matiz:** como Meta decide a su discreción, esto no es una garantía de que ningún agente de negocio pueda tener problemas. Meta no publicó una lista oficial de bots permitidos, como señala [whasp](https://whasp.ai/es/blog/bot-ia-permitido-api-whatsapp-business).
+
+## Permitido vs. prohibido: ejemplos para tu pyme
+
+| Caso | ¿Permitido? | Por qué |
+| --- | --- | --- |
+| Agente de tu tienda que responde sobre pedidos, envíos y stock | Sí, en principio | La IA atiende a los clientes de tu negocio; es accesoria |
+| Agente que agenda turnos en un consultorio, peluquería o taller | Sí, en principio | La IA hace una tarea del negocio |
+| Agente que arma presupuestos con tu lista de precios | Sí, en principio | El servicio es el de tu empresa |
+| Bot de soporte o preguntas frecuentes de tu empresa | Sí, en principio | Atención al cliente automatizada (el tipo de uso que Meta citó como ejemplo) |
+| Un «ChatGPT por WhatsApp» que responde cualquier tema | No, salvo en los mercados exceptuados | La IA es el servicio principal |
+| Asistente personal de terceros que reserva, compra o gestiona tareas del usuario (como Instinct o Twin) | No en la mayoría de los países, incluida Argentina | Asistente de propósito general o agente personal de terceros |
+
+La tabla es una lectura de la sección 4.7 y de lo dicho por Meta y la prensa; no es una lista oficial de Meta, que decide caso por caso. Son ejemplos de tipos de agente, no de clientes.
+
+Para comparar opciones, mirá [el agente de IA de Meta en WhatsApp o uno conectado a tu sistema](/blog/agente-de-ia-de-meta-whatsapp-vs-agente-integrado) y [agentes de IA vs. chatbots](/blog/agentes-de-ia-vs-chatbots).
+
+## ¿En qué países cambia? Excepciones por región
+
+En algunos mercados, los reguladores obligaron a Meta a permitir los asistentes de propósito general. Según la [documentación de Meta](https://developers.facebook.com/documentation/business-messaging/whatsapp/pricing/ai-providers), actualizada el 15/12/2026:
+
+| Mercado | ¿Se permiten asistentes de propósito general? | Detalle |
+| --- | --- | --- |
+| Espacio Económico Europeo (29 países de la lista, más Italia aparte) | Sí | Desde el 11/3/2026 |
+| Italia | Sí | Desde el 16/2/2026 |
+| Brasil | Sí | Desde el 11/3/2026 |
+| Turquía | Sí | Desde el 15/10/2026 |
+| Reino Unido | Sí | Desde el 15/12/2026, después de las medidas cautelares de la CMA del 14/12/2026 ([GOV.UK](https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp)) |
+| Argentina y el resto de América Latina hispanohablante | No figuran en la lista | Rige la restricción para los asistentes generales |
+
+**Ojo con «Europa».** Cuando los medios dicen que Instinct sigue en «Europa», en rigor se trata del **Espacio Económico Europeo**: la Unión Europea más Islandia, Liechtenstein y Noruega. El Reino Unido no es parte del EEE y se sumó por separado; Suiza no figura en la lista.
+
+**Para tu pyme en Argentina:** las excepciones son para los asistentes de propósito general. El agente de un negocio que atiende a sus clientes no depende de esta lista.
+
+## Si usabas un asistente de IA de terceros por WhatsApp
+
+**Si eras usuario de un asistente personal como Instinct,** según [Infobae](https://www.infobae.com/tecno/2026/12/13/meta-bloqueara-desde-el-14-de-diciembre-a-asistentes-de-ia-rivales-en-whatsapp-en-la-mayoria-de-los-paises/), su fundador anunció que se podía seguir con la memoria y las tareas pendientes en Telegram, Signal, la app de mensajes de Android (por RCS, en Estados Unidos) o la app propia de Instinct para Android, con una versión para iPhone en acceso anticipado.
+
+**Si tu pyme armó parte de su atención sobre un asistente general de terceros,** preguntale al proveedor si su servicio entra en la definición de «AI Provider» de la sección 4.7, cómo lo resolvió y qué alternativa ofrece para atender a tus clientes. Guardá la respuesta por escrito.
+
+## Checklist: cómo dejar claro que tu agente es del negocio
+
+| Qué revisar | Por qué |
+| --- | --- |
+| El agente se presenta como el de tu negocio (nombre, rubro) | Deja claro que el servicio es el de tu empresa |
+| Responde sobre tus productos, pedidos, turnos, precios y políticas | La IA queda al servicio del negocio |
+| Si le preguntan algo ajeno, lo reconduce o deriva a una persona | Evita que funcione como un asistente de propósito general |
+| Ofrece una vía clara para hablar con una persona | La [política de WhatsApp Business](https://business.whatsapp.com/policy) pide vías de escalamiento claras cuando se usan respuestas automatizadas |
+| Hay una persona que aprueba lo delicado (descuentos, cambios, reclamos) | Control del negocio; lo desarrollamos en [qué puede hacer solo un agente de IA y qué aprueba una persona](/blog/que-puede-hacer-solo-un-agente-de-ia-y-que-aprueba-una-persona) |
+| Tu proveedor te puede explicar cómo encuadra el agente en la sección 4.7 | Transparencia antes de contratar |
+| Si el proveedor usa los datos de tus chats, sabés para qué | Los términos limitan el uso de datos de la plataforma para entrenar modelos |
+
+**¿Tu agente de WhatsApp está del lado permitido?**
+
+- [ ] Anotá para qué usan tus clientes el agente (pedidos, turnos, presupuestos, soporte).
+- [ ] Probá escribirle algo que no tenga nada que ver con tu negocio y mirá qué contesta.
+- [ ] Verificá que se presente como tu negocio y que derive a una persona cuando corresponde.
+- [ ] Preguntale a tu proveedor si el servicio usa la API oficial de WhatsApp Business y cómo encuadra en la sección 4.7.
+- [ ] Si usabas un asistente de terceros de propósito general, preguntale qué cambió y qué alternativa te ofrece.
+- [ ] Revisá qué datos de clientes maneja el agente y para qué se usan.
+- [ ] Guardá por escrito las respuestas del proveedor.
+
+Nimbo arma [agentes de IA](/agentes-de-ia) para pymes argentinas, pensados para tareas del negocio.
+
+## Qué ya explicaron otros
+
+Ya se explicó en varios medios y sitios de proveedores. [Infobae](https://www.infobae.com/tecno/2026/12/13/meta-bloqueara-desde-el-14-de-diciembre-a-asistentes-de-ia-rivales-en-whatsapp-en-la-mayoria-de-los-paises/) (13/12/2026) contó los casos de Instinct y Twin y las excepciones. Del lado de los proveedores, [whasp](https://whasp.ai/es/blog/bot-ia-permitido-api-whatsapp-business) publicó «¿Tu bot de IA está permitido en la API de WhatsApp Business?» (20/10/2026) y [Tecnolink](https://tecnolink.net/blog/que-bots-de-ia-permite-meta-en-whatsapp-2026), «¿Qué bots de IA permite Meta en WhatsApp en 2026?» (7/11/2026). Esta guía, para el dueño de una pyme argentina, ordena la línea de tiempo, separa lo permitido de lo prohibido con ejemplos de negocio y deja un checklist para revisar tu agente y a tu proveedor.
+
+## En resumen
+
+La restricción a los asistentes de IA de propósito general rige desde el 15/1/2026; el 14/12/2026 fue la salida de Instinct, no el inicio de la regla. Si tu agente atiende a los clientes de tu negocio, en principio no apunta a él, aunque Meta decide caso por caso. Dejá claro que tu agente es de tu negocio y pedile a tu proveedor que te explique cómo encuadra en la sección 4.7.
+
+Si querés ver cómo encaja un agente de IA en tu pyme, pedí un **[diagnóstico de 20 minutos, sin cargo](/diagnostico)**.
+
+## Preguntas frecuentes
+
+### ¿WhatsApp prohibió los chatbots de IA?
+
+WhatsApp restringe, en su API para empresas, a los proveedores de IA que ofrecen asistentes de propósito general. Las empresas que usan IA para atender a sus propios clientes no están alcanzadas, según Meta le dijo a TechCrunch.
+
+### ¿Desde cuándo rige la prohibición? ¿Qué pasó el 14 de diciembre?
+
+Desde el 15 de enero de 2026 para los proveedores existentes. El 14 de diciembre de 2026, Instinct dejó de funcionar en WhatsApp en la mayoría de los países; no fue el inicio de la regla.
+
+### ¿Mi agente de atención al cliente, pedidos o turnos está permitido?
+
+En principio sí, si la IA está al servicio de tu negocio. Meta decide caso por caso qué considera funcionalidad principal, así que no es una garantía absoluta.
+
+### ¿Qué pasó con Instinct, Twin, ChatGPT, Copilot y Perplexity?
+
+ChatGPT, Copilot y Perplexity dejaron WhatsApp en la mayoría de los países el 15/1/2026. Instinct dejó de atender allí el 14/12/2026. Twin tiene plazo hasta el 4/1/2027 fuera del Espacio Económico Europeo, Turquía y Brasil.
+
+### ¿En qué países se siguen permitiendo los asistentes de propósito general? ¿Y en Argentina?
+
+Según Meta (actualizado el 15/12/2026): el Espacio Económico Europeo (incluida Italia), Brasil, Turquía y, desde esa fecha, el Reino Unido. Argentina no figura. La lista es para asistentes generales, no para el agente de un negocio.
+
+### ¿Qué pasa si usaba un asistente de IA de terceros por WhatsApp?
+
+Si eras usuario, esos servicios indicaron otros canales, como Telegram o Signal. Si tu pyme armó su atención sobre un asistente general de terceros, preguntale al proveedor si entra en la definición de «AI Provider» y qué alternativa te ofrece.
+
+### ¿Cómo dejo claro que mi agente es del negocio?
+
+Que se presente como tu negocio, responda sobre tus productos, pedidos, turnos y políticas, reconduzca lo ajeno a tu empresa y ofrezca una vía clara para hablar con una persona.
+
+### ¿Qué le pregunto a mi proveedor para no quedar afuera?
+
+Si usa la API oficial de WhatsApp Business, cómo encuadra el agente en la sección 4.7, qué hace ante preguntas ajenas al negocio y qué datos de tus chats usa. Guardá las respuestas por escrito.
+    `.trim(),
+  },
+
+  {
+    slug: 'chequeo-automatico-cheques-echeq-bcra-pymes',
+    title: 'Te pagan con cheque o echeq: cómo automatizar en tu pyme el chequeo del librador antes de aceptarlo',
+    description:
+      'Consultá gratis en el BCRA los cheques rechazados y la situación del librador por CUIT, y armá un chequeo automático con límite por cliente y aviso a ventas.',
+    date: '2026-12-17',
+    category: 'Automatización & IA',
+    readTime: '10 min',
+    content: `
+## Respuesta corta
+
+Un cliente te paga con un echeq a 60 días. Lo aceptás, lo guardás en la cartera y nadie mira quién lo firmó. Dos meses después rebota.
+
+Con el CUIT del **librador** (quien emitió el cheque) podés consultar gratis en el BCRA su situación crediticia y sus cheques rechazados, en la web o con su API pública. Es su **historial**, no una garantía de que ese cheque tenga fondos. Un chequeo automático junta esas señales, las compara con el límite de crédito del cliente y avisa. Aceptar o no lo decide una persona.
+
+**Puntos clave**
+
+- **Consultá gratis en el BCRA** la situación crediticia (de 1 a 5) y los cheques rechazados del librador, en la [Central de Deudores](https://www.bcra.gob.ar/situacion-crediticia/) o con su API pública.
+- **Consultá al librador**, que en un echeq endosado puede no ser quien te lo entrega.
+- **El BCRA muestra el historial, no el futuro:** no dice si ese cheque va a tener fondos, ni qué otros cheques emitió el librador que todavía no se presentaron, ni la cadena de endosos del echeq.
+- **El chequeo automático junta señales** (situación, rechazos sin fondos o por defectos formales, denuncia, monto frente al límite del cliente) y **avisa**.
+- **En diciembre de 2025 se rechazaron 119.285 cheques por falta de fondos** (BCRA). En **octubre de 2026**, último dato disponible al 17/12/2026, fueron **85.999**.
+
+¿Hoy alguien consulta al librador antes de aceptar cada cheque? Lo revisamos en un **[diagnóstico de 20 minutos, sin cargo](/diagnostico)**.
+
+*Información verificada el 17/12/2026. Es una guía para ordenar el proceso, no asesoramiento financiero ni legal; ante dudas sobre tu caso, consultá a tu contador.*
+
+## Por qué conviene chequear al librador antes de aceptar
+
+Aceptar un cheque a 30, 60 o 90 días es darle crédito a tu cliente. Si rebota, perdés la plata y el tiempo de reclamar, y si lo endosaste a un proveedor, el problema también te alcanza.
+
+Los rechazos por falta de fondos siguen siendo decenas de miles por mes, aunque en 2026 bajaron respecto de fines de 2025:
+
+| Mes | Cheques rechazados por falta de fondos | Fuente |
+| --- | --- | --- |
+| Diciembre 2025 | 119.285 (+205,2% interanual) | [Informe de Pagos Minoristas, diciembre 2025](https://www.bcra.gob.ar/publicaciones/informe-de-pagos-minoristas-diciembre-de-2025/) |
+| Octubre 2026 | 85.999 (−21,1% interanual); 1,7% de los cheques compensados | [Informe de Pagos Minoristas, octubre 2026](https://www.bcra.gob.ar/publicaciones/informe-de-pagos-minoristas-octubre-de-2026/) |
+| Noviembre y diciembre 2026 | Sin dato publicado al 17/12/2026 | — |
+
+Los 119.285 de diciembre de 2025 son solo los rechazos **por falta de fondos**; ese mes hubo 160.823 rechazos por cualquier motivo. Además, en octubre de 2026 el echeq fue el 66,2% de los cheques compensados en cantidad y el 84,9% en monto.
+
+Según [La Capital](https://www.lacapital.com.ar/negocios/ia-saber-si-conviene-aceptar-un-cheque-el-desarrollo-rosarino-premiado-techla-n10297101.html) (11/12/2026), la empresa rosarina de IA Looking for Trouble ganó un premio nacional en Estrategia de producto con [cer0.ai](https://cer0.ai/), «una herramienta que analiza el riesgo financiero de los cheques de terceros mediante IA».
+
+## Qué podés consultar en el BCRA por CUIT
+
+La [Central de Deudores](https://www.bcra.gob.ar/situacion-crediticia/) da, por CUIT, CUIL o CDI, un informe consolidado de financiaciones, incluidos los cheques rechazados. Se consulta a mano en la web, que pide captcha, o de forma automática con la API pública, que según el [manual de la API Central de Deudores v1.0](https://www.bcra.gob.ar/archivos/Catalogo/Content/files/pdf/central-deudores-v1.pdf) no requiere autenticación y tiene control de tráfico por dirección IP.
+
+| Consulta | Cómo | Qué devuelve |
+| --- | --- | --- |
+| Situación crediticia, último período | Web de la Central de Deudores o API /centraldedeudores/v1.0/Deudas/{cuit} | Por entidad: situación (1 a 5), monto (en miles de pesos), días de atraso y marcas como refinanciación o situación jurídica |
+| Situación crediticia, últimos 24 meses | API /Deudas/Historicas/{cuit} | Situación y monto por entidad y por mes |
+| Cheques rechazados del librador | API /Deudas/ChequesRechazados/{cuit} | Por causal (sin fondos o defectos formales): número, fecha de rechazo, monto, fecha de pago y estado de la multa |
+| Cheque denunciado | API /cheques/v1.0/denunciados/{codigoEntidad}/{numeroCheque} | Si ese cheque está denunciado y la causal (por titular o por tercero) |
+
+Fuentes: manuales de las API [Central de Deudores v1.0](https://www.bcra.gob.ar/archivos/Catalogo/Content/files/pdf/central-deudores-v1.pdf) y [Cheques Denunciados v1.0](https://www.bcra.gob.ar/archivos/Catalogo/Content/files/pdf/Cheques-v1.pdf).
+
+- **El CUIT va con 11 dígitos.** Si no, la API responde con un error 400.
+- **Un 404 en cheques rechazados no significa que el CUIT no exista.** El 17/12/2026, el CUIT del Banco de la Nación Argentina devolvía situación crediticia y, en cheques rechazados, un 404 («No se encontró datos para la identificación ingresada»). Tomalo como «sin rechazos informados», no como una garantía.
+- **Separá las causales** y **mirá si el rechazo figura pagado**: la API informa la fecha de pago (levantamiento).
+
+**Por qué importa si está pagado.** Según el BCRA, un cheque rechazado [sale de la Central](https://www.bcra.gob.ar/acceder-a-la-central-de-cheques-rechazados/) rápido si se pagó dentro de los 15 días corridos desde el rechazo, pero puede seguir figurando años si se pagó más tarde o nunca se canceló (hasta 5 años desde el rechazo si no se canceló). Un rechazo sin pago pesa distinto que uno levantado.
+
+**Cheques denunciados.** Es otra API, también sin autenticación según su manual. No se consulta por CUIT, sino por **código de entidad y número de cheque**.
+
+## Qué significan las situaciones 1 a 5
+
+La situación es la clasificación que cada entidad informa al BCRA:
+
+| Situación | Cartera comercial | Cartera de consumo o vivienda |
+| --- | --- | --- |
+| 1 | En situación normal | Situación normal |
+| 2 | Con seguimiento especial | Riesgo bajo |
+| 3 | Con problemas | Riesgo medio |
+| 4 | Con alto riesgo de insolvencia | Riesgo alto |
+| 5 | Irrecuperable | Irrecuperable |
+
+Fuente: [manual de la API Central de Deudores v1.0](https://www.bcra.gob.ar/archivos/Catalogo/Content/files/pdf/central-deudores-v1.pdf), que remite al Texto ordenado de Clasificación de deudores.
+
+Un mismo CUIT puede tener situaciones distintas en entidades distintas. Y el historial de 24 meses muestra la tendencia: no es lo mismo un librador en situación 1 hace dos años que uno que empezó a empeorar hace unos meses.
+
+## Lo que el BCRA no te dice
+
+| Pregunta | ¿Lo responde el BCRA? | Dónde mirarlo |
+| --- | --- | --- |
+| ¿El librador tuvo cheques rechazados? | Sí, los que siguen registrados según los plazos de baja | Central de cheques rechazados |
+| ¿Cómo está su deuda con bancos y otras entidades? | Sí: último período y últimos 24 meses | Central de Deudores |
+| ¿Este cheque va a tener fondos cuando lo presente? | No | No se puede saber de antemano; se decide con señales y reglas |
+| ¿Qué otros cheques emitió que todavía no se presentaron? | No hay un registro público | — |
+| ¿Quiénes endosaron este echeq? | No | Plataforma de tu banco o del gestor donde recibís el echeq |
+| ¿Este cheque está denunciado? | Sí, pero por banco y número, no por CUIT | API Cheques Denunciados |
+| ¿Cuánto le vendí a crédito a este cliente y cuánto me debe? | No | Tu cuenta corriente y tu cartera de cheques |
+
+Sobre el echeq, el [BCRA](https://www.bcra.gob.ar/echeq-o-cheque-electronico/) destaca que «permite conocer con certeza su trazabilidad», pero esa trazabilidad se ve en la plataforma donde lo recibís, no en la Central de Deudores. Según la misma página, al recibir un echeq «debés aceptarlo o desconocerlo», y se puede aceptar o rechazar hasta su vencimiento.
+
+En resumen: **un librador «sin rechazos» no es un cheque seguro**. Es una señal favorable entre varias.
+
+## El flujo automático, paso a paso
+
+1. **Identificar al librador y los datos del cheque:** CUIT del librador, monto, fecha de pago, banco y número.
+2. **Consultar al librador en el BCRA:** situación del último período, historial de 24 meses y cheques rechazados, separando causales y mirando si figuran pagados.
+3. **Si es un cheque físico, ver si está denunciado**, con código de entidad y número.
+4. **Comparar con el cliente:** el monto frente al límite de crédito que le fijaste y a los cheques que ya tenés de él en cartera.
+5. **Avisar a ventas y cobranzas**, por ejemplo por WhatsApp: «sin señales de alerta», «revisar» o «no aceptar sin aprobación».
+6. **Si se acepta, registrarlo** en la cartera y en la cuenta corriente, con el resultado del chequeo.
+7. **Volver a mirar al librador mientras está en cartera**, porque puede tener rechazos después de que lo aceptaste.
+
+**Ejemplo ilustrativo** (inventado, no es un cliente de Nimbo): una distribuidora recibe un echeq endosado. El sistema consulta al librador y encuentra un rechazo sin fondos sin pagar; además, con sus cheques en cartera, el cliente supera su límite. El aviso llega a cobranzas como «revisar», y una persona decide.
+
+Más sobre este criterio en [qué puede hacer solo un agente de IA y qué tiene que aprobar una persona](/blog/que-puede-hacer-solo-un-agente-de-ia-y-que-aprueba-una-persona).
+
+## Qué hace solo el chequeo y qué aprueba una persona
+
+| Paso | Lo puede hacer solo el sistema | Lo decide o aprueba una persona |
+| --- | --- | --- |
+| Leer los datos del cheque o echeq | Sí, con los datos cargados o leídos del comprobante | Confirma si algo no coincide |
+| Consultar situación y cheques rechazados del librador | Sí, con la API pública del BCRA | — |
+| Consultar si el cheque está denunciado | Sí, con banco y número | — |
+| Comparar con el límite de crédito y la cuenta corriente | Sí, con las reglas que fijó la pyme | Define los límites y las reglas |
+| Avisar a ventas y cobranzas | Sí | — |
+| Aceptar, pedir otra forma de pago o rechazar | No | Sí, siempre |
+| Cambiar el límite de un cliente o hacer una excepción | No | Sí |
+| Registrar el cheque en cartera y cuenta corriente | Sí, una vez aceptado | Revisa las excepciones |
+
+## Límite de crédito por cliente, avisos y cuenta corriente
+
+El BCRA habla del librador. **Tu** relación con el cliente está en tus registros: cuánto le vendiste, cuánto te debe y qué cheques suyos tenés en cartera.
+
+**Reglas simples**, que define cada pyme. Por ejemplo: rechazos sin fondos sin pagar o situación que empeoró, pasa a revisión; monto más deuda por encima del límite, necesita aprobación; cheque denunciado, lo revisa una persona.
+
+**A quién le llega el aviso.** A quien decide: cobranzas, administración o el dueño, y ventas si recibe el cheque. Conviene que diga cliente, librador, monto, fecha de pago y qué regla se activó.
+
+**Qué queda registrado.** El cheque en la cartera, el movimiento en la cuenta corriente y el resultado del chequeo. Cuando el cheque se acredita, la [conciliación bancaria automática](/blog/conciliacion-bancaria-automatica-ia-pyme) ayuda a ver que ese cobro entró, y los [datos y tableros](/datos-y-tableros) sirven para ver la cartera y las cuentas corrientes de un vistazo.
+
+Nimbo arma [automatizaciones e integraciones](/automatizacion-e-integracion) conectadas a los sistemas de pymes argentinas, y agentes que avisan por WhatsApp.
+
+## Qué ya existe
+
+Hay varias formas de consultar o registrar cheques:
+
+- **BCRA, Central de Deudores:** consulta pública y gratuita por CUIT, en la web o con la API.
+- **[cer0.ai](https://cer0.ai/):** análisis del riesgo de cheques de terceros con IA; según su web, con tablero de cartera, alertas y análisis por WhatsApp.
+- **[ChequeAR](https://chequearapp.com.ar/):** verificación de cheques y echeqs con datos del BCRA y ARCA, por foto, CUIT o echeq.
+- **[Avalio](https://avalio.com.ar/verificar-cheque):** verificación del librador por CUIT con datos del BCRA, y análisis que suma la denuncia.
+- **[Nosis](https://www.nosis.com/es/informes-comerciales):** informes comerciales con cheques rechazados, su recupero y falta de pago de multa, criterios de aceptación configurables y alertas diarias.
+- **[Equifax (Veraz)](https://www.soluciones.equifax.com.ar/empresas/):** soluciones de riesgo crediticio para empresas y pymes.
+- **[Xubio](https://ayuda.xubio.com/es-ar/gestion-de-cheques-en-xubio/) y [Contabilium](https://ayuda.contabilium.com/hc/es/articles/360012924834--C%C3%B3mo-cargo-cheques-en-Contabilium):** sistemas de gestión que, según su ayuda, registran cheques de terceros en cobranzas y cartera.
+
+Este post mira el **flujo completo dentro de tu pyme**: chequeo del librador, límite por cliente, aviso, registro en la cuenta corriente y revisión mientras está en cartera. Puede apoyarse en alguna de estas herramientas o en tu sistema de gestión.
+
+## Checklist: antes de aceptar un cheque o echeq
+
+- [ ] Anotá el CUIT del **librador**, no solo el de quien te lo entrega.
+- [ ] Consultá su situación crediticia en la Central de Deudores y mirá si cambió en los últimos meses.
+- [ ] Consultá sus cheques rechazados: separá los **sin fondos** de los **por defectos formales** y fijate si figuran pagados.
+- [ ] Si es un cheque físico, verificá que no esté denunciado (banco y número).
+- [ ] Si es un echeq, revisá en tu banco la cadena de endosos y aceptalo o desconocelo dentro del plazo.
+- [ ] Compará el monto con el límite de crédito del cliente y con sus cheques que ya tenés en cartera.
+- [ ] Si hay señales de alerta, que lo revise una persona antes de aceptar.
+- [ ] Si lo aceptás, registralo en la cartera y en la cuenta corriente, con el resultado del chequeo.
+- [ ] Mientras esté en cartera, volvé a mirar al librador cada tanto.
+
+## En resumen
+
+El BCRA muestra gratis la situación y los cheques rechazados del librador, pero es información del pasado. Un chequeo automático la cruza con el límite de crédito del cliente, avisa y registra el resultado. Aceptar o no lo decide siempre una persona.
+
+Para ver qué parte de este chequeo se puede automatizar en tu pyme, pedí un **[diagnóstico de 20 minutos, sin cargo](/diagnostico)**.
+
+## Preguntas frecuentes
+
+### ¿Cómo consulto los cheques rechazados de un CUIT en el BCRA?
+
+En la [Central de Deudores](https://www.bcra.gob.ar/situacion-crediticia/), con el CUIT, CUIL o CDI, o con su API pública (Deudas/ChequesRechazados). Devuelve los rechazos por causal, con fecha, monto y fecha de pago.
+
+### ¿El BCRA tiene una API para consultar la Central de Deudores? ¿Es gratis?
+
+Sí. Según el manual del BCRA, la API de la Central de Deudores v1.0 es pública y no requiere autenticación. Tiene un control de tráfico por dirección IP.
+
+### ¿Qué significan las situaciones 1 a 5 del BCRA?
+
+1 es situación normal; 2, con seguimiento especial o riesgo bajo; 3, con problemas o riesgo medio; 4, con alto riesgo de insolvencia o riesgo alto; y 5, irrecuperable. La clasificación la informa cada entidad.
+
+### ¿Cómo verifico un echeq antes de aceptarlo?
+
+Consultá al librador por CUIT, revisá en tu banco la cadena de endosos y compará el monto con el límite del cliente. Según el BCRA, un echeq se puede aceptar o rechazar hasta su vencimiento.
+
+### ¿Si el librador no tiene cheques rechazados, el cheque es seguro?
+
+No necesariamente. El BCRA muestra rechazos ya registrados, no si ese cheque va a tener fondos ni los cheques emitidos que todavía no se presentaron.
+
+### ¿Cómo sé si un cheque está denunciado por robo o extravío?
+
+Con la API de Cheques Denunciados del BCRA, que se consulta por código de entidad y número de cheque, no por CUIT. Indica si figura denunciado y si la denuncia fue del titular o de un tercero.
+
+### ¿Qué puede hacer solo el chequeo automático y qué tiene que aprobar una persona?
+
+El sistema consulta, compara, avisa y registra. Aceptar, cambiar un límite o hacer una excepción lo decide una persona.
+
+### ¿Cuántos cheques se rechazan por falta de fondos en Argentina?
+
+Según el BCRA, 119.285 en diciembre de 2025, y 85.999 en octubre de 2026, el último dato disponible al 17/12/2026. No hay dato publicado de noviembre ni de diciembre de 2026.
+    `.trim(),
+  },
+
+  {
     slug: 'rappi-lina-agente-ia-restaurantes',
     title: 'Rappi te da un agente de IA gratis (LINA): ¿alcanza para tu restaurante?',
     description:
