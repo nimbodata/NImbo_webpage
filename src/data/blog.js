@@ -1,4 +1,13 @@
-export const posts = [
+/*
+  Publicación programada: un post se muestra (listado, home, página del post, prerender, sitemap)
+  solo si su fecha es <= hoy en America/Argentina/Buenos_Aires. `todos` es el archivo completo;
+  `posts` (lo que consume el sitio) es solo lo ya publicado, del más nuevo al más viejo.
+  Las fechas de los posts reprogramados están en SCHEDULE (slug → fecha) y pisan el `date` del
+  post. Calendario y pasos de deploy: docs/publicacion-programada.md
+  En el build, scripts/blog-schedule.mjs (plugin de Vite) reemplaza este módulo por uno con solo
+  los posts publicados: los futuros no llegan al bundle del navegador.
+*/
+const todos = [
   {
     slug: 'vencimientos-arca-23-diciembre-alertas-automaticas',
     title: 'ARCA adelantó vencimientos al 23 de diciembre: armá alertas automáticas para que el cierre de año no te agarre sin presentar ni pagar',
@@ -10476,6 +10485,71 @@ En Nimbo ayudamos a negocios argentinos a aparecer donde sus clientes los buscan
     `.trim(),
   },
 ]
+
+// slug → fecha de salida (1 por día hábil, de lo más temporal a lo más atemporal)
+export const SCHEDULE = {
+  'whatsapp-prohibe-asistentes-ia-proposito-general-pymes': '2026-12-22',
+  'chequeo-automatico-cheques-echeq-bcra-pymes': '2026-12-23',
+  'rappi-lina-agente-ia-restaurantes': '2026-12-24',
+  'dots-de-chatgpt-pymes-seguimiento-comercial': '2026-12-28',
+  'mercado-libre-agentes-de-ia-vendedores': '2026-12-29',
+  'agente-de-gemini-google-workspace-pymes': '2026-12-30',
+  'como-reclamar-tu-negocio-en-chatgpt-desde-argentina': '2026-12-31',
+  'conectar-claude-o-chatgpt-sistema-de-gestion-mcp': '2027-01-04',
+  'whatsapp-business-saco-los-pedidos': '2027-01-05',
+  'recordatorios-de-pago-por-whatsapp-sin-parecer-estafa': '2027-01-06',
+  'estafa-cambio-cbu-proveedor-controles-automaticos': '2027-01-07',
+  'chat-nube-lumi-tiendanube-agente-de-ia-y-sistema-de-gestion': '2027-01-08',
+  'imputar-cobranzas-automaticamente-una-transferencia-varias-facturas': '2027-01-11',
+  'probar-agente-de-ia-antes-de-lanzarlo': '2027-01-12',
+  'varios-agentes-de-ia-en-la-empresa': '2027-01-13',
+  'es-seguro-conectar-agente-ia-sistema-whatsapp': '2027-01-14',
+  'especialista-ia-in-house-o-consultora-pyme': '2027-01-15',
+  'agente-de-ia-o-automatizacion-reglas-fijas': '2027-01-18',
+  'agente-de-whatsapp-por-suscripcion-o-a-medida': '2027-01-19',
+  'clientes-que-dejaron-de-comprar-alerta-whatsapp': '2027-01-20',
+  'agente-de-ia-para-cotizar-lista-de-precios': '2027-01-21',
+  'agente-ia-pymes-exportadoras-consultas-cotizaciones': '2027-01-22',
+  'flujo-de-caja-proyectado-pyme': '2027-01-25',
+  'cuanto-gasta-en-ia-una-pyme-por-mes': '2027-01-26',
+  'politica-de-uso-de-ia-para-pymes-plantilla': '2027-01-27',
+  'usar-ia-no-es-implementarla-reclamos-mail-whatsapp': '2027-01-28',
+  'del-chatbot-al-agente-ia-checklist-pyme': '2027-01-29',
+  'capacitacion-ia-equipo-pyme-taller-proceso-automatizado': '2027-02-01',
+  'que-preguntarle-a-una-consultora-de-automatizacion-ia': '2027-02-02',
+  'puedo-hacer-mi-propio-sistema-con-ia': '2027-02-03',
+}
+
+// Fecha de hoy (YYYY-MM-DD) en Buenos Aires, sin importar la zona del servidor o del navegador
+export function hoyArgentina(now = new Date()) {
+  return new Intl.DateTimeFormat('en-CA', {
+    timeZone: 'America/Argentina/Buenos_Aires',
+    year: 'numeric',
+    month: '2-digit',
+    day: '2-digit',
+  }).format(now)
+}
+
+// Los posts desde esta fecha son los que se ordenan estrictamente por fecha (los anteriores no se tocan)
+const DESDE = '2026-11-27'
+
+export function publicados(hoy = hoyArgentina()) {
+  const conFecha = todos.map((p) => ({ ...p, date: SCHEDULE[p.slug] ?? p.date }))
+  const visibles = conFecha.filter((p) => p.date <= hoy)
+  const vivos = new Set(visibles.map((p) => p.slug))
+  // enlaces internos a posts que todavía no salieron: quedan como texto, sin link roto
+  const sinFuturos = visibles.map((p) => ({
+    ...p,
+    content: p.content.replace(/\[([^\]]+)\]\(\/blog\/([a-z0-9-]+)(?:#[^)]*)?\)/g, (m, texto, slug) =>
+      vivos.has(slug) || !conFecha.some((q) => q.slug === slug) ? m : texto,
+    ),
+  }))
+  const nuevos = sinFuturos.filter((p) => p.date >= DESDE).sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0))
+  const viejos = sinFuturos.filter((p) => p.date < DESDE)
+  return [...nuevos, ...viejos]
+}
+
+export const posts = publicados()
 
 export function getPost(slug) {
   return posts.find((p) => p.slug === slug) ?? null

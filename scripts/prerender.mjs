@@ -30,6 +30,11 @@ const manifest = JSON.parse(fs.readFileSync(manifestPath, 'utf8'))
 
 /* ---------- rutas ---------- */
 
+// Posts programados: `posts` ya trae solo los de fecha <= hoy (Buenos Aires). Las rutas de
+// artículos que no están ahí (futuros) no se prerenderizan ni van al sitemap.
+const PUBLISHED = new Set(posts.map((p) => `/blog/${p.slug}`))
+const isFuturePost = (r) => /^\/blog\/[^/]+$/.test(r) && !PUBLISHED.has(r)
+
 function routeList() {
   const pkg = JSON.parse(fs.readFileSync(path.join(ROOT, 'package.json'), 'utf8'))
   const fromSnap = pkg.reactSnap?.include ?? []
@@ -37,7 +42,19 @@ function routeList() {
   const fromSitemap = [...sitemap.matchAll(/<loc>\s*([^<\s]+)\s*<\/loc>/g)].map((m) => new URL(m[1]).pathname)
   const fromBlog = posts.map((p) => `/blog/${p.slug}`)
   const all = [...fromSnap, ...fromSitemap, ...fromBlog].map((r) => r.replace(/\/+$/, '') || '/')
-  return [...new Set(all)].filter((r) => !EXCLUDE.some((re) => re.test(r)))
+  return [...new Set(all)].filter((r) => !EXCLUDE.some((re) => re.test(r)) && !isFuturePost(r))
+}
+
+// dist/sitemap.xml sin los posts que todavía no salieron
+function writeSitemap() {
+  const src = fs.readFileSync(path.join(ROOT, 'public', 'sitemap.xml'), 'utf8')
+  const out = src.replace(/[ \t]*<url>[\s\S]*?<\/url>[ \t]*\n?/g, (block) => {
+    const loc = block.match(/<loc>\s*([^<\s]+)\s*<\/loc>/)
+    if (!loc) return block
+    const p = new URL(loc[1]).pathname.replace(/\/+$/, '')
+    return isFuturePost(p) ? '' : block
+  })
+  fs.writeFileSync(path.join(DIST, 'sitemap.xml'), out)
 }
 
 /* ---------- head ---------- */
@@ -185,6 +202,7 @@ function bodyFor(html, route, rendered) {
 const routes = routeList()
 // el index sin prerender: lo sirve el rewrite de vercel.json para las rutas sin archivo propio
 fs.writeFileSync(path.join(DIST, '_spa.html'), template)
+writeSitemap()
 
 for (const route of routes) {
   const { html: rendered, seo } = await render(route)

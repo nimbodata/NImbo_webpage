@@ -4,6 +4,7 @@ import { handleChatRequest } from './lib/chat-handler.js'
 import { handleContactRequest } from './lib/contact-handler.js'
 import { handleBookingRequest, handleSlotsRequest } from './lib/booking-handler.js'
 import { guardOldCss, scopeNsCss } from './scripts/scope-ns-css.mjs'
+import { blogSchedulePlugin } from './scripts/blog-schedule.mjs'
 
 function readJsonBody(req) {
   return new Promise((resolve, reject) => {
@@ -75,12 +76,12 @@ export default defineConfig(({ mode, isSsrBuild }) => {
   // `vite build --ssr` arma la entrada de servidor que usa scripts/prerender.mjs (corre en Node, no se publica)
   if (isSsrBuild) {
     return {
-      plugins: [nsScopePlugin(), react()],
+      plugins: [nsScopePlugin(), blogSchedulePlugin(), react()],
       build: { outDir: 'dist-ssr', emptyOutDir: true, target: 'node18' },
     }
   }
   return {
-    plugins: [nsScopePlugin(), react(), apiPlugin(env)],
+    plugins: [nsScopePlugin(), blogSchedulePlugin(), react(), apiPlugin(env)],
     build: {
       target: ['chrome72', 'es2019'],
       // el prerender lo lee para poner el CSS de cada página en su <head>; después lo borra
