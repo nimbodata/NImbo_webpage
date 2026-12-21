@@ -155,6 +155,553 @@ Cuando alguien lo confirma y queda guardado el acuse o el comprobante. Si nadie 
   },
 
   {
+    slug: 'cerebro-de-empresa-ia-pyme',
+    title: '«Cerebro de empresa» con IA para tu pyme: que tu equipo le pregunte a los procedimientos, las listas de precios y las condiciones comerciales, y reciba la respuesta con la fuente',
+    description:
+      'Qué es un cerebro de empresa con IA para tu pyme: qué documentos ordenar primero, permisos por persona y cuándo pasar de responder a agentes que ejecutan.',
+    date: '2026-12-21',
+    category: 'Automatización & IA',
+    readTime: '9 min',
+    content: `
+## Respuesta corta
+
+Alguien nuevo en ventas pregunta: «¿qué descuento le podemos hacer a este cliente?». La respuesta existe, pero la tiene una sola persona en la cabeza, y justo no está.
+
+Un **«cerebro de empresa» con IA** es el conocimiento escrito de tu pyme (procedimientos, listas de precios, condiciones comerciales, políticas) al que tu equipo le pregunta con sus palabras. Responde con lo que dicen esos documentos y **muestra de dónde salió la respuesta**. Si no puede mostrar la fuente, no sirve para decidir.
+
+Una aclaración desde el principio: acá hablamos de **documentos**, no de los **números del sistema**. Preguntarle a tus ventas, stock y cobranzas es otra cosa ([cómo preguntarles a tus ventas, stock y cobranzas en castellano](/blog/preguntarle-a-tus-datos-con-ia-ventas-stock-cobranzas)).
+
+**Puntos clave**
+
+- **Es el conocimiento escrito de tu pyme**, que responde mostrando el documento de donde salió la respuesta.
+- **Empezá por lo que más se pregunta**, no por lo que está más ordenado, y dejá **una sola versión vigente** de cada tema.
+- **Cada persona tiene que ver solo lo que le corresponde.** Varias herramientas de IA respetan los permisos de tus carpetas.
+- **No es lo mismo que preguntarle a tus datos**: los números salen del sistema; acá la respuesta sale de documentos.
+- **Una base que responde alcanza si el problema es encontrar la información.** Si querés que además haga algo en tus sistemas, es un agente que ejecuta, con aprobación humana en lo sensible.
+
+¿Las preguntas de todos los días terminan siempre en las mismas dos o tres personas? Lo vemos en un **[diagnóstico de 20 minutos, sin cargo](/diagnostico)**.
+
+*Información verificada el 21/12/2026.*
+
+## Qué es un «cerebro de empresa» con IA (y qué no es)
+
+[Duotach](https://duotach.com/servicios/cerebro-de-empresa-ia) lo define como «un sistema que centraliza el conocimiento de la organización (procesos, políticas, historial comercial, documentación) y lo hace consultable en lenguaje natural», y agrega que, si no puede mostrar de dónde salió la respuesta, «no es un cerebro: es un generador de texto». Nos quedamos con esa condición: **la fuente es parte de la respuesta**.
+
+El término se usa de distintas formas; acá significa esto: **el equipo consulta los documentos internos y recibe la respuesta con la fuente**.
+
+Detrás suele estar una técnica llamada RAG: busca en tus documentos los fragmentos que responden la pregunta, redacta la respuesta con ellos y cita de dónde salieron.
+
+**Qué no es:**
+
+- **Un chat genérico sin acceso a tus documentos.** Responde con conocimiento general y puede sonar convincente aunque invente.
+- **Una carpeta ordenada que nadie consulta.** Tener los documentos guardados no garantiza encontrar la versión correcta.
+- **Una garantía de respuesta correcta.** Mostrar la fuente permite revisarla; no asegura que esté bien.
+
+## Documentos o datos: dos preguntas distintas
+
+| | Preguntarle a tus documentos («cerebro de empresa») | Preguntarle a tus datos |
+| --- | --- | --- |
+| De dónde sale la respuesta | Procedimientos, listas de precios, condiciones comerciales, políticas, manuales | Sistema de gestión, planillas de ventas, cobranzas, stock |
+| Pregunta típica | «¿Cuál es la condición de pago para distribuidores?» | «¿Qué clientes me deben hace más de 60 días?» |
+| Cómo se respalda | Con el documento y la versión de donde salió | Con los registros consultados en el sistema |
+| Qué ordenar antes | Una versión vigente por tema, fecha y responsable | Códigos únicos, una sola fuente por dato, definiciones escritas |
+
+Para la columna de la derecha, leé [cómo preguntarles a tus ventas, stock y cobranzas en castellano](/blog/preguntarle-a-tus-datos-con-ia-ventas-stock-cobranzas).
+
+Tampoco es lo mismo que [documentar con IA el software viejo de tu pyme](/blog/documentar-con-ia-sistema-viejo-pyme). Ahí se documenta **cómo funciona un sistema** para decidir si conservarlo o cambiarlo; acá se pone a disposición del equipo **cómo trabaja la empresa**.
+
+## Qué documentos ordenar primero
+
+Empezá por **un área o un tipo de pregunta**. Los criterios: lo que más se pregunta, lo que más depende de una persona y lo que ya tiene una versión clara. [Duotach](https://duotach.com/blog/como-crear-base-de-conocimiento-ia) usa una regla parecida: «entra primero lo que el equipo pregunta más seguido, no lo que está más ordenado».
+
+| Tipo de documento | Por qué suele ir primero | Qué revisar antes de cargarlo |
+| --- | --- | --- |
+| Procedimientos que se preguntan seguido (cómo facturar, cargar un pedido, hacer una devolución) | Son las consultas repetidas que interrumpen a las mismas personas | Que haya una sola versión vigente y que refleje cómo se hace hoy |
+| Lista de precios vigente | Ventas y administración la consultan todo el tiempo | Fecha de vigencia; versiones viejas fuera |
+| Condiciones comerciales (descuentos, plazos de pago, mínimos por tipo de cliente) | Suelen estar en mails o en la cabeza de quien vende | Ponerlas por escrito; marcar qué necesita aprobación |
+| Políticas internas (licencias, gastos, uso de herramientas) | Preguntas frecuentes del equipo y de quienes ingresan | Versión aprobada y fecha |
+| Preguntas frecuentes de clientes, con la respuesta aprobada | Sirve para que el equipo responda igual | Que no contradiga las condiciones vigentes |
+| Lo que está solo en la cabeza de alguien | Si no se escribe, el sistema nace incompleto | Entrevistar a esa persona y que valide lo escrito |
+
+Depurá versiones: si conviven tres de la misma política, el sistema puede responder con cualquiera. La lista de precios y las condiciones comerciales entran como documentos de **consulta interna**.
+
+## Permisos por persona: quién puede ver qué
+
+Antes de conectar carpetas, revisá con quién están compartidas. [Google](https://support.google.com/a/users/answer/17010577?hl=es-419) indica que Gemini «tiene el mismo acceso a los datos de Workspace que tú» y, por ejemplo, solo accede a los archivos de Drive compartidos con vos. [OpenAI](https://openai.com/index/introducing-company-knowledge/) dice que su función de conocimiento de la empresa «respeta los permisos existentes», y [Microsoft](https://learn.microsoft.com/en-us/sharepoint/sharepoint-copilot-best-practices) explica que Copilot respeta los permisos y el uso compartido existentes.
+
+**La consecuencia práctica:** si una carpeta quedó compartida con toda la empresa, la IA puede mostrar lo que hay adentro a cualquiera. [OWASP](https://genai.owasp.org/llmrisk/llm082025-vector-and-embedding-weaknesses/) recomienda controles de acceso detallados y almacenes que tengan en cuenta los permisos, para que un grupo no recupere información de otro, y para datos sensibles recomienda [el mínimo privilegio](https://genai.owasp.org/llmrisk/llm022025-sensitive-information-disclosure/). Confirmá cómo maneja los permisos tu herramienta.
+
+| Información | ¿Quién debería poder consultarla? | Qué revisar |
+| --- | --- | --- |
+| Procedimientos operativos y preguntas frecuentes | Todo el equipo que los usa | Que no incluyan datos sensibles pegados adentro |
+| Lista de precios general | Ventas, administración | Versiones viejas fuera |
+| Condiciones especiales por cliente o acuerdos individuales | Solo quienes los gestionan | Carpeta separada con acceso restringido |
+| Sueldos, legajos, contratos | Solo administración, RR. HH. o dirección | No cargarlos en una base general |
+| Datos personales de clientes | Solo quien los necesita para su trabajo | Ley 25.326 como marco; esto no es asesoramiento legal |
+
+Después, **probalo con un usuario sin acceso**: hacé la misma pregunta con alguien autorizado y con alguien que no debería verla. Que la primera funcione no prueba que la segunda respete los permisos.
+
+Para el riesgo de subir documentos a herramientas personales de IA, mirá [tus empleados ya usan ChatGPT por su cuenta](/blog/ia-en-las-sombras-empleados-chatgpt-agente-oficial-pyme).
+
+## Cómo saber si responde bien
+
+Probalo con **preguntas reales de tu equipo**. Estas pruebas sirven como punto de partida:
+
+- **Preguntas frecuentes**, con el documento que debería respaldar cada respuesta anotado de antemano.
+- **Respuesta y fuente por separado.** Una respuesta puede sonar bien y citar un documento que no la respalda. Abrí la fuente y fijate que sea la versión vigente.
+- **Una pregunta cuya respuesta no está.** Tiene que decir que no la tiene o derivar, no inventar.
+- **Documentos contradictorios.** Tiene que aplicar la regla de vigencia o señalar el conflicto.
+- **Un usuario sin acceso**, que no tiene que ver información fuera de sus permisos.
+
+Una fuente no vuelve correcta la respuesta por sí sola: puede estar desactualizada o no decir lo que la respuesta afirma.
+
+## ¿Te alcanza una base que responde o necesitás agentes que ejecuten?
+
+Si el problema es **encontrar la información**, alcanza con consultar. Si además querés que la IA **haga algo** (consultar stock o saldo, armar un borrador de propuesta, cargar un dato), eso es un agente que ejecuta.
+
+| Situación | Qué alcanza | Cuidado |
+| --- | --- | --- |
+| El equipo no encuentra procedimientos, precios o condiciones | Una base de conocimiento consultable con fuente | Versiones vigentes y permisos |
+| Además hay que saber un dato del sistema (stock, saldo, estado de un pedido) | Base más consulta al sistema, de solo lectura | Permisos de lectura |
+| Querés que la IA arme borradores (una propuesta, una respuesta) | Agente que prepara y una persona revisa | Nada sale sin revisión |
+| Querés que la IA cargue, modifique o envíe algo | Agente que ejecuta, con permisos acotados | Aprobación humana en lo sensible |
+
+Para decidir qué hace solo un agente y qué pasa por una persona, mirá [qué puede hacer solo un agente de IA y qué aprueba una persona](/blog/que-puede-hacer-solo-un-agente-de-ia-y-que-aprueba-una-persona).
+
+Nimbo arma agentes de IA y automatizaciones conectadas a los sistemas de pymes argentinas, y ordena la información que esos agentes necesitan.
+
+## Cómo mantenerlo vivo
+
+Tres prácticas ayudan a que no se desactualice:
+
+1. **Un responsable con nombre**, que se ocupe de que lo que entra esté vigente y sepa a quién preguntarle por cada tema.
+2. **Actualizar como parte de cada cambio** de procedimiento, precio o condición, no como una tarea que se posterga.
+3. **Usar las preguntas sin respuesta** como lista de lo que falta documentar.
+
+Si el equipo vuelve a preguntarle a la persona de siempre, muchas veces es por contenido viejo o incompleto.
+
+## Checklist antes de armar el cerebro de empresa de tu pyme
+
+- [ ] Está definido qué preguntas tiene que poder responder (y cuáles no).
+- [ ] Se empezó por lo que más se pregunta, en un área o un tipo de consulta.
+- [ ] Hay una sola versión vigente por tema, con fecha y responsable.
+- [ ] Lo que estaba solo en la cabeza de alguien quedó escrito y validado por esa persona.
+- [ ] Se revisó con quién están compartidas las carpetas antes de conectarlas.
+- [ ] La información sensible (sueldos, contratos, acuerdos individuales, datos personales) tiene acceso restringido.
+- [ ] Se probó con preguntas reales del equipo, incluidas preguntas sin respuesta en los documentos.
+- [ ] Se revisó la respuesta y la fuente por separado.
+- [ ] Se probó con un usuario sin acceso que no vea lo que no le corresponde.
+- [ ] Si la respuesta no está en los documentos, el sistema lo dice en vez de inventar.
+- [ ] Si la IA además ejecuta acciones, lo sensible pasa por la aprobación de una persona.
+- [ ] Hay un responsable de mantener la base al día cuando cambia un proceso.
+
+## Qué ya explican otros
+
+El término «cerebro de empresa» ya aparece en varios lugares. [Duotach](https://duotach.com/blog/cerebro-empresa-ia) tiene una guía sobre qué es y cómo funciona, y otra sobre [cómo crear una base de conocimiento con IA](https://duotach.com/blog/como-crear-base-de-conocimiento-ia). [Rastrea IA](https://rastreaia.com/cerebro-organizacional) presenta su producto Odin-RS como «el cerebro organizacional», con una capacidad documental sobre procesos y documentos. También lo usan [Magnesium](https://magnesium.team/blog/company-brain-cerebro-empresa-ia), que explica qué es un «company brain», [SPAIS IA](https://spaisconsulting.com/agencia-ia/cerebro-de-empresa/), con su página «Cerebro de empresa con IA», y [TintoAI](https://tintoai.com/cerebro/), que explica qué es un cerebro empresarial y cómo se contrata.
+
+## En resumen
+
+Un cerebro de empresa con IA deja que tu equipo le pregunte a los documentos internos y reciba la respuesta con la fuente. Empezá por lo que más se pregunta, dejá una sola versión vigente por tema, revisá los permisos de las carpetas y probá con preguntas reales. Si el problema es encontrar la información, una base que responde alcanza; si además querés que la IA haga cosas en tus sistemas, es un agente que ejecuta.
+
+Si querés ver qué documentos y qué permisos ordenar primero en tu pyme, pedí un **[diagnóstico de 20 minutos, sin cargo](/diagnostico)**.
+
+## Preguntas frecuentes
+
+### ¿Qué es un «cerebro de empresa» con IA?
+
+Es el conocimiento escrito de una empresa (procedimientos, listas de precios, condiciones comerciales, políticas) al que el equipo le pregunta con sus palabras, y que responde mostrando de dónde salió la respuesta.
+
+### ¿En qué se diferencia de preguntarle a ChatGPT o de subir documentos a un chat?
+
+Un chat genérico sin acceso a tus documentos responde con conocimiento general y puede inventar. Subir documentos a un chat sirve para una consulta puntual, pero no ordena versiones ni permisos por persona.
+
+### ¿Qué documentos conviene ordenar primero?
+
+Los que más se preguntan y los que más dependen de una o dos personas: procedimientos frecuentes, la lista de precios vigente, las condiciones comerciales y las políticas internas, con una sola versión vigente por tema.
+
+### ¿Cómo evito que alguien del equipo vea información que no le corresponde?
+
+Revisá con quién están compartidas las carpetas antes de conectarlas, separá lo sensible (sueldos, contratos, acuerdos individuales, datos personales) y probá con un usuario sin acceso.
+
+### ¿Cómo sé si la respuesta es correcta?
+
+Revisá la respuesta y la fuente por separado: abrí el documento citado y fijate que respalde la respuesta y sea la versión vigente. Una fuente permite revisar, pero no garantiza que la respuesta sea correcta.
+
+### ¿Es lo mismo que preguntarle a mis ventas, stock y cobranzas?
+
+No. Preguntarle a tus datos responde con los números y registros del sistema. Un cerebro de empresa responde con documentos escritos y muestra de dónde salió.
+
+### ¿Cuándo alcanza una base de conocimiento y cuándo necesito agentes que ejecuten?
+
+Si el problema es encontrar la información, alcanza con una base que responde con la fuente. Si querés que además consulte el sistema, arme borradores o cargue algo, es un agente que ejecuta, con aprobación de una persona en lo sensible.
+
+### ¿Cómo mantengo actualizado el conocimiento?
+
+Nombrá un responsable, actualizá la base cada vez que cambia un proceso, un precio o una condición, y usá las preguntas sin respuesta como lista de lo que falta documentar.
+    `.trim(),
+  },
+
+  {
+    slug: 'cargar-productos-mercado-libre-tiendanube-ia',
+    title: 'Cargar productos nuevos en Mercado Libre y Tiendanube con IA: del archivo del sistema de gestión a la ficha publicada, aunque tu sistema no tenga API',
+    description:
+      'Cómo pasar del archivo de tu sistema de gestión a la ficha publicada en Mercado Libre y Tiendanube con IA: detectar qué es nuevo, evitar duplicados y aprobar.',
+    date: '2026-12-21',
+    category: 'Automatización & IA',
+    readTime: '11 min',
+    content: `
+## Respuesta corta
+
+Llega mercadería nueva. Alguien abre el sistema de gestión, copia código, nombre y precio, busca las fotos y carga la misma ficha en Mercado Libre y otra vez en Tiendanube. Si entran productos seguido, la cola crece y aparecen publicaciones repetidas.
+
+Se puede automatizar ese camino, incluso si tu sistema de gestión no tiene API, **siempre que pueda exportar el catálogo**. Ese archivo se lee, se compara con lo publicado en los dos canales y sirve para preparar fichas con ayuda de IA. Una persona aprueba cada ficha, y solo lo aprobado se publica por las API oficiales.
+
+**Puntos clave**
+
+- **Si tu sistema de gestión no tiene API pero puede exportar el catálogo, ese archivo alcanza para empezar**: se lee, se compara con lo publicado y se preparan las fichas.
+- **Antes de redactar, hay que clasificar**: nuevo, variante, kit o ya publicado. Lo dudoso queda para revisión, así no se duplican publicaciones.
+- **La IA arma título, descripción e imágenes a partir de datos verificados**; el código y el precio salen del sistema y de tus reglas, no de la IA.
+- **Una persona aprueba cada ficha antes de publicar**, y aprobar no es lo mismo que habilitar la publicación.
+- **En Mercado Libre se publica por la API oficial**, con una aplicación que autorizás; no con bots o agentes que manejen el sitio, que sus términos prohíben sin autorización expresa.
+
+¿Tu equipo sigue cargando a mano cada producto nuevo en dos canales? Lo vemos en un **[diagnóstico de 20 minutos, sin cargo](/diagnostico)**.
+
+*Información verificada el 21/12/2026.*
+
+## Por qué el alta de productos se vuelve un cuello de botella
+
+Dar de alta un producto parece una tarea chica, pero se multiplica: se carga una vez por canal, las descripciones quedan distintas, las variantes y los kits suman decisiones y aparecen duplicados.
+
+Un ejemplo publicado por otro proveedor lo muestra. Según el [caso «La pañalera» publicado por Duotach](https://duotach.com/casos-exito/fichas-producto-ia-mercado-libre-tienda-nube) (10/12/2026), esta tienda argentina de bebés y maternidad tiene «unos 20.000 productos en su sistema de gestión, unas 13.000 publicaciones activas» y le entran «entre 20 y 25 productos nuevos por día». Cada producto nuevo, con fotos, título, descripción, variantes y kits, «lo daba de alta a mano un equipo de publicaciones de tres personas, y la cola de pendientes crecía todos los días». Además, «el sistema de gestión no tiene API: lo único disponible es un archivo de exportación que se genera cada madrugada». Son cifras de ese caso, no un promedio ni un resultado de Nimbo.
+
+## Paso 1: sacar el catálogo del sistema, aunque no tenga API
+
+Una API es la puerta que deja un sistema para que otro programa lea o cargue datos. Sin ella, puede haber circuito igual, pero el punto de partida es otro.
+
+| Situación del sistema de gestión | Qué se puede hacer |
+| --- | --- |
+| Tiene API | Leer el catálogo directo por la API |
+| No tiene API, pero exporta el catálogo (un archivo o una planilla) | Leer el archivo exportado, validarlo y preparar las fichas para revisión |
+| No tiene API ni exportación | Primero hay que resolver cómo sacar los datos; sin eso no hay circuito automático |
+
+Por eso, el «aunque tu sistema no tenga API» vale **si el sistema puede exportar el catálogo**. Si no exporta nada, el primer trabajo es encontrar una forma de sacar esos datos. [Olpa Group](https://olpagroup.com/automatizar-mercado-libre-con-tu-sistema-de-gestion/) (16/11/2026) lo resume así: para integrar Mercado Libre, el sistema «necesita poder recibir y enviar datos por una API o, como mínimo, importar archivos», y «los sistemas cerrados, sin API ni importación» son los que complican la integración.
+
+Con un archivo de exportación, revisá cada cuánto se genera, qué campos trae (código, nombre, variantes, precio y datos del producto) y si se reconoce un archivo repetido: la [guía de Duotach sobre el método](https://duotach.com/blog/automatizar-alta-productos-ecommerce-ia) (31/8/2026) cuenta que su flujo «registra cada importación y reconoce si vuelve a llegar el mismo archivo».
+
+## Paso 2: detectar qué es nuevo, variante, kit o ya publicado
+
+Lo difícil no es escribir la descripción: es saber si cada producto es nuevo, una variante de algo que ya vendés, un kit o algo ya publicado. A veces, como en el caso de Duotach, «el código de producto no alcanza para identificar cada artículo». Antes de armar la ficha, se compara el archivo con lo publicado en los dos canales:
+
+| Qué llega del archivo | Qué corresponde | Si hay dudas |
+| --- | --- | --- |
+| Producto que no está publicado en ningún canal | Alta nueva | — |
+| Variante (otro talle, color) de un producto ya publicado | Sumarla como variante o publicación relacionada, según cómo agrupe cada canal | Revisión |
+| Kit o combo | Publicarlo con su composición y precio definidos por el negocio | Si no está clara la composición, revisión |
+| Producto ya publicado sin cambios | No hacer nada | — |
+| Producto ya publicado con cambios (descripción, datos) | Actualizar la publicación existente, no crear otra | Revisión |
+| Coincidencia ambigua o datos incompletos | No publicar todavía | Revisión humana |
+
+La regla de fondo: **si la coincidencia es dudosa, el producto queda para revisión en vez de arriesgar un duplicado.** En el caso de Duotach, «un clasificador decide qué es cada producto y retiene el alta cuando la identidad no es segura, en vez de arriesgar una publicación duplicada».
+
+Importa porque Mercado Libre es estricto. Según su [guía sobre publicaciones duplicadas](https://vendedores.mercadolibre.com.ar/nota/publicaciones-duplicadas-que-son-y-como-evitarlas), las duplicadas son publicaciones de un mismo producto «con las mismas condiciones de venta», y «no están permitidas y se anulan automáticamente». Por eso recomienda usar variantes dentro de una misma publicación.
+
+## Paso 3: armar la ficha con IA, con datos verificados
+
+La IA puede ayudar a armar la ficha: redacta y propone, pero no decide los datos del negocio.
+
+| Parte de la ficha | Qué puede hacer la IA | Qué tiene que salir de los datos o de una persona |
+| --- | --- | --- |
+| Título | Proponerlo con plantillas y datos del producto | Revisar que distinga el producto y respete las reglas del canal |
+| Descripción | Redactarla o corregirla a partir de datos verificados | Revisar que no invente características; corregir errores del sistema de origen |
+| Atributos y ficha técnica | Sugerir o completar faltantes | Confirmar medidas, materiales, compatibilidades |
+| Imágenes | Buscar o componer a partir de fotos reales del producto | Verificar que la foto sea del producto correcto y no engañe |
+| SKU / código | — | Sale del catálogo |
+| Precio | — | Sale del catálogo y de las reglas del negocio |
+| Publicar | — | Solo después de la aprobación |
+
+Duotach lo dice así en su guía: «La IA ayuda a redactar títulos y descripciones, no a decidir el precio ni el SKU».
+
+- **Si la descripción del sistema trae errores, no se copia tal cual.** En el caso de Duotach, esa descripción «tiene errores sistemáticos».
+- **Las imágenes parten de fotos reales del producto**, sin mostrar un producto distinto ni características que no tiene.
+- **Los atributos completos importan.** Según [enRetail](https://www.enretail.com/2026/11/02/ia-mercado-libre-optimizar-publicaciones-pymes/) (2/11/2026), con la búsqueda con IA de Mercado Libre un campo vacío es una pregunta que la IA no puede responder.
+- **Mercado Libre también ofrece sus propias funciones de IA.** Sus [términos adicionales para funcionalidades de IA](https://www.mercadolibre.com.ar/ayuda/57230) incluyen la «generación automática o asistida de publicaciones, incluyendo títulos, descripciones y fichas técnicas» y de imágenes, y dicen que quien publica es responsable de ese contenido y «debe revisarlo y validarlo antes de publicarlo».
+
+## Paso 4: revisión humana antes de publicar
+
+Preparar no es publicar: una cosa es armar la ficha y otra, publicar solo lo aprobado. Duotach lo plantea así: «Aprobar una ficha y habilitar su publicación son controles distintos».
+
+Cada ficha preparada llega a un tablero o lista de revisión, y la persona la aprueba o pide cambios. En el caso de Duotach, la revisión se hace en Notion y «a los canales sale solo una ficha aprobada»; según ese caso, a diciembre de 2026 se publican 50 fichas por día en los canales.
+
+Conviene revisar la clasificación, que el texto y las fotos correspondan al producto, los atributos, y que el código y el precio coincidan con el sistema. Como criterio general, mirá [qué puede hacer solo un agente de IA y qué aprueba una persona](/blog/que-puede-hacer-solo-un-agente-de-ia-y-que-aprueba-una-persona).
+
+## Paso 5: publicar por la API oficial, en cada canal a su manera
+
+| Tema | Mercado Libre | Tiendanube |
+| --- | --- | --- |
+| Camino para publicar de forma automática | API oficial, con una aplicación que el vendedor autoriza | [API de productos](https://tiendanube.github.io/api-documentation/resources/product), que permite crear productos, variantes e imágenes; importación por CSV para cargas puntuales |
+| Qué evitar | Bots o agentes que manejen el sitio o la cuenta sin autorización expresa (cláusula 12) | — |
+| Variantes | Según la categoría y el modelo de publicación ([User Products](https://developers.mercadolibre.com.ar/es_ar/user-products)) | Producto con variantes |
+| Duplicados | No permitidos; se anulan automáticamente | — |
+
+**En Mercado Libre, nada de bots que manejen el sitio.** La [cláusula 12 de los términos y condiciones](https://www.mercadolibre.com.ar/ayuda/terminos-y-condiciones-de-uso_991) (versión vigente desde el 15/10/2026) prohíbe bots, agentes y cualquier otro software o servicio, «incluidos los basados en inteligencia artificial», que actúen de forma autónoma o semiautónoma para acceder, interactuar u operar en el sitio «sin la autorización expresa de Mercado Libre». El camino previsto para automatizar publicaciones es la API oficial, con una aplicación que el vendedor autoriza. Su [documentación para publicar productos](https://developers.mercadolibre.com.ar/es_ar/publica-productos) pide tener en cuenta User Products en los nuevos desarrollos.
+
+**La misma ficha no tiene por qué ser igual en los dos canales.** Según Duotach, en su caso un grupo de colores podía quedar como una ficha con variantes en Tiendanube y, para ciertos grupos en Mercado Libre, como una publicación por SKU; aclara que no es una regla general. Antes de copiar un catálogo, definí qué datos se comparten y qué se decide por canal: agrupación, categoría, atributos, imágenes y precio de alta.
+
+## Cuándo te alcanzan las herramientas de las plataformas
+
+No siempre hace falta un circuito a medida:
+
+| Tu situación | Qué evaluar primero |
+| --- | --- |
+| Pocos productos nuevos y fichas completas | Carga manual o [CSV de Tiendanube](https://ayuda.tiendanube.com/es_ES/122710-importar-y-exportar-productos/como-cargar-una-gran-cantidad-de-productos); [publicador masivo de Mercado Libre](https://vendedores.mercadolibre.com.ar/nota/publica-muchos-productos-a-la-vez), que completa datos faltantes y pide revisar |
+| Catálogo ordenado en Tiendanube que querés llevar a Mercado Libre | Una app de la tienda de aplicaciones de Tiendanube que publique en marketplaces, como Astroselling o VentiApp ([ayuda de Tiendanube](https://ayuda.tiendanube.com/es_AR/canales-de-ventas/como-vincular-mi-cuenta-de-mercado-libre-con-mi-tienda)) |
+| Productos ya cargados con campos vacíos en Tiendanube | [Edición masiva con IA](https://ayuda.tiendanube.com/es_AR/como-completar-de-forma-masiva-datos-de-mis-productos-con-ia) (hasta 20 productos por vez) o [Lumi](https://ayuda.tiendanube.com/es_ES/consejos-de-uso/como-me-puede-ayudar-lumi-a-gestionar-mi-catalogo-de-productos), que aplica cambios solo cuando los confirmás; revisando lo generado |
+| Altas recurrentes desde el sistema de gestión, con variantes, kits y dos canales | Un circuito que clasifique, prepare la ficha, la deje revisar y publique lo aprobado |
+
+Duotach aclara que «el volumen por sí solo no justifica una integración a medida»: importa cuánto trabajo se repite antes de publicar y cuántas excepciones tiene que resolver el equipo.
+
+En Nimbo armamos automatizaciones e integraciones conectadas a los sistemas de pymes argentinas. El trabajo arranca mirando de dónde salen los datos (el sistema, un archivo, una planilla) y qué tiene que aprobar una persona.
+
+## Después de publicar: que el stock sea el mismo en todos lados
+
+Una vez publicado el producto, empieza otro trabajo: que el stock sea el mismo en todos lados y no se venda lo que no hay. Eso lo explicamos en [cómo sincronizar el stock de Tiendanube y Mercado Libre con tu sistema de gestión](/blog/sincronizar-stock-tiendanube-mercado-libre-sistema-de-gestion).
+
+## Checklist: del archivo del sistema a la ficha publicada
+
+- [ ] Sabés cómo sacar el catálogo del sistema de gestión (API o archivo de exportación) y qué campos trae.
+- [ ] Cada producto y variante tiene un código único, el mismo en el sistema y en las publicaciones.
+- [ ] El archivo se compara con lo ya publicado en Mercado Libre y en Tiendanube.
+- [ ] Cada producto queda clasificado: nuevo, variante, kit, ya publicado o dudoso.
+- [ ] Lo dudoso o incompleto queda para revisión, no se publica.
+- [ ] Título, descripción e imágenes se arman con datos verificados; SKU y precio salen del sistema.
+- [ ] Una persona revisa y aprueba cada ficha, o pide cambios.
+- [ ] Solo se publica lo aprobado, por la API oficial de cada canal, sin bots que manejen el sitio de Mercado Libre.
+- [ ] La ficha se adapta a cada canal (agrupación, categoría, atributos, imágenes).
+- [ ] Después de publicar, el stock queda sincronizado con el sistema de gestión.
+- [ ] Queda registro de qué se publicó, cuándo y quién lo aprobó.
+
+## Qué ya explican otros
+
+Este tema ya tiene material publicado: [Duotach](https://duotach.com/blog/automatizar-alta-productos-ecommerce-ia) tiene una guía del método y el caso de La pañalera; Tiendanube y Mercado Libre documentan sus herramientas y reglas; [Olpa Group](https://olpagroup.com/automatizar-mercado-libre-con-tu-sistema-de-gestion/) trata la integración con el sistema de gestión, y [enRetail](https://www.enretail.com/2026/11/02/ia-mercado-libre-optimizar-publicaciones-pymes/) las publicaciones para la búsqueda con IA. Esta guía junta, para el dueño de una pyme, el circuito completo desde el archivo del sistema hasta los dos canales, con esas herramientas y las reglas de Mercado Libre.
+
+## En resumen
+
+Sacá el catálogo del sistema de gestión, aunque sea con un archivo de exportación; clasificá cada producto y frená lo dudoso; dejá que la IA arme título, descripción e imágenes con datos verificados, mientras el código y el precio salen del sistema; hacé que una persona apruebe cada ficha; y publicá solo lo aprobado por la API oficial de cada canal. Después, mantené el stock sincronizado.
+
+Si querés ver cómo sería este circuito con tu sistema de gestión y tus canales, pedí un **[diagnóstico de 20 minutos, sin cargo](/diagnostico)**.
+
+## Preguntas frecuentes
+
+### ¿Cómo cargo productos nuevos en Mercado Libre y Tiendanube sin hacerlo a mano?
+
+Sacá el catálogo del sistema de gestión, comparalo con lo publicado en los dos canales y prepará las fichas de lo nuevo con ayuda de IA. Una persona aprueba cada ficha, y solo lo aprobado se publica por las API oficiales.
+
+### ¿Se puede automatizar el alta de productos si mi sistema de gestión no tiene API?
+
+Sí, si el sistema puede exportar el catálogo. Ese archivo se lee, se compara con lo publicado y sirve para preparar fichas que una persona revisa. Si el sistema no tiene API ni exporta nada, primero hay que resolver cómo sacar los datos.
+
+### ¿Qué hace la IA al armar una ficha de producto y qué no?
+
+Puede proponer el título, redactar la descripción, sugerir atributos y armar imágenes a partir de fotos reales, con datos verificados. No decide el código ni el precio, que salen del catálogo y de las reglas del negocio, y no publica sin aprobación.
+
+### ¿Cómo evito publicaciones duplicadas al cargar productos nuevos en Mercado Libre?
+
+Compará el producto con lo ya publicado y clasificalo: nuevo, variante, kit o ya publicado. Si hay dudas, dejalo para revisión. Mercado Libre no permite publicaciones duplicadas y las anula automáticamente.
+
+### ¿Puedo usar un bot o un agente de IA para publicar en Mercado Libre?
+
+Los términos de Mercado Libre prohíben bots, agentes y software basado en IA que operen en el sitio sin autorización expresa. Para automatizar publicaciones, el camino previsto es la API oficial, con una aplicación que el vendedor autoriza.
+
+### ¿La IA publica sola o alguien tiene que aprobar?
+
+No hace falta que publique sola. Lo recomendable es que prepare la ficha, que una persona la apruebe y que solo se publique lo aprobado. Aprobar una ficha y habilitar su publicación son controles distintos.
+
+### ¿La misma ficha sirve para Mercado Libre y para Tiendanube?
+
+No necesariamente. Definí qué datos se comparten y qué cambia por canal: agrupación de variantes, categoría, atributos, imágenes y precio de alta.
+
+### ¿Cuándo me alcanzan las herramientas de las plataformas y cuándo conviene un circuito a medida?
+
+Con pocos productos nuevos y fichas completas, pueden alcanzar el CSV de Tiendanube o el publicador masivo de Mercado Libre; con el catálogo ordenado en Tiendanube, una app puede publicarlo en Mercado Libre. Un circuito que clasifique, prepare, deje revisar y publique tiene más sentido cuando las altas llegan seguido desde el sistema de gestión, con variantes, kits y dos canales.
+    `.trim(),
+  },
+
+  {
+    slug: 'planilla-ya-no-da-mas-sistema-propio-pyme',
+    title: 'Tu pyme funciona en una planilla que ya no da más: señales de que llegó el momento de pasar a un sistema propio y cómo hacerlo sin frenar la operación',
+    description:
+      'Señales de que la planilla de tu pyme ya no da más, qué revisar antes de cambiar y cómo pasar a un sistema propio por etapas, empezando por lo que más duele.',
+    date: '2026-12-21',
+    category: 'Transformación Digital',
+    readTime: '9 min',
+    content: `
+## Respuesta corta
+
+La planilla principal tiene pestañas para todo, alguien pasa a mano los pedidos de WhatsApp y, para saber cuánto se le debe a un proveedor, hay que revisar tres lugares. Hoy esa planilla es el sistema de la empresa.
+
+**Respuesta corta:** la señal no suele ser la cantidad de celdas, sino el trabajo alrededor de la planilla: datos copiados en varias pestañas, cargas a mano, versiones distintas y nadie que sepa con certeza cuánto se debe o cuánto hay. Antes de cambiar, fijate si alcanza con ordenarla o conectar lo que ya usás. Si hace falta un sistema, empezá por lo que más duele y migrá por etapas, con fecha de corte y plan de vuelta atrás.
+
+Aclaración: «sistema propio» acá quiere decir un sistema armado para la forma de trabajar de tu pyme (a medida, o uno existente configurado e integrado), no un sistema hecho por vos con IA.
+
+**Puntos clave**
+
+- **Mirá el trabajo alrededor de la planilla:** datos repetidos, cargas a mano, varias versiones, dependencia de una persona.
+- **Antes de cambiar, revisá si alcanza con ordenar la planilla o conectar lo que ya usás.**
+- **Empezá por el proceso que más duele**, no por toda la operación junta.
+- **Migrá por etapas:** datos limpios, un circuito de prueba, convivencia definida, corte con fecha y plan de vuelta atrás.
+- **El equipo puede seguir trabajando como siempre donde se pueda**, por ejemplo, pidiendo por WhatsApp.
+
+¿No sabés por dónde empezar con tu planilla? Lo vemos en un **[diagnóstico de 20 minutos, sin cargo](/diagnostico)**.
+
+*Información verificada el 21/12/2026.*
+
+## Señales de que tu planilla ya no da más
+
+Una planilla sigue siendo útil para muchas tareas; el problema aparece cuando ahí vive la operación diaria. Estas señales son orientativas, sin un número a partir del cual haya que cambiar:
+
+| Señal | Cómo se ve en el día a día | Por qué importa |
+| --- | --- | --- |
+| **Datos copiados en varias pestañas o archivos** | El mismo proveedor o cliente aparece en varias hojas con datos distintos | Nadie sabe cuál es la versión buena |
+| **Pedidos o datos que llegan por WhatsApp y se cargan a mano** | Alguien pasa mensajes sueltos a la planilla | Errores de carga y demoras; si sale mal imputado, no se sabe qué se debe |
+| **Nadie sabe con certeza cuánto se debe o cuánto hay** | Para saber la deuda con un proveedor o el gasto de un proyecto hay que armar el informe cada vez | Decisiones con datos viejos |
+| **Varias personas editan el mismo archivo** | Versiones distintas, cambios que se pisan | Conflictos y datos perdidos |
+| **Depende de una persona que entiende la planilla** | Si esa persona falta, nadie sabe qué hace cada fórmula | Riesgo operativo |
+| **Fórmulas rotas, lentitud o planilla cerca de su límite** | Cada carga recalcula todo; aparecen errores | Errores y tiempo perdido |
+| **Lo pedido, lo entregado y lo facturado no coinciden** | El cruce se hace a ojo | Diferencias de stock, deuda o facturación |
+
+[Duotach](https://duotach.com/blog/migrar-excel-sistema-multiusuario) (8/11/2026) aclara que el hecho de que varias personas editen una planilla no obliga por sí solo a contratar un sistema nuevo: la decisión cambia cuando necesitás controlar quién puede modificar cada registro. Y [La Pyme](https://www.lapyme.com.ar/comparativas/sistema-de-gestion-vs-excel) propone mirar la cantidad de decisiones que tomás con datos en los que ya no confiás.
+
+Se parece a [cuando el sistema lo entiende una sola persona](/blog/documentar-con-ia-sistema-viejo-pyme).
+
+## ¿Mi planilla de Google Sheets llegó al límite?
+
+Según la [ayuda de Google Drive](https://support.google.com/drive/answer/37603?hl=es), una hoja de cálculo de Google Sheets admite **hasta 20 millones de celdas o 100 MB**. Google lo [subió desde 10 millones el 10/9/2026](https://workspaceupdates.googleblog.com/2026/09/doubled-cell-limits-in-google-sheets-now-generally-available.html). El tamaño rara vez es el problema principal: lo que suele trabar la operación son los datos duplicados, las cargas manuales, la falta de permisos y registro de cambios, y la duda sobre cuánto se debe o cuánto hay. Una planilla más grande no lo resuelve.
+
+## Antes de cambiar: ¿alcanza con ordenar o conectar lo que ya tenés?
+
+Fijate si alcanza con menos:
+
+| Camino | Cuándo puede alcanzar | Qué revisar |
+| --- | --- | --- |
+| **Ordenar la planilla** | Pocas personas, un proceso simple, reglas claras | Una sola versión, permisos de edición, validaciones, respaldo |
+| **Conectar lo que ya usás** | El problema es copiar datos de un lado a otro (WhatsApp, mail, planilla, sistema de gestión, facturación) | Que cada dato se cargue una sola vez y llegue a donde tiene que estar |
+| **Pasar a un sistema (existente o a medida)** | Necesitás reglas por registro, permisos por persona, historial de cambios y un solo lugar para cada dato | Qué proceso va primero, cómo se migran los datos y cómo se hace el corte |
+
+[Conectar WhatsApp, planillas y facturación](/automatizacion-e-integracion) puede alcanzar cuando lo que duele es la copia manual.
+
+Si hace falta un sistema, elegir entre uno existente y uno a medida es otra decisión, que no desarrollamos acá.
+
+## Empezá por el proceso que más duele
+
+No hace falta reemplazar todo a la vez. Elegí un circuito acotado, por ejemplo los pedidos que llegan por WhatsApp o las cuentas corrientes de proveedores. [Duotach](https://duotach.com/blog/migrar-excel-sistema-multiusuario) lo plantea así antes de pedir presupuesto: «elegí un circuito acotado». En Nimbo trabajamos con la misma idea en [software a medida para pymes](/software-a-medida), entregado «por partes, empezando por lo que más duele».
+
+Priorizá donde se cruzan más señales: carga a mano, versiones distintas o dudas sobre los números.
+
+## Prepará la planilla antes de migrar
+
+Si migrás datos desordenados, el desorden pasa al sistema nuevo:
+
+| Paso | Qué hacer | Para qué |
+| --- | --- | --- |
+| **Inventario** | Listar archivos, pestañas, columnas calculadas, fórmulas y reportes que dependen de la planilla | Saber qué hay que migrar y qué no |
+| **Versión buena** | Definir qué pestaña o archivo es la fuente de cada dato | Evitar migrar datos contradictorios |
+| **Limpieza** | Unificar nombres de clientes y proveedores, sacar duplicados, completar datos faltantes | Que el sistema arranque con datos confiables |
+| **Reglas** | Anotar las reglas que hoy viven en fórmulas o en la cabeza de alguien | Que el sistema las aplique igual |
+| **Responsable** | Definir quién valida los datos migrados | Que alguien del equipo confirme que está bien |
+
+[Somos Idle](https://somosidle.com/blog-migrar-excel-a-erp/) (19/8/2026) incluye el inventario y la limpieza entre sus pasos, y advierte que migrar datos sucios hace que el sistema nuevo arranque con los mismos problemas. Duotach suma que «la unidad de migración es la regla, además de la fila».
+
+Definí qué histórico se importa, qué queda solo para consulta y guardá una copia de la planilla original.
+
+## Cómo migrar por etapas sin frenar la operación
+
+Para que pedidos, entregas y cobros sigan funcionando:
+
+| Etapa | Qué pasa | Cómo cuidar la operación |
+| --- | --- | --- |
+| **1. Piloto** | Un circuito acotado funciona en el sistema, primero con revisión | El resto sigue en la planilla |
+| **2. Convivencia controlada** | Planilla y sistema conviven durante un período definido, con una regla clara de dónde se carga cada cosa | Evitar la doble carga indefinida: definir desde el inicio qué se carga dónde |
+| **3. Corte** | Fecha definida para dejar de cargar en la planilla, con saldos iniciales cargados y revisados | Equipo avisado y capacitado antes |
+| **4. Vuelta atrás** | Plan de qué hacer si algo crítico falla | Poder volver a la forma anterior por un tiempo corto |
+| **5. Siguiente etapa** | Sumar el próximo proceso | Repetir el ciclo |
+
+La convivencia tiene que ser definida y corta. [Somos Idle](https://somosidle.com/blog-migrar-excel-a-erp/) advierte que registrar en los dos lugares en paralelo «duplica el trabajo» y confunde sobre cuál tiene el dato correcto. [Ingenio Solutions](https://ingeniosolutions.com.ar/blog/migrar-de-sap-tango-o-excel-a-odoo-sin-frenar-ventas-14) suma un paralelo operativo definido, una fecha de corte comunicada, un plan de contingencia y el equipo capacitado antes del corte. Duotach recomienda que la vuelta atrás contemple lo ya registrado en el sistema nuevo.
+
+**¿Hay que dejar de tomar pedidos por WhatsApp?** No necesariamente: el equipo puede seguir trabajando como siempre y el sistema registrar lo que llega, con revisión de lo que no queda claro.
+
+Una fuente ordenada ayuda si después querés [preguntarle a tus datos con IA](/blog/preguntarle-a-tus-datos-con-ia-ventas-stock-cobranzas).
+
+## Ejemplo de referencia: Nodo Construcciones, según Duotach
+
+Este [caso de Duotach](https://duotach.com/casos-exito/sistema-gestion-constructora) (10/12/2026), ajeno a Nimbo y todavía en implementación, junta varias señales.
+
+Según Duotach, Nodo Construcciones llevaba en junio de 2026 24 obras en paralelo, con pedidos de materiales por WhatsApp y la administración en Google Sheets. La principal tenía 25 pestañas, con «la misma información copiada en varias», y ocupaba cerca del 92 % del límite de 10 millones de celdas que tenía Google Sheets en ese momento, antes del aumento de septiembre de 2026. Duotach describe cargas a mano, fórmulas rotas y lentitud.
+
+En la solución, el equipo sigue pidiendo por WhatsApp, lo dudoso va a una cola de revisión y el envío al proveedor requiere la aprobación de una persona. El pasaje empezó por los pedidos, con un circuito piloto.
+
+Duotach informa que a diciembre de 2026 hay 20 obras que cargan sus pedidos de materiales por el sistema y que el pasaje de la administración es un plan acordado para diciembre; su listado de casos lo marca «En implementación». No es una migración terminada.
+
+## Checklist para pasar de la planilla a un sistema
+
+- [ ] Anotaste qué señales ves (datos copiados, cargas a mano, versiones distintas, dependencia de una persona).
+- [ ] Revisaste si alcanza con ordenar la planilla o conectar lo que ya usás.
+- [ ] Elegiste el proceso que más duele para empezar.
+- [ ] Hiciste un inventario de archivos, pestañas, fórmulas y reportes.
+- [ ] Definiste cuál es la versión buena de cada dato y limpiaste duplicados.
+- [ ] Anotaste las reglas que hoy están en fórmulas o en la cabeza de alguien.
+- [ ] Probaste el primer circuito con revisión antes de usarlo para todo.
+- [ ] Definiste cuánto dura la convivencia entre planilla y sistema y qué se carga dónde.
+- [ ] Fijaste una fecha de corte, con saldos iniciales revisados y el equipo avisado.
+- [ ] Tenés un plan de vuelta atrás si algo crítico falla.
+- [ ] Hay una persona interna responsable de cada etapa.
+
+## Qué ya explican otros
+
+El tema ya se trató en varios lugares: la guía de [Duotach](https://duotach.com/blog/migrar-excel-sistema-multiusuario) para migrar desde Excel, [La Pyme](https://www.lapyme.com.ar/comparativas/sistema-de-gestion-vs-excel), [Catalizadora](https://catalizadora.ai/blog/cuando-dejar-excel-y-pasar-a-sistema-erp-en-pyme), [Somos Idle](https://somosidle.com/blog-migrar-excel-a-erp/), [Ingenio Solutions](https://ingeniosolutions.com.ar/blog/migrar-de-sap-tango-o-excel-a-odoo-sin-frenar-ventas-14), [Nubox](https://blog.nubox.com/empresas/checklist-pyme-dejar-planillas-excel) y [Elevon](https://www.elevon.me/blog/senales-pyme-mas-alla-de-excel/).
+
+## En resumen
+
+Mirá el trabajo alrededor de la planilla más que su tamaño y revisá si alcanza con ordenarla o conectar lo que ya usás. Si hace falta un sistema propio, empezá por lo que más duele, prepará los datos y migrá por etapas.
+
+Si querés ver qué conviene en tu caso, pedí un **[diagnóstico de 20 minutos, sin cargo](/diagnostico)**.
+
+## Preguntas frecuentes
+
+### ¿Cómo sé si llegó el momento de dejar la planilla y pasar a un sistema?
+
+Mirá el trabajo alrededor de la planilla: datos copiados, cargas a mano desde WhatsApp, varias versiones, dependencia de una persona o dudas sobre cuánto se debe o cuánto hay. Antes de cambiar, revisá si alcanza con ordenarla o conectar lo que ya usás.
+
+### ¿Qué hago si mi planilla de Google Sheets está cerca del límite?
+
+Según la ayuda de Google, admite hasta 20 millones de celdas o 100 MB. Pero el tamaño rara vez es el problema principal: lo que suele trabar la operación son los datos duplicados, las cargas manuales y la falta de permisos y registro de cambios.
+
+### ¿Conviene ordenar la planilla antes de cambiarla por un sistema?
+
+Sí, revisá primero si alcanza con ordenarla o conectar lo que ya usás. Si igual migrás, prepararla evita trasladar el desorden al sistema nuevo.
+
+### ¿Por dónde empiezo si quiero reemplazar las planillas por un sistema?
+
+Por el proceso que más duele, en un circuito acotado, como los pedidos o las cuentas corrientes de proveedores.
+
+### ¿Cómo migro de una planilla a un sistema sin frenar la operación?
+
+Empezá por lo que más duele, limpiá los datos, probá ese circuito con revisión, hacé convivir planilla y sistema durante un período definido y fijá una fecha de corte con saldos revisados y un plan de vuelta atrás.
+
+### ¿Tengo que dejar de tomar pedidos por WhatsApp si paso a un sistema?
+
+No necesariamente. El equipo puede mantener su forma de trabajo y el sistema registrar lo que llega, con revisión de lo que no queda claro.
+
+### ¿Sistema a medida o sistema existente?
+
+Es una decisión aparte. En los dos casos sirven los mismos pasos: empezar por un circuito, preparar los datos y migrar por etapas.
+
+### ¿Qué pasa con los datos que ya tengo en la planilla?
+
+Se define qué histórico se importa, qué queda solo para consulta y cómo se conserva el original, después de limpiar duplicados y unificar nombres.
+    `.trim(),
+  },
+
+  {
     slug: 'probar-agente-de-ia-antes-de-lanzarlo',
     title: 'Cómo probar un agente de IA antes de soltarlo con tus clientes (y qué reglas tienen que ir en código, no en el prompt)',
     description:
