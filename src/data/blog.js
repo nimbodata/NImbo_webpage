@@ -164,6 +164,529 @@ Cuando alguien lo confirma y queda guardado el acuse o el comprobante. Si nadie 
   },
 
   {
+    slug: 'comercio-agentico-pymes-tiendanube-catalogo',
+    title: 'Comercio agéntico para tu pyme: cómo preparar tu tienda online y tu catálogo para que ChatGPT, Gemini y otros asistentes recomienden tus productos',
+    description:
+      'Comercio agéntico para pymes: prepará tu tienda Tiendanube o propia para que ChatGPT y Gemini recomienden tus productos, y qué no está disponible en Argentina.',
+    date: '2026-12-22',
+    category: 'Automatización & IA',
+    readTime: '10 min',
+    content: `
+## Respuesta corta
+
+Un cliente le pide a ChatGPT: «recomendame zapatillas de running para asfalto, talle 41», y el asistente compara fichas, precios y stock de varias tiendas. En Argentina, hoy, el asistente puede encontrar, comparar y armar el carrito, pero el pago lo termina el cliente en tu tienda; el pago dentro de Google todavía no está disponible acá.
+
+**Puntos clave**
+
+- **Comercio agéntico** es cuando un asistente de IA busca, compara y arma el pedido por encargo de una persona.
+- **En Argentina, hoy, el asistente puede encontrar, comparar y armar el carrito; el pago se termina en tu tienda.** El pago dentro de Google todavía no está disponible acá.
+- **Tiendanube dice que su integración con UCP se libera de forma gradual, sin costo adicional ni configuración técnica.**
+- **Lo que depende de vos:** Merchant Center al día, fichas con atributos y preguntas frecuentes, stock y precios iguales a los del sistema de gestión, datos estructurados y un checkout sin fricciones.
+- **Medí aparte** lo que llega desde asistentes antes de invertir más, y desconfiá de promesas de «posicionarte en la IA».
+
+¿Querés revisar tu tienda y tu catálogo? Lo vemos en un **[diagnóstico de 20 minutos, sin cargo](/diagnostico)**.
+
+*Información verificada el 22 de diciembre de 2026.*
+
+## Qué es el comercio agéntico y qué ya pasa en Argentina
+
+El comercio agéntico es la compra en la que un asistente de IA, como ChatGPT o Gemini, busca productos, compara opciones y arma el pedido por encargo de una persona: además de personas, tu catálogo lo leen asistentes.
+
+Uno de los estándares detrás es el Universal Commerce Protocol (UCP), abierto, que según [NextIdea4U](https://www.nextidea4u.com/news/591-comercio-agentico-que-necesita-tu-tienda-online-cuando-quien-compra-es-una-ia) Google presentó el 11 de enero de 2026.
+
+En Argentina, el 9 de diciembre de 2026 Tiendanube anunció que integra UCP para que los asistentes «consulten stock en tiempo real, calculen opciones de envío y estructuren carritos». Según el comunicado difundido por [Mazalán](https://mazcom.com.ar/es/tiendanube-ucp/), es un «despliegue gradual, sin costo adicional ni necesidad de configuración técnica», y «en esta primera etapa el asistente busca y arma el carrito, pero el pago se completa en el entorno seguro de la propia tienda». Por ser gradual, no se puede afirmar que todas las tiendas argentinas ya lo tengan activo.
+
+Según datos de Tiendanube, en el primer semestre de 2026 las ventas desde ChatGPT en Argentina fueron «casi diez veces» las del mismo período de 2025. En [Clarín](https://www.clarin.com/economia/nueva-forma-hacer-marketing-agentes-ia_0_pNvbrsiUc1.html) (19/12/2026), Franco Radavero, gerente general de Tiendanube, dijo: «las ventas que llegan de agentes en el país son tres de cada 1.000 ventas, pero hace un año era medio por cada 1000». Crece, pero todavía es chico.
+
+En un comunicado del 1/12/2026 sobre México ([PR Newswire México](https://www.prnewswire.com/mx/comunicados-de-prensa/tiendanube-abre-sus-tiendas-a-las-compras-hechas-por-asistentes-de-ia-en-mexico-302954182.html)), Tiendanube informó que los pedidos intermediados por asistentes se multiplicaron por 6.7 (de 135 a 902) entre el primer semestre de 2025 y el de 2026; ese x6,7 es un dato de México y no se puede trasladar a Argentina.
+
+Preparar el catálogo es ordenar lo que ya te sirve para vender hoy, no una promesa de ventas desde la IA. Como señal local, el 18/12/2026 [RoadShow](https://www.roadshow.com.ar/modo-abre-el-comercio-argentino-a-los-agentes-de-inteligencia-artificial/) informó que MODO presentó «Agentes bienvenidos» con 29 tiendas online.
+
+Ojo: el conector de Tiendanube con ChatGPT de su ayuda (actualizada el 29/09/2026) es de **administración**, para que el dueño gestione su tienda; no es la venta a clientes a través de asistentes.
+
+## Qué todavía no está disponible: el pago dentro de Google
+
+El 10/12/2026, [Google](https://blog.google/products-and-platforms/products/shopping/ucp-checkout-expansion/) anunció que los comercios pueden inscribirse al checkout con UCP desde el hub de integración de Merchant Center. Pero la [ayuda de Merchant Center](https://support.google.com/merchants/answer/16837055?hl=en) limita ese checkout a Estados Unidos, Canadá y Australia, y la [documentación para desarrolladores](https://developers.google.com/merchant/ucp/guides/merchant-center/integration) indica que el hub se despliega de forma gradual en Estados Unidos.
+
+Eso no significa que cualquier comercio argentino pueda inscribirse al checkout UCP desde Merchant Center, y no hay anuncio de llegada a Argentina ni fecha anunciada.
+
+| Qué | Dónde está disponible | Fuente |
+| --- | --- | --- |
+| Asistentes que consultan stock, calculan envíos y arman el carrito en tiendas Tiendanube | Despliegue gradual en Argentina, Brasil, México, Colombia y Chile; pago en la tienda | Tiendanube, 9/12/2026 |
+| Checkout con UCP dentro de Google (AI Mode, Gemini, anuncios de YouTube) | EE. UU.; Shopify lo amplía a EE. UU., Canadá y Australia | Google, 10/12/2026; Merchant Center |
+| Hub de integración UCP en Merchant Center | Gradual en EE. UU.; Australia y Canadá después | Google for Developers |
+| Fichas gratuitas de producto en Google | Incluye Argentina | Ayuda de Merchant Center |
+
+Lo que sí está en Argentina son las [fichas gratuitas de producto en Google](https://support.google.com/merchants/answer/13427531?hl=es), así que el catálogo en Merchant Center sirve hoy.
+
+## Paso 1: tu catálogo en Google Merchant Center, siempre actualizado
+
+Si usás Tiendanube, según su ayuda (actualizada el 15/12/2026) la vinculación con Google Shopping se hace desde **Canales de venta > Google Shopping**, eligiendo la cuenta de Merchant Center; Google pide además devoluciones visibles y datos de contacto. En una tienda propia, puede llegar por carga manual, feed o integración propia. Revisá que precio y stock de tus más vendidos coincidan con la tienda.
+
+## Paso 2: fichas con atributos y preguntas frecuentes
+
+Un asistente compara con los datos que encuentra; lo que solo está en una foto queda fuera.
+
+| Dato | Por qué importa |
+| --- | --- |
+| Nombre claro y específico | Que se entienda qué es |
+| Atributos: talle, color, material, medidas, compatibilidad, variantes | Se compara por atributos; lo que no está como dato queda fuera |
+| Precio y disponibilidad actualizados | Recomendar algo agotado o con otro precio da una mala experiencia |
+| Descripción que responde dudas de compra | Las consultas suelen ser «el mejor X para Y» |
+| Preguntas frecuentes: envío, cambios, garantía, compatibilidad | Responden lo que se pregunta antes de decidir |
+| Imágenes con texto alternativo descriptivo | Ayudan a entender el producto |
+| Políticas de envío y devolución visibles | Google pide página de devoluciones para aprobar productos |
+
+Ordenar las fichas ayuda, pero no garantiza una recomendación: según Radavero, «todavía no es muy claro cuáles son los procesos que harán que un agente prefiera o recomiende una marca».
+
+## Paso 3: stock y precios iguales a los de tu sistema de gestión
+
+Si el asistente consulta tu stock, uno desactualizado puede ser una venta perdida o un pedido que no podés cumplir. Si además vendés en Mercado Libre, todos los canales deben mostrar el mismo stock. Cómo ordenarlo lo explicamos en [cómo sincronizar el stock de Tiendanube y Mercado Libre con tu sistema de gestión](/blog/sincronizar-stock-tiendanube-mercado-libre-sistema-de-gestion).
+
+## Paso 4: datos estructurados que coincidan con lo que ve el cliente
+
+Los datos estructurados describen producto, precio y disponibilidad en el código de la página. Google pide que estén en el HTML del servidor y coincidan con lo que ve el usuario ([ayuda de Merchant Center](https://support.google.com/merchants/answer/7331077?hl=es-419)). Revisalo en tus más vendidos.
+
+## Paso 5: un checkout propio sin fricciones
+
+Hoy el cliente llega con el carrito armado y paga en tu tienda. Revisá los pasos hasta la confirmación, si medios de pago y envíos se ven claros, y si todo anda bien en el celular ([velocidad de carga web](/blog/velocidad-de-carga-web-por-que-importa)).
+
+## Paso 6: medir aparte lo que llega desde asistentes
+
+Antes de invertir más, conviene saber si el canal te trae visitas o ventas.
+
+| Dónde mirar | Qué muestra | Límite |
+| --- | --- | --- |
+| GA4, canal «Asistente de IA» | Visitas desde ChatGPT, Gemini, Deepseek, Copilot o Grok | No incluye AI Overviews ni AI Mode de Google (cuentan como búsqueda orgánica) |
+| Panel de Tiendanube, categoría «Agentic» | Ventas de asistentes, según el comunicado de México | Confirmado para México; verificar en una tienda argentina |
+| Pedidos y consultas que mencionan un asistente | Señal cualitativa | No reemplaza la medición |
+
+Fuente: [ayuda de Google Analytics](https://support.google.com/analytics/answer/9756891?hl=es).
+
+## Tiendanube o tienda propia: qué cambia
+
+| | Tiendanube | Tienda propia |
+| --- | --- | --- |
+| Conexión con asistentes | UCP, gradual, sin costo adicional ni configuración técnica, según Tiendanube | Depende de la plataforma, los plugins y el desarrollo |
+| Merchant Center | «Canales de venta > Google Shopping» | Carga manual, feed o integración propia |
+| Datos estructurados | Revisar qué genera la plantilla | A cargo de quien mantiene la tienda |
+| Stock | Sincronizar con el sistema de gestión | Sincronizar con el sistema de gestión |
+
+## Cuidado con las promesas de «posicionarte en la IA»
+
+NextIdea4U recomienda evitar «pagar una consultoría que prometa "posicionarte en la IA" cuando el estándar recién se despliega en tu país», y no descuidar los canales que hoy facturan. No es desconfiar de todos, sino pedir claridad:
+
+- **Qué va a hacer concretamente** en tu tienda, tu catálogo o tus fichas.
+- **Cómo lo va a medir** y con qué herramienta.
+- **Qué no puede garantizar**: hoy no está claro qué hace que un agente prefiera una marca.
+
+Y no dejes de lado lo que hoy te vende, como las búsquedas de cercanía ([SEO local en Argentina](/blog/seo-local-argentina-como-aparecer-en-google)).
+
+## Checklist: tu tienda lista para los asistentes
+
+- [ ] Tu catálogo está en Google Merchant Center y precio y stock coinciden con la tienda.
+- [ ] Tus más vendidos tienen atributos completos (talle, color, material, medidas, compatibilidad).
+- [ ] Las fichas responden preguntas frecuentes de compra: envío, cambios, garantía, compatibilidad.
+- [ ] El stock y los precios de la tienda están sincronizados con tu sistema de gestión.
+- [ ] Los datos estructurados de producto coinciden con lo que ve el cliente.
+- [ ] La política de cambios y devoluciones y los datos de contacto están visibles.
+- [ ] El checkout funciona bien en el celular, con medios de pago y envío claros.
+- [ ] Medís aparte las visitas y ventas que llegan desde asistentes de IA.
+- [ ] Si te ofrecen «posicionarte en la IA», pedís qué harán, cómo lo miden y qué no garantizan.
+
+## Qué ya explican otros
+
+El tema ya tiene cobertura: [NextIdea4U](https://www.nextidea4u.com/news/591-comercio-agentico-que-necesita-tu-tienda-online-cuando-quien-compra-es-una-ia) repasa pasos y disponibilidad por país; [Inprofit](https://inprofit.eu/web/comercio-agentico/) tiene una guía para preparar la tienda; [EDR Web](https://edrweb.com.ar/guia-para-la-venta-de-productos-desde-la-ia-en-tu-e-commerce/) trata la venta desde la IA en WooCommerce; [NichoSEO](https://nichoseo.com/blog/geo-para-ecommerce/) habla de atributos como datos; y el [blog de Tiendanube](https://www.tiendanube.com/blog/comercio-agentico/) publicó sobre el tema. También lo cubrieron Clarín e [iProfesional](https://www.iprofesional.com/tecnologia/472340-comercio-agentico-en-tiendanube-ventas-desde-chatgpt-crecieron-casi-10-veces). Acá lo juntamos para la pyme argentina.
+
+Para enlazar cuando estén online: Mercado Libre y los agentes de IA, cómo reclamar tu negocio en ChatGPT, Chat Nube y Lumi de Tiendanube, y cargar productos nuevos en Mercado Libre y Tiendanube con IA. Si vendés en Mercado Libre, tu tienda propia es el canal que las IA pueden leer.
+
+## En resumen
+
+Hoy, en Argentina, el asistente encuentra, compara y arma el carrito, y el pago se termina en tu tienda; el pago dentro de Google no está disponible acá, sin fecha anunciada. Te queda ordenar lo que ya te sirve para vender: catálogo, fichas, stock y precios, datos estructurados, checkout y medición aparte.
+
+En Nimbo ayudamos a conectar la tienda online con el sistema de gestión y a ordenar stock, precios y catálogo ([automatización e integración para pymes](/automatizacion-e-integracion)). Si querés revisar cómo está tu tienda para este canal, pedí un **[diagnóstico de 20 minutos, sin cargo](/diagnostico)**.
+
+## Preguntas frecuentes
+
+### ¿Qué es el comercio agéntico?
+
+Es la compra en la que un asistente de inteligencia artificial, como ChatGPT o Gemini, busca productos, compara opciones y arma el pedido por encargo de una persona. Para una tienda online, significa que además de personas, su catálogo lo leen asistentes.
+
+### ¿Puede ChatGPT comprar en mi Tiendanube?
+
+Desde el 9 de diciembre de 2026, Tiendanube integra UCP para que los asistentes consulten stock, calculen envíos y armen el carrito. Según Tiendanube, se libera de forma gradual, sin costo adicional ni configuración técnica, y en esta primera etapa el pago se completa en la propia tienda.
+
+### ¿Se puede pagar dentro de Google o Gemini en Argentina?
+
+Por ahora no. El 10 de diciembre de 2026 Google anunció el checkout con UCP en anuncios de YouTube en Estados Unidos, y su ayuda menciona Estados Unidos, Canadá y Australia. En Argentina, el asistente puede encontrar, comparar y recomendar productos, y el cliente paga en la tienda.
+
+### ¿Tengo que configurar algo o cuesta extra en Tiendanube?
+
+Según Tiendanube, se despliega de forma gradual, sin costo adicional ni configuración técnica, así que no se puede afirmar que todas las tiendas argentinas ya la tengan activa.
+
+### ¿Cómo preparo mi catálogo para que Gemini o ChatGPT recomienden mis productos?
+
+Mantené el catálogo al día en Google Merchant Center, completá atributos y preguntas frecuentes, sincronizá stock y precios con tu sistema de gestión, usá datos estructurados que coincidan con la página, cuidá el checkout y medí aparte lo que llega desde asistentes. Mejora la información disponible, pero no garantiza una recomendación.
+
+### ¿Qué pasa si mi stock o mi precio no están actualizados?
+
+Puede ser una venta perdida si figura agotado algo que tenés, o un pedido que no podés cumplir si figura disponible algo que ya vendiste.
+
+### ¿Cómo sé si me llegan visitas o ventas desde asistentes de IA?
+
+En GA4, el canal «Asistente de IA» muestra visitas desde ChatGPT, Gemini, Deepseek, Copilot o Grok, sin AI Overviews ni AI Mode de Google. La categoría «Agentic» de Tiendanube se informó para México; en tiendas argentinas hay que verificarlo.
+
+### ¿Por qué Mercado Libre limita a los agentes y Tiendanube no?
+
+Son plataformas con políticas distintas frente a los agentes externos. Si vendés en Mercado Libre, tu tienda propia es el canal que las IA pueden leer.
+    `.trim(),
+  },
+
+  {
+    slug: 'rutas-despacho-cotizacion-fletes-ia-pymes',
+    title: 'Rutas de despacho y cotización de fletes con IA en una pyme industrial o distribuidora: hojas de ruta desde el sistema, pedidos a varios transportistas y aprobación humana',
+    description:
+      'Rutas de despacho y cotización de fletes con IA: hojas de ruta desde tu sistema de gestión, pedidos a varios transportistas y aprobación humana en tu pyme.',
+    date: '2026-12-22',
+    category: 'Automatización & IA',
+    readTime: '10 min',
+    content: `
+## Respuesta corta
+
+Son las ocho de la mañana. Los pedidos del día están en el sistema, alguien arma la hoja de ruta en una planilla, otro pide precio a tres transportistas y un cliente llama para saber cuándo le llega.
+
+**Respuesta corta:** para optimizar las rutas de reparto no hace falta cambiar todo el sistema. Desde los pedidos de tu sistema de gestión, la IA puede proponer la hoja de ruta del día y juntar en un solo lugar las cotizaciones de mail o WhatsApp. Una persona aprueba antes de confirmar, y el costo de flete queda en cada pedido.
+
+**Puntos clave**
+
+- **El punto de partida son los pedidos de tu sistema de gestión.** Si faltan dirección, bultos, peso o fecha comprometida, ninguna herramienta arma bien la hoja de ruta.
+- **La IA puede preparar la hoja de ruta del día y juntar en un solo lugar las cotizaciones** de mail o WhatsApp.
+- **Una persona aprueba antes de confirmar** la ruta, el transportista elegido y el aviso al cliente.
+- **Registrar el costo de flete en cada pedido** permite ver el margen real por venta, cliente o zona.
+- **No siempre hace falta un software nuevo:** algunos sistemas de gestión ya arman hojas de ruta, y hay software de ruteo y TMS conectados al ERP. Suele faltar unir despacho, cotización de fletes y costo por pedido.
+
+¿Querés ver qué ordenar primero en tu despacho? Lo vemos en un **[diagnóstico de 20 minutos, sin cargo](/diagnostico)**.
+
+*Información verificada el 22/12/2026.*
+
+## Por qué el despacho y los fletes se vuelven un cuello de botella
+
+En muchas pymes industriales y distribuidoras, los pedidos están en el sistema pero el despacho se decide en una planilla o por experiencia. Las cotizaciones de flete quedan repartidas en chats y mails, y el costo de cada entrega no queda asociado al pedido.
+
+Según [Mundo Empresas](https://mundoempresas.com.ar/pymes-cordobesas-avanzan-en-el-desarrollo-de-mas-de-25-soluciones-de-inteligencia-artificial-para-sus-negocios/) (22/12/2026), la segunda edición de HackIA, en Córdoba, cerró 2026 con «más de 25 prototipos de inteligencia artificial en desarrollo», entre ellos «soluciones para diseñar rutas de despacho y licitar fletes». Son prototipos en desarrollo, no sistemas en producción, sin empresa ni proveedor identificados en la nota.
+
+Según Mundo Empresas, el balance señala tres factores que aceleraron los proyectos: «Contar con información y datos ordenados», «Concentrar los esfuerzos en un proceso específico y medible» y «Lograr el compromiso de los equipos de trabajo». Es el enfoque de este post.
+
+## Todo empieza con los pedidos bien cargados en el sistema
+
+Si faltan datos del pedido, el problema aparece en la calle.
+
+| Dato | Para qué se usa | Si falta o está mal |
+| --- | --- | --- |
+| Cliente y dirección de entrega (con localidad) | Ubicar la parada y agrupar por zona | Rutas mal armadas o entregas fallidas |
+| Bultos, peso o volumen | Ver si entra en el vehículo o envío | Camión que no alcanza o flete mal cotizado |
+| Fecha comprometida o ventana de entrega | Ordenar prioridades | Clientes que reclaman o esperan sin aviso |
+| Estado del pedido (preparado, pendiente, con faltantes) | Despachar solo lo que está listo | Reprogramaciones |
+| Condiciones especiales (retiro, expreso, pago contra entrega) | Separar lo que no va en la ruta | Pedidos incluidos donde no corresponde |
+| Transportista habitual o zona asignada | Proponer quién lo lleva | Decisiones repetidas cada día |
+
+Es una recomendación de orden, no una lista oficial; Finnegans registra en su hoja de ruta transportista, chofer, kilos, tarifa y condición de flete.
+
+Si tu sistema no permite conectarse directamente, se puede partir de una exportación de pedidos. La idea de fondo es [que cada dato se cargue una sola vez](/automatizacion-e-integracion). Y conviene despachar solo lo disponible, con el stock al día ([sincronizar el stock con tu sistema de gestión](/blog/sincronizar-stock-tiendanube-mercado-libre-sistema-de-gestion)).
+
+## Armar la hoja de ruta del día desde los pedidos
+
+Con los pedidos completos, se puede proponer la hoja de ruta del día agrupando por zona, fecha comprometida y capacidad. Quien despacha la revisa, la ajusta con lo que sabe del día y la confirma.
+
+Algunos sistemas de gestión, como Finnegans, ya arman la hoja de ruta con los pedidos de venta, y hay software de ruteo especializado.
+
+## Cotizar fletes con varios transportistas y comparar en un solo lugar
+
+Con transportistas contratados, lo habitual es pedir precio a dos o tres y esperar respuestas por teléfono, mail o WhatsApp. Para ordenarlo, mandá a todos el mismo pedido de cotización, con los mismos datos: origen, destino, bultos, peso o volumen, fecha y condiciones.
+
+Las respuestas se pasan a un solo cuadro; la IA ordena las opciones y marca las incompletas, como una que no dice si incluye la descarga.
+
+| Qué comparar | Por qué importa |
+| --- | --- |
+| Precio total y qué incluye (carga, descarga, seguro, peajes) | Un precio más bajo puede no incluir lo mismo |
+| Plazo o fecha de entrega ofrecida | La fecha comprometida con el cliente manda |
+| Tipo de servicio (exclusivo, consolidado, expreso) | Cambia tiempos y condiciones |
+| Vigencia de la cotización | Evita confirmar con un precio vencido |
+| Condiciones de pago | Impacta en la administración |
+| Antecedentes con ese transportista (si los registrás) | Ayuda a decidir más allá del precio |
+
+Es un patrón parecido al de [cargar facturas de proveedores con IA](/blog/cargar-facturas-de-proveedores-con-ia-erp-sircip).
+
+## Qué aprueba una persona antes de confirmar
+
+Recomendamos que la automatización prepare y una persona decida; cada herramienta define qué confirma sola y qué deja para aprobar.
+
+| Paso | Lo prepara la automatización o la IA | Lo aprueba o decide una persona |
+| --- | --- | --- |
+| Hoja de ruta del día | Proponer agrupación de pedidos por zona, fecha y capacidad | Ajustar y confirmar la ruta |
+| Pedido de cotización | Armar el pedido con los mismos datos y enviarlo a los transportistas definidos | Definir a quién se pide y revisar el texto la primera vez |
+| Lectura de respuestas | Pasar a un cuadro las cotizaciones de mail o WhatsApp y marcar las incompletas | Resolver lo dudoso |
+| Elección del transportista | Mostrar la comparación | Elegir y confirmar |
+| Aviso al cliente | Preparar el mensaje con la fecha confirmada | Aprobar el envío, al principio o ante cambios |
+| Costo de flete | Registrar el costo en el pedido | Revisar diferencias entre lo cotizado y lo facturado |
+
+Ver [qué puede hacer solo un agente de IA y qué tiene que aprobar una persona](/blog/que-puede-hacer-solo-un-agente-de-ia-y-que-aprueba-una-persona) y el [pago a proveedores automatizado](/blog/pago-a-proveedores-automatizado-ia-lote-de-pagos).
+
+## Avisarle al cliente la fecha de entrega
+
+Confirmada la ruta o el transportista, el cliente puede recibir el pedido, la fecha de entrega y, si corresponde, el transportista o la franja. Si cambia, conviene avisarle.
+
+Varios software de ruteo ya ofrecen avisos al cliente. El aviso tiene que salir de la fecha confirmada, con aprobación de los cambios.
+
+## Registrar el costo de flete por pedido para ver el margen real
+
+Si el costo del flete no queda asociado al pedido, no sabés cuánto costó entregar cada venta. Guardá en cada pedido o remito el costo, el transportista y la fecha. Así podés:
+
+- Comparar lo cotizado con lo facturado.
+- Ver el costo de entrega por cliente, zona o transportista.
+- Detectar ventas que dejan poco margen después del flete.
+
+Para juntarlos con ventas y cobranzas, mirá [datos y tableros](/datos-y-tableros) y [preguntarle a tus datos con IA](/blog/preguntarle-a-tus-datos-con-ia-ventas-stock-cobranzas).
+
+## ¿Sistema de gestión, software de ruteo o flujo conectado?
+
+| Opción | Qué resuelve bien | Qué revisar |
+| --- | --- | --- |
+| Manual o planilla | Pocas entregas por día, rutas estables, un solo transportista | Tiempo de armado, errores, cotizaciones dispersas, costo sin registrar |
+| Hoja de ruta del sistema de gestión o software de ruteo / TMS | Armar hojas de ruta desde los pedidos, optimizar recorridos, seguir entregas y avisar al cliente | Conexión con tu sistema, cotización con varios transportistas y costo por pedido |
+| Flujo conectado al sistema con cotización de fletes y aprobación humana | Unir pedidos, hoja de ruta, cotizaciones, comparación, aprobación, aviso al cliente y costo por pedido | Qué pieza ya tenés, qué falta conectar y quién aprueba |
+
+La pregunta es qué te falta hoy. TMS es el software de gestión del transporte.
+
+## Checklist para ordenar el despacho y la cotización de fletes
+
+- [ ] Pedidos del día en el sistema de gestión, con dirección, bultos o peso y fecha comprometida.
+- [ ] Sabés qué pedidos están listos para despachar y cuáles tienen faltantes.
+- [ ] La hoja de ruta se arma a partir de esos pedidos, no de una lista aparte.
+- [ ] Quien despacha revisa y confirma la hoja de ruta propuesta.
+- [ ] El pedido de cotización sale con los mismos datos a todos los transportistas.
+- [ ] Las respuestas quedan en un solo lugar, con el mismo criterio de comparación.
+- [ ] Una persona elige y confirma el transportista.
+- [ ] El cliente recibe la fecha de entrega confirmada, y se le avisa si cambia.
+- [ ] El costo de flete queda registrado en cada pedido o remito.
+- [ ] Podés ver el costo de flete por cliente, zona o transportista.
+- [ ] Está definido quién aprueba cada paso.
+
+## Qué ya ofrecen otras herramientas
+
+Finnegans, por ejemplo, arma la hoja de ruta con los pedidos de venta. Software de ruteo y TMS como SimpliRoute, Descartes Drivin, QuadMinds, DispatchTrack, Persat o RuteaLog planifican rutas, se conectan con el ERP o avisan al cliente, según cada uno. Para cotizar y contratar transporte están Rutazo, AURIGA o Shiptify, y hay guías para pymes de Do Better, Xpedit o TrackRoad.
+
+Acá miramos el circuito completo desde el dueño.
+
+En Nimbo conectamos [WhatsApp, mail, planillas y sistema](/automatizacion-e-integracion) para que lo que hoy se copia a mano pase solo.
+
+Cuando estén online enlazaremos: IA para pymes exportadoras, pedidos de WhatsApp Business y cuándo la planilla ya no da más.
+
+## En resumen
+
+Empezá por los pedidos bien cargados. Desde ahí se propone la hoja de ruta, se cotiza con varios transportistas con los mismos datos y se comparan las respuestas juntas. Una persona aprueba, el cliente recibe la fecha confirmada y el costo de flete queda en cada pedido.
+
+Si querés ver qué conviene en tu caso, pedí un **[diagnóstico de 20 minutos, sin cargo](/diagnostico)**.
+
+## Preguntas frecuentes
+
+### ¿Cómo puedo optimizar las rutas de reparto de mi pyme sin cambiar todo el sistema?
+
+Empezá por los pedidos de tu sistema de gestión, con dirección, bultos o peso y fecha comprometida. Con esos datos se propone la hoja de ruta del día, agrupada por zona, fecha y capacidad, para que la revise quien despacha. Algunos sistemas de gestión ya arman hojas de ruta y hay software de ruteo conectado al ERP; suele faltar unir el despacho con la cotización de fletes y registrar el costo de cada entrega.
+
+### ¿Se pueden armar las hojas de ruta de despacho automáticamente desde el sistema de gestión?
+
+Sí, a partir de los pedidos cargados, agrupados por zona, fecha y capacidad. Algunos sistemas de gestión ya lo permiten; quien despacha revisa y confirma.
+
+### ¿Cómo cotizo fletes con varios transportistas sin perseguir respuestas por mail y WhatsApp?
+
+Mandá a todos el mismo pedido de cotización, con los mismos datos. Las respuestas por mail o WhatsApp se pasan a un solo cuadro que compare precio y qué incluye, plazo, tipo de servicio y vigencia. La IA ordena las opciones y marca las incompletas, pero la elección y la confirmación quedan en una persona.
+
+### ¿Qué tiene que aprobar una persona antes de confirmar una ruta o un transportista?
+
+La hoja de ruta propuesta, la elección del transportista, los cambios de fecha y los avisos al cliente, al principio o ante cambios.
+
+### ¿Cómo le aviso al cliente la fecha de entrega sin escribir uno por uno?
+
+Confirmada la fecha, se prepara el mensaje con pedido, fecha y, si corresponde, transportista o franja, y se envía con aprobación. Varios software de ruteo ya ofrecen avisos al cliente.
+
+### ¿Cómo sé cuánto me cuesta el flete de cada pedido y si me deja margen?
+
+Registrá el costo del flete en cada pedido o remito, con transportista y fecha. Así comparás lo cotizado con lo facturado y ves el costo de entrega por cliente, zona o transportista, para saber si una venta deja margen después del flete.
+
+### ¿Necesito un software de ruteo o TMS, o alcanza con conectar lo que ya uso?
+
+Depende de qué te falte. Si tu sistema ya arma hojas de ruta o usás un software de ruteo, puede alcanzar con conectar cotización de fletes, aprobación y costo por pedido.
+
+### ¿La IA puede confirmar sola un flete o mandar avisos a mis clientes?
+
+Recomendamos que la IA prepare la comparación y los mensajes, y que una persona confirme el transportista y apruebe los avisos, al principio o ante cambios.
+    `.trim(),
+  },
+
+  {
+    slug: 'documentacion-importaciones-exportaciones-ia',
+    title: 'Documentación de importaciones y exportaciones con IA: cómo revisar factura, packing list y conocimiento de embarque, detectar diferencias y armar el legajo antes del despacho',
+    description:
+      'Documentación de importaciones y exportaciones con IA: factura, packing list y documento de transporte cruzados, con diferencias para que revise el despachante.',
+    date: '2026-12-22',
+    category: 'Automatización & IA',
+    readTime: '10 min',
+    content: `
+## Respuesta corta
+
+La factura comercial dice una cantidad, el packing list dice otra, y la diferencia aparece cuando el despachante ya está armando el despacho. Hay que revisar los PDF, uno por uno.
+
+**Respuesta corta:** sí, se puede asistir con IA el control previo de la documentación de una importación o exportación. Un agente lee la factura comercial, el packing list, el documento de transporte y el despacho, los compara y marca diferencias y faltantes en un informe que revisa una persona. No reemplaza al despachante.
+
+Aclaración: acá «despacho» es la declaración o destinación aduanera que prepara el despachante, no la salida de mercadería del depósito.
+
+**Puntos clave**
+
+- **Sí, se puede asistir con IA el control previo:** un agente lee la factura comercial, el packing list, el documento de transporte y el despacho, y los compara entre sí.
+- **Sirve para encontrar diferencias y faltantes:** cantidades, bultos, pesos, valores, descripción, datos de comprador y vendedor, y la posición arancelaria cuando figura en más de un documento.
+- **No reemplaza al despachante:** la validación final y la presentación ante la Aduana o ARCA siguen siendo responsabilidad del despachante y del importador o exportador.
+- **El resultado es un informe para revisar:** cada diferencia tiene que mostrar de qué documento y de qué dato salió.
+- **Conviene empezar por un tipo de operación** y comparar el informe del agente con la revisión manual antes de confiar en él.
+
+¿Querés ver si este control sirve para tus operaciones? Lo vemos en un **[diagnóstico de 20 minutos, sin cargo](/diagnostico)**.
+
+*Información verificada el 22 de diciembre de 2026.*
+
+> Este artículo no es asesoramiento aduanero. Ante una duda sobre documentos o clasificación, consultá con tu despachante.
+
+## Qué hace un agente de IA con la documentación de comercio exterior (y qué no hace)
+
+En el cierre de la segunda edición de HackIA, en Córdoba, el estudio de comercio exterior Eduardo Raúl Serena y Asoc. presentó, junto a Xtria, un agente de inteligencia artificial para el análisis de documentación de importaciones y exportaciones. Según [Mundo Empresas](https://mundoempresas.com.ar/pymes-cordobesas-avanzan-en-el-desarrollo-de-mas-de-25-soluciones-de-inteligencia-artificial-para-sus-negocios/) (22/12/2026), la herramienta «ordena la información, compara datos e identifica diferencias y faltantes en los documentos, para luego elaborar un informe que es revisado por una persona». La nota habla de prototipos en desarrollo y no informa resultados. Es un ejemplo de terceros, no un caso de Nimbo.
+
+Un agente así hace lo que hoy hace una persona con varios documentos abiertos: lee cada uno, anota los datos importantes y los compara, y deja por escrito dónde encontró algo distinto.
+
+Lo que no hace:
+
+- No presenta despachos ni declara ante la Aduana o ARCA.
+- No decide la posición arancelaria de una mercadería.
+- No reemplaza al despachante ni la revisión de la empresa.
+
+Por ejemplo, en [cargar facturas de proveedores con IA](/blog/cargar-facturas-de-proveedores-con-ia-erp-sircip) la IA lee un comprobante local y lo pasa al sistema con revisión. Acá el problema es otro: cruzar varios documentos de una misma operación.
+
+## Qué documentos entran en el control
+
+| Documento | Qué aporta | Con qué se cruza |
+| --- | --- | --- |
+| Factura comercial | Vendedor y comprador, cantidad y unidad, descripción, precio unitario y total, moneda, condiciones de pago y entrega | Packing list (cantidades, descripción), despacho (valores, cantidades), documento de transporte (partes, referencias) |
+| Packing list (lista de empaque) | Bultos, contenido de cada bulto, pesos, medidas | Factura comercial (cantidades, descripción), documento de transporte (bultos, peso) |
+| Documento de transporte: conocimiento de embarque (B/L), guía aérea (AWB) o carta de porte (CRT) | Quién envía y quién recibe, bultos, peso, descripción de la carga, medio de transporte | Packing list (bultos, peso), factura (partes) |
+| Despacho (declaración o destinación aduanera) | Lo que se declara: mercadería, cantidades, valores, posición arancelaria | Factura, packing list y documento de transporte |
+| Certificados y otros documentos (por ejemplo, certificado de origen, cuando corresponde) | Origen, datos exigidos por el producto o el acuerdo | Factura y despacho |
+
+La [RG 2793/2010](https://www.argentina.gob.ar/normativa/nacional/norma-164919/actualizacion) enumera los datos de la factura comercial original para las destinaciones de importación, pide el «Documento de transporte original (conocimiento de embarque, carta de porte, guía aérea)» y menciona certificados de origen. En [verificación de importación](https://www.argentina.gob.ar/servicio/verificacion-de-importacion) figura la «Lista de Empaque (Packing List)». Qué exige cada operación lo define el despachante con la normativa vigente.
+
+El despacho lo prepara y presenta el despachante o el importador o exportador; el agente solo lo compara con los demás documentos.
+
+## Qué diferencias busca entre documentos
+
+| Dato | Documentos que se comparan | Ejemplo de diferencia (solo ilustrativo) |
+| --- | --- | --- |
+| Cantidades y unidades | Factura comercial, packing list y despacho | La factura dice una cantidad y el packing list otra, o usan unidades distintas |
+| Bultos | Packing list y documento de transporte | Distinta cantidad de bultos o pallets |
+| Pesos (neto y bruto) | Packing list, documento de transporte y despacho | El peso bruto del packing list no coincide con el del conocimiento de embarque |
+| Valores, moneda y condiciones | Factura comercial y despacho | Total o moneda distintos; condiciones de entrega distintas |
+| Descripción de la mercadería | Factura, packing list y documento de transporte | Descripciones que no se corresponden entre documentos |
+| Posición arancelaria (cuando figura en los documentos) | Factura o documentos del proveedor y despacho | Códigos distintos para el mismo producto. El agente señala la diferencia; no decide cuál es la correcta |
+| Partes y referencias | Todos | Nombre o domicilio del comprador o vendedor distinto; número de factura o de pedido que no coincide |
+| Documentos faltantes | Carpeta de la operación | Falta el packing list o un certificado que la operación necesita |
+
+Los ejemplos son ilustrativos, no casos reales. No toda diferencia es un error; eso lo decide una persona.
+
+## La carpeta o legajo de cada operación: faltantes y fechas
+
+El agente también puede juntar los documentos de cada operación en una carpeta, por una referencia común como el número de pedido o de factura, y marcar cuáles faltan según la lista que definieron la empresa y el despachante.
+
+En la normativa argentina, el «legajo» es el legajo de la declaración aduanera, que el declarante conserva como depositario fiel ([RG 2721/2009](https://www.argentina.gob.ar/normativa/nacional/norma-161279/actualizacion)). Por eso hablamos de «la carpeta o legajo de la operación» como uso práctico: el agente ayuda a ordenar los documentos, pero no arma el legajo oficial.
+
+También puede avisar fechas cargadas por la empresa o el despachante, como el vencimiento de un certificado o la fecha de arribo informada.
+
+Si falta un documento, el agente puede preparar el borrador del pedido, y una persona lo aprueba y lo envía. Para los estudios de despachantes, ordenar lo que manda cada cliente tiene un paralelo con [IA para estudios contables](/blog/ia-estudios-contables-comprobantes-whatsapp).
+
+## Qué revisa una persona y qué sigue siendo responsabilidad del despachante
+
+| Tarea | El agente puede | Una persona (y el despachante) |
+| --- | --- | --- |
+| Leer y ordenar datos de los documentos | Sí, y mostrar de dónde sacó cada dato | Revisar los datos dudosos o mal leídos (escaneos, sellos, letra manuscrita) |
+| Comparar documentos | Sí, marcar diferencias | Decidir si la diferencia es un error, una diferencia esperable o algo que hay que corregir |
+| Armar la carpeta de la operación | Sí, juntar documentos y marcar faltantes | Confirmar que la carpeta está completa según lo que exige esa operación |
+| Pedir un documento faltante | Preparar el borrador del pedido | Aprobar y enviar |
+| Posición arancelaria | Señalar diferencias entre documentos | Clasificar y validar (despachante) |
+| Presentar la declaración ante la Aduana / ARCA | No | Despachante o importador/exportador |
+
+El Código Aduanero define a los despachantes de aduana como quienes «realizan en nombre de otros ante el servicio aduanero trámites y diligencias relativos a la importación, la exportación y demás operaciones aduaneras» ([Código Aduanero, art. 36](https://biblioteca.afip.gob.ar/pdfp/codigo_aduanero.pdf)). Esa responsabilidad no cambia porque un agente haya revisado los documentos antes.
+
+Ver [qué puede hacer solo un agente y qué aprueba una persona](/blog/que-puede-hacer-solo-un-agente-de-ia-y-que-aprueba-una-persona).
+
+## Por dónde empezar: checklist
+
+Conviene empezar por un tipo de operación y pocos documentos, como la factura comercial y el packing list de un proveedor habitual. Antes de usar IA para revisar la documentación de tus importaciones o exportaciones:
+
+- [ ] Están identificados los documentos de cada operación y dónde llegan (mail, carpeta, sistema).
+- [ ] Hay una forma de agrupar los documentos por operación (número de pedido, factura o referencia).
+- [ ] Está definida la lista de cruces que importan (cantidades, bultos, pesos, valores, descripción, posición arancelaria si figura).
+- [ ] Cada diferencia del informe muestra el documento y el dato de origen.
+- [ ] Hay una persona responsable de revisar el informe antes de pasarlo al despachante.
+- [ ] Está claro que la validación final y la presentación ante la Aduana o ARCA quedan en manos del despachante y del importador o exportador.
+- [ ] Se probó con operaciones anteriores y se comparó el informe con la revisión manual.
+- [ ] Se definió qué documentos no se suben a herramientas personales de IA.
+
+## Qué ya existe
+
+Hay herramientas que leen y comparan documentos de comercio exterior: Nauta describe agentes que leen factura, lista de empaque, documento de transporte y certificados, los comparan y piden lo que falta, y aclara que la declaración la presenta el equipo. Digicust y Mindee ofrecen control o extracción de documentos aduaneros, y Fiordo.ai concilia documentos de exportación con foco en Chile. En Argentina, RUTAR, software para despachantes, organiza conocimientos de embarque, facturas y packing lists con extracción de datos por IA. También hay guías para revisar factura y packing list a mano, como la de Master Logística.
+
+Nimbo arma [agentes de IA para pymes](/agentes-de-ia) y [automatizaciones](/automatizacion-e-integracion) conectadas a los sistemas y documentos que ya usa una pyme argentina.
+
+El circuito comercial de la pyme exportadora lo tratamos en otro post, que enlazaremos cuando salga a producción.
+
+## En resumen
+
+Un agente de IA puede leer la factura comercial, el packing list, el documento de transporte y el despacho, cruzarlos y dejar un informe con diferencias y faltantes, y ayudar a ordenar la carpeta de cada operación. La revisión, la clasificación y la presentación ante la Aduana o ARCA siguen en manos de personas: el despachante y el importador o exportador.
+
+Si querés ver si encaja en tus operaciones, pedí un **[diagnóstico de 20 minutos, sin cargo](/diagnostico)**.
+
+## Preguntas frecuentes
+
+### ¿Se puede automatizar la revisión de la documentación de una importación o exportación con IA?
+
+Sí, se puede asistir con IA el control previo. Un agente lee la factura comercial, el packing list, el documento de transporte (conocimiento de embarque, guía aérea o carta de porte) y el despacho, y los compara para marcar diferencias y faltantes. El resultado es un informe que revisa una persona.
+
+### ¿Qué documentos puede leer un agente: factura comercial, packing list, conocimiento de embarque, despacho?
+
+Puede leer la factura comercial, el packing list, el documento de transporte (B/L, AWB o CRT), el despacho y certificados como el de origen, cuando corresponda. Qué documentos exige cada operación lo define el despachante.
+
+### ¿Qué diferencias detecta un agente de IA entre la factura comercial y el packing list?
+
+Puede comparar cantidades y unidades, bultos, pesos, valores, moneda, descripción de la mercadería, datos de comprador y vendedor, y la posición arancelaria cuando figura en más de un documento. Señala la diferencia y de dónde sale cada dato; no decide cuál es el valor correcto.
+
+### ¿El agente puede presentar el despacho o reemplazar al despachante?
+
+No. El agente asiste el control previo y el armado de la carpeta de la operación. La validación final de la documentación y la presentación ante la Aduana o ARCA siguen siendo responsabilidad del despachante y del importador o exportador.
+
+### ¿Cómo arma el legajo de la operación y avisa lo que falta?
+
+Junta los documentos de cada operación por una referencia común, marca los que faltan según la lista definida por la empresa y el despachante, y puede avisar fechas que ellos cargaron. No arma el legajo oficial de la declaración aduanera.
+
+### ¿Qué es el legajo de una operación de comercio exterior?
+
+En la normativa argentina, el legajo es el legajo de la declaración aduanera, que el declarante conserva como depositario fiel. En el uso práctico, la carpeta de la operación junta los documentos de esa importación o exportación.
+
+### ¿Qué tiene que revisar una persona antes de dar por buena la documentación?
+
+Los datos dudosos o mal leídos, cada diferencia marcada para decidir si es un error, y que la carpeta esté completa. La clasificación arancelaria y la presentación quedan en el despachante y el importador o exportador.
+
+### ¿Por dónde conviene empezar?
+
+Por un tipo de operación y pocos documentos, comparando el informe del agente con la revisión manual de operaciones anteriores antes de confiar en él.
+    `.trim(),
+  },
+
+  {
     slug: 'cerebro-de-empresa-ia-pyme',
     title: '«Cerebro de empresa» con IA para tu pyme: que tu equipo le pregunte a los procedimientos, las listas de precios y las condiciones comerciales, y reciba la respuesta con la fuente',
     description:
