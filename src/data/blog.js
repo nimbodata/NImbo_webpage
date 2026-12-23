@@ -164,6 +164,344 @@ Cuando alguien lo confirma y queda guardado el acuse o el comprobante. Si nadie 
   },
 
   {
+    slug: 'automatizacion-ia-constructoras-argentina',
+    title: 'Automatización e IA para constructoras y empresas de obra en Argentina: los 5 procesos que más plata y tiempo te hacen perder (y por cuál empezar)',
+    description:
+      'Automatización e IA para constructoras: pedidos de materiales por WhatsApp, costos por obra, proveedores, documentación y presupuestos, y por cuál empezar.',
+    date: '2026-12-23',
+    category: 'Automatización & IA',
+    readTime: '10 min',
+    content: `
+## Respuesta corta
+
+Una pyme constructora con varias obras puede automatizar, entre otros, cinco procesos: los pedidos de materiales que salen de la obra por WhatsApp, el control de desvíos entre el presupuesto, lo gastado y lo certificado en cada obra, la cuenta corriente de proveedores y subcontratistas, las alertas de vencimiento de ART, seguros y documentación del personal, y la comparación de presupuestos de materiales. La automatización prepara, y una persona aprueba lo que compromete plata, proveedores o el ingreso a la obra.
+
+**Puntos clave**
+
+- **Cinco procesos:** pedidos de materiales, costos por obra, proveedores, documentación y presupuestos.
+- **La automatización prepara; una persona aprueba** lo que compromete plata o proveedores.
+- **Alcanza con un requisito mínimo por proceso.**
+- **Empezá por el que más te hace perder hoy** y probalo en una obra.
+- **Ya hay software de obra y ERP que resuelven partes:** mirá qué cubre lo que ya tenés.
+
+¿Querés ver qué proceso conviene ordenar primero en tu constructora? Lo vemos en un **[diagnóstico de 20 minutos, sin cargo](/diagnostico)**.
+
+*Información verificada el 23 de diciembre de 2026.*
+
+## Por qué en una constructora la plata se pierde entre la obra y la administración
+
+Pedidos por WhatsApp desde la obra, costos cargados cuando llega la factura, remitos en la camioneta y papeles de subcontratistas repartidos: si la información llega tarde o sin obra, un pedido se imputa mal o un desvío se ve tarde.
+
+## Los 5 procesos, de un vistazo
+
+Selección editorial, no un estudio.
+
+| Proceso | Dolor típico | Qué se automatiza | Qué aprueba una persona | Requisito mínimo para arrancar |
+| --- | --- | --- | --- | --- |
+| 1. Pedidos de materiales desde la obra por WhatsApp | Mensajes sueltos, pedidos incompletos o mal imputados, cargas repetidas | Leer el mensaje (texto, audio o foto), armar el pedido con obra, material, cantidad y unidad, pasarlo a compras o stock y avisar faltantes | El envío del pedido al proveedor o la compra, sobre todo si lo dudoso quedó en revisión | Que cada pedido diga obra, material, cantidad y unidad, y que haya una lista de obras y materiales con nombres únicos |
+| 2. Control de desvíos de presupuesto y certificados de avance por obra | El desvío aparece cuando la obra ya avanzó; certificados armados tarde | Imputar gastos a obra y rubro, comparar presupuesto contra gastado y certificado, convertir o mostrar pesos y USD con el criterio definido, avisar desvíos | El certificado de avance antes de mandarlo al cliente, y cualquier ajuste del presupuesto | Un presupuesto por obra abierto en rubros y gastos cargados con la obra a la que corresponden |
+| 3. Cuenta corriente de proveedores y subcontratistas | No saber cuánto se debe a cada uno ni cuánto lleva cada obra | Leer facturas y remitos, asociarlos al pedido y a la obra, marcar diferencias entre pedido, remito y factura, actualizar saldos | Los pagos y cualquier ajuste de saldo | Proveedores y subcontratistas con un solo nombre cada uno, y facturas y remitos asociados a una obra |
+| 4. Alertas de vencimientos de ART, seguros y documentación de personal | Papeles juntados a último momento; gente o subcontratistas que no pueden entrar a la obra | Armar el legajo por persona, empresa y obra, leer fechas de vencimiento, avisar antes al responsable y pedir la renovación al subcontratista | Validar que el documento es el correcto y está vigente, y decidir si alguien puede ingresar | Una lista de qué documentos pide cada obra o comitente, y dónde están hoy esos documentos |
+| 5. Comparación de presupuestos de materiales | Presupuestos en distintos formatos, ítems que no coinciden, respuestas dispersas | Mandar el mismo pedido a varios proveedores, leer las respuestas, armar un cuadro comparativo y marcar ítems faltantes o diferentes | La elección del proveedor y la orden de compra | Pedidos de cotización con los mismos ítems, cantidades y unidades para todos |
+
+## 1. Pedidos de materiales desde la obra por WhatsApp
+
+Un pedido como «necesito 20 bolsas de cemento y hierro del 8 para el jueves», sin decir la obra, puede quedar cargado dos veces o en otra obra.
+
+La automatización puede leer el mensaje (texto, audio o foto), armar el pedido con obra, material, cantidad y unidad y pasarlo a compras o stock. Lo dudoso va a revisión y el envío al proveedor lo aprueba una persona. Para arrancar, pedí esos cuatro datos en cada pedido.
+
+Nimbo trabaja en [conectar WhatsApp, mail, planillas y sistema](/automatizacion-e-integracion) para que lo que se copia a mano pase solo.
+
+## 2. Control de desvíos de presupuesto y certificados de avance por obra
+
+La automatización puede imputar cada gasto a su obra y rubro, comparar presupuesto, gastado y certificado, mostrar pesos y dólares y avisar desvíos. El certificado de avance y los ajustes del presupuesto los aprueba una persona. Hace falta un presupuesto por obra en rubros.
+
+Es la versión por obra de [controlar los gastos con presupuesto vs. real](/blog/controlar-gastos-de-mi-pyme-con-ia). Nimbo arma [datos y tableros](/datos-y-tableros); ver también [preguntarle a tus datos con IA](/blog/preguntarle-a-tus-datos-con-ia-ventas-stock-cobranzas).
+
+## 3. Cuenta corriente de proveedores y subcontratistas
+
+La automatización puede leer facturas y remitos, asociarlos al pedido y a la obra, marcar diferencias entre lo pedido, lo entregado y lo facturado, y actualizar saldos. Los pagos los aprueba una persona.
+
+Ver [cargar facturas de proveedores con IA](/blog/cargar-facturas-de-proveedores-con-ia-erp-sircip) y el [pago a proveedores con un lote que aprueba una persona](/blog/pago-a-proveedores-automatizado-ia-lote-de-pagos).
+
+## 4. Alertas de vencimientos de ART, seguros y documentación de personal en obra
+
+La automatización puede armar un legajo por persona, empresa y obra, leer vencimientos y avisar antes al responsable y al subcontratista. Una persona valida cada documento y decide el ingreso.
+
+Qué conviene tener controlado (información general, no una lista obligatoria):
+
+| Documento o dato | De quién | Nota |
+| --- | --- | --- |
+| Cobertura de ART vigente y nómina del personal asegurado | Empresa propia y subcontratistas | ART: Ley 24.557 |
+| Seguro de vida obligatorio | Empleadores | Decreto 1567/74, a cargo del empleador |
+| CUIL de cada trabajador, constancias mensuales de pago a la seguridad social, constancia de pago de remuneraciones, cuenta a nombre del trabajador y ART con cláusula de endoso a favor del principal | Subcontratistas, cuando aplica el art. 30 de la LCT | Texto según la Ley 27.802 (B.O. 6/3/2026). Consultá con tu asesor si aplica |
+| Aviso de obra y programa de seguridad, cuando corresponda | Empresa que ejecuta la obra | Se presentan ante la ART |
+| Requisitos propios de ingreso | Lo que pida el comitente, la obra o el barrio cerrado | Varía según cada uno |
+
+Fuentes: [Argentina.gob.ar](https://www.argentina.gob.ar/economia/inclusion-financiera/cuales-son-los-seguros-obligatorios-que-debo-contratar-para-mi-empresa), el [artículo 30 de la LCT](https://www.argentina.gob.ar/normativa/nacional/norma-423680/texto) (habla de trabajos dentro del ámbito de quien contrata, no necesariamente toda constructora) y [Federación Patronal ART](https://www.fedpat.com.ar/art/tramites-y-servicios/aviso-de-inicio-de-obra/).
+
+**Esta sección es informativa y no es asesoramiento legal ni laboral.** Consultá con tu contador, tu asesor laboral o el responsable de higiene y seguridad.
+
+## 5. Comparación de presupuestos de materiales
+
+La automatización puede mandar el mismo pedido a varios proveedores, leer las respuestas, armar el cuadro comparativo y marcar ítems faltantes o diferentes. La elección la decide una persona. Los pedidos deben salir con los mismos ítems, cantidades y unidades.
+
+## Qué aprueba una persona en cada proceso
+
+Una persona decide lo que compromete plata, proveedores o el ingreso a la obra: pedidos al proveedor, certificados, pagos, validación de documentos e ingreso, y elección del proveedor. Ver [qué puede hacer solo un agente de IA y qué aprueba una persona](/blog/que-puede-hacer-solo-un-agente-de-ia-y-que-aprueba-una-persona).
+
+## ¿Por cuál empezar sin frenar la obra?
+
+Para elegir el primero:
+
+| Pregunta para priorizar | Si la respuesta es sí… |
+| --- | --- |
+| ¿Este proceso genera errores que después cuestan plata (compras mal imputadas, pagos de más, desvíos tarde)? | Sube en la prioridad |
+| ¿Se repite todos los días o todas las semanas en varias obras? | Sube en la prioridad |
+| ¿La información que necesita ya existe y está más o menos ordenada? | Se puede arrancar antes |
+| ¿Se puede revisar rápido lo que propone la automatización? | Se puede delegar más |
+| ¿Qué pasa si sale mal? ¿Afecta a un cliente, a un pago o al ingreso de gente a la obra? | Necesita aprobación humana más estricta; no lo descarta |
+| ¿Se puede probar en una sola obra sin cambiar el resto? | Buen candidato para empezar |
+
+Después, definí quién aprueba y probalo en una obra antes de sumar otra.
+
+Duotach propone preguntas parecidas: cuántas veces se repite la tarea, cuánto tiempo lleva, si la información está disponible y qué puede salir mal. Su nota del 22/12/2026 cuenta el programa por áreas y en etapas que empezó IEB Construcciones S.A., una constructora argentina de infraestructura.
+
+## Checklist para ordenar estos procesos en tu constructora
+
+- [ ] Cada pedido de materiales dice obra, material, cantidad y unidad.
+- [ ] Los pedidos que llegan por WhatsApp quedan registrados en un solo lugar, asociados a la obra.
+- [ ] Lo dudoso va a revisión y el pedido al proveedor lo aprueba una persona.
+- [ ] Cada obra tiene su presupuesto por rubros.
+- [ ] Los gastos se cargan con la obra y el rubro al que corresponden.
+- [ ] Podés ver presupuesto, gastado y certificado por obra, en pesos y en dólares.
+- [ ] Cada factura y remito de proveedor o subcontratista está asociado a su pedido y a su obra.
+- [ ] Sabés cuánto le debés a cada proveedor y subcontratista sin rehacer la cuenta.
+- [ ] Tenés definido qué documentación pide cada obra y dónde está guardada.
+- [ ] Los vencimientos de ART, seguros y documentación avisan antes, y una persona valida cada documento.
+- [ ] Los pedidos de cotización de materiales salen con los mismos ítems a todos los proveedores.
+- [ ] Las respuestas se comparan en un solo cuadro y una persona elige.
+- [ ] Empezaste por un proceso y lo probaste en una obra antes de sumar otro.
+
+## Qué ya ofrecen otras herramientas
+
+Revisá qué cubre lo que ya tenés. **Develop Argentina** (gestión de obras y control documental), **Sorby**, **Finnegans**, **Nativo Building** y **Calipso** (ERP de obra), **Trowel**, **CotizarObra**, **Documenta** y **Duotach** (programas de IA en constructoras) cubren partes de esto.
+
+Y si tu base todavía es una planilla que ya no da más, esa es otra decisión, que tratamos en un post que enlazaremos acá cuando salga a producción.
+
+## En resumen
+
+Cinco procesos de una constructora se pueden ordenar con automatización e IA. La automatización prepara y una persona aprueba. Empezá por el que más duele y probalo en una obra.
+
+Agendá un **[diagnóstico de 20 minutos, sin cargo](/diagnostico)**.
+
+## Preguntas frecuentes
+
+### ¿Qué procesos puede automatizar una pyme constructora en Argentina?
+
+Entre otros, los pedidos de materiales desde la obra por WhatsApp, el control de desvíos entre presupuesto, gastado y certificado de cada obra, la cuenta corriente de proveedores y subcontratistas, las alertas de vencimiento de ART, seguros y documentación, y la comparación de presupuestos de materiales. La automatización o la IA prepara, y una persona aprueba lo que compromete plata, proveedores o el ingreso a la obra.
+
+### ¿Cómo ordeno los pedidos de materiales que llegan por WhatsApp desde la obra?
+
+Pedí que cada mensaje diga obra, material, cantidad y unidad. La IA puede leerlo, armar el pedido y pasarlo a compras o stock; lo dudoso va a revisión y el envío al proveedor lo aprueba una persona. Así cada pedido queda asociado a su obra.
+
+### ¿Cómo controlo los desvíos de presupuesto y los certificados de avance de cada obra, en pesos y en dólares?
+
+Con un presupuesto por obra abierto en rubros, la automatización compara presupuesto, gastado y certificado, muestra pesos y dólares y avisa desvíos; el certificado lo aprueba una persona.
+
+### ¿Cómo llevo la cuenta corriente de proveedores y subcontratistas por obra?
+
+Asociá cada factura y remito a su pedido y a su obra. La automatización marca diferencias y actualiza saldos; los pagos los aprueba una persona.
+
+### ¿Qué documentación de ART, seguros y personal conviene controlar y cómo me entero antes de un vencimiento?
+
+Según la obra: cobertura de ART y nómina asegurada, seguro de vida obligatorio, documentación de subcontratistas y lo que pida el comitente. La automatización avisa antes; una persona valida. No es asesoramiento legal ni laboral.
+
+### ¿Cómo comparo presupuestos de materiales de distintos proveedores?
+
+Mandá a todos los mismos ítems y unidades. La automatización arma el cuadro comparativo; la elección la hace una persona.
+
+### ¿Qué tiene que aprobar una persona en cada proceso?
+
+Pedidos al proveedor, certificados y ajustes de presupuesto, pagos, validación de documentos e ingreso a la obra, y elección del proveedor.
+
+### ¿Por cuál proceso conviene empezar?
+
+Por el que hoy genera más errores o trabajo repetido en varias obras, si la información ya existe y se puede revisar rápido lo que propone la automatización. Definí quién aprueba, probalo en una obra y después sumá otra.
+    `.trim(),
+  },
+
+  {
+    slug: 'redisenar-procesos-antes-de-automatizar-ia-pyme',
+    title: 'Por qué tu pyme ya usa IA pero no lo ve en los resultados: cómo rediseñar un proceso punta a punta antes de automatizarlo',
+    description:
+      'Si tu equipo ya usa IA pero no lo ves en la caja ni en el margen, mirá cómo rediseñar un proceso punta a punta antes de automatizarlo, en 4 pasos y qué medir.',
+    date: '2026-12-23',
+    category: 'Transformación Digital',
+    readTime: '10 min',
+    content: `
+## Respuesta corta
+
+Tu equipo usa IA todos los días, pero el presupuesto sigue tardando lo mismo en salir y la factura se vuelve a cargar en administración. Usar IA por persona no es lo mismo que mejorar un proceso: antes de automatizar, conviene rediseñar el proceso completo, de punta a punta, y medir si cambió algo en la caja, el margen o los errores.
+
+Según la columna de Francisco Amieiro en Forbes Argentina (22/12/2026), en el relevamiento global de McKinsey de 2026, 8 de cada 10 encuestados dicen que la IA mejoró su propia productividad, pero solo el 37% dice que aportó algo al resultado operativo (EBIT) de su empresa.
+
+**Puntos clave**
+
+- **Usar IA por persona no es lo mismo que mejorar un proceso.** Si el pedido sigue esperando aprobaciones o cargándose dos veces, el resultado casi no cambia.
+- **Antes de automatizar, rediseñá el proceso completo:** sacá lo que sobra, simplificá y ordená los datos.
+- **McKinsey (relevamiento global 2026):** entre las empresas de alto desempeño con IA (al menos el 5% del resultado operativo atribuido a la IA), casi tres de cada cuatro rediseñaron a fondo sus flujos de trabajo, contra una de cada cuatro del resto.
+- **Método en 4 pasos:** mapear, definir decisiones, ordenar datos y medir.
+- **Medí el proceso completo, no solo las horas ahorradas:** días de cobro, errores, pedidos rehechos, margen.
+
+¿Querés mirar un proceso de punta a punta? Lo vemos en un **[diagnóstico de 20 minutos, sin cargo](/diagnostico)**.
+
+*Información verificada el 23 de diciembre de 2026.*
+
+## Por qué tu pyme usa IA y no lo ve en los resultados
+
+La columna de Forbes Argentina distingue entre la IA «en el metro cuadrado», cada persona con su asistente, y los procesos que atraviesan varios equipos, que son los que mueven el resultado.
+
+El tiempo que ahorra cada persona no vuelve solo al negocio, y una tarea más rápida no acelera el proceso si el cuello de botella está en otro paso.
+
+Si cada empleado usa herramientas por su cuenta, mirá [IA en las sombras](/blog/ia-en-las-sombras-empleados-chatgpt-agente-oficial-pyme).
+
+## Uso individual suelto de IA vs. proceso rediseñado y automatizado punta a punta
+
+| Aspecto | IA usada suelta por cada persona | Proceso rediseñado y automatizado punta a punta |
+| --- | --- | --- |
+| Dónde se aplica | En la tarea de cada uno: redactar, resumir, traducir, armar una planilla | En el proceso completo, desde que entra el pedido hasta que se cobra |
+| Quién decide cómo se usa | Cada persona, a su manera | Un responsable del proceso, con reglas acordadas entre áreas |
+| Qué pasa con los datos | Copiados y pegados entre chats, mails y planillas | Una fuente ordenada que usan todas las áreas |
+| Qué pasa entre áreas | El trabajo se pasa por WhatsApp o mail y puede quedar esperando sin dueño | Los pasos entre áreas están definidos, con responsable y criterio de aprobación |
+| Decisiones | Sin criterio común sobre qué revisa una persona | Definido qué se automatiza, qué recomienda la IA y qué aprueba una persona |
+| Cómo se nota | Cada uno siente que trabaja más rápido | Se mira en el proceso completo: tiempos, errores, cobros, margen |
+| Límite | El ahorro queda disperso y rara vez llega al resultado | Requiere ordenar antes y revisar después |
+
+Ejemplos ilustrativos.
+
+## Por qué conviene rediseñar antes de automatizar
+
+La columna de Forbes Argentina propone un orden: eliminar lo que no hace falta, simplificar, rediseñar, automatizar con reglas, aplicar IA y, por último, delegar en agentes. La razón: «automatizar un paso innecesario solo lo vuelve más rápido».
+
+**Ejemplo ilustrativo (no es un caso real):** un pedido entra por WhatsApp, ventas lo pasa a una planilla, administración lo recarga para facturar y operaciones lo copia. Si ventas confirma más rápido con IA, el pedido sigue copiándose y esperando. Rediseñar sería usar un solo registro y recién ahí automatizar.
+
+## Cómo rediseñar un proceso punta a punta: método en 4 pasos
+
+| Paso | Qué hacer | Entregable | Señal de avance |
+| --- | --- | --- | --- |
+| 1. Mapear el proceso y los cuellos de botella entre áreas | Seguir un caso real de punta a punta (por ejemplo, del pedido al cobro), anotar cada paso, quién lo hace, en qué sistema o planilla, dónde espera y dónde se rehace trabajo | Un mapa simple del proceso actual, con los pasos entre áreas y los cuellos de botella marcados | El equipo de ventas, administración y operaciones reconoce el mapa como «lo que pasa de verdad», y hay un responsable del proceso completo |
+| 2. Definir qué decide una persona y qué se automatiza | Para cada paso, decidir si se elimina, se simplifica, se automatiza con reglas, se asiste con IA o queda en manos de una persona; marcar aprobaciones, excepciones y montos o casos que requieren visto bueno | Una lista de pasos con la decisión para cada uno y quién aprueba las excepciones | Cada paso tiene una decisión escrita y una persona responsable de las excepciones |
+| 3. Ordenar planillas y datos antes de conectar herramientas | Definir dónde vive cada dato (clientes, precios, stock, pedidos, cobros), unificar nombres y formatos, sacar duplicados y acordar quién lo mantiene | Una fuente de datos ordenada por tipo de dato, con responsable | Las áreas usan la misma fuente y dejan de reescribir el mismo dato en otro lado |
+| 4. Medir el impacto en caja, margen y errores | Anotar antes del cambio una línea de base del proceso completo y compararla después: días hasta cobrar, errores de carga o facturación, pedidos rehechos, margen por venta, además del tiempo | Una tabla simple de antes y después con 3 a 5 indicadores del negocio | Se puede decir, con números propios, si el proceso mejoró en caja, margen o errores, no solo en horas |
+
+### Paso 1. Mapear el proceso entre áreas
+
+Seguí un caso real, como del pedido al cobro, marcá dónde espera el trabajo entre áreas y nombrá un responsable del proceso completo.
+
+### Paso 2. Definir decisiones
+
+Decidí para cada paso si se elimina, se simplifica, se automatiza con reglas, se asiste con IA o queda en manos de una persona.
+
+### Paso 3. Ordenar planillas y datos
+
+Definí dónde vive cada dato, unificá nombres y formatos, sacá duplicados y acordá quién mantiene cada fuente. Si tu base todavía es una planilla que ya no da más, esa es otra decisión, tratada en un post que enlazaremos cuando salga a producción.
+
+### Paso 4. Medir caja, margen y errores
+
+Antes de cambiar nada, anotá una línea de base del proceso completo y compará después. Para la cuenta del retorno, está [cómo medir el ROI de una automatización](/blog/como-medir-el-roi-de-una-automatizacion).
+
+## Qué decisiones quedan en manos de una persona
+
+La columna de Forbes Argentina describe niveles de autonomía:
+
+- **Asistir:** la IA ayuda a una persona, que decide.
+- **Recomendar:** la IA propone y una persona elige.
+- **Ejecutar dentro de reglas:** una persona supervisa las excepciones.
+- **Asumir actividades dentro de límites:** la automatización se ocupa de una actividad completa, dentro de límites.
+
+Conviene que una persona apruebe lo que compromete plata, clientes o condiciones comerciales, y las excepciones. Ver [qué puede hacer solo un agente de IA y qué aprueba una persona](/blog/que-puede-hacer-solo-un-agente-de-ia-y-que-aprueba-una-persona).
+
+## Cómo medir el impacto de la IA en tu pyme
+
+Mirá el proceso completo, no solo las horas ahorradas. Indicadores de ejemplo, no metas:
+
+| Indicador | Qué muestra | Área |
+| --- | --- | --- |
+| Días desde la factura hasta el cobro | Si el proceso mueve la caja | Administración |
+| Errores de carga, facturación o precio | Si bajan los errores y el retrabajo | Administración / ventas |
+| Pedidos rehechos o devueltos por error | Si el proceso entrega bien a la primera | Operaciones |
+| Margen por venta o por pedido | Si el cambio se nota en el margen | Dirección |
+| Tiempo total del proceso, de punta a punta | Si el proceso completo es más corto, no solo una tarea | Todas |
+
+**No es asesoramiento contable ni financiero:** «caja» y «margen» son indicadores de gestión; consultá con tu contador.
+
+McKinsey muestra una asociación, no una causa probada: entre las empresas que llama de alto desempeño con IA (las que le atribuyen al menos el 5% del resultado operativo), casi tres de cada cuatro rediseñaron a fondo sus flujos de trabajo, contra una de cada cuatro del resto. Son respuestas declaradas en una encuesta global, no datos de pymes argentinas.
+
+## ¿Capacitar al equipo o rediseñar el proceso?
+
+No son excluyentes. Capacitar ayuda a usar mejor la herramienta, pero el resultado depende de cómo funciona el proceso. Cómo armar un taller de IA lo tratamos en un post que enlazaremos cuando esté publicado.
+
+## Qué ya se dice sobre el tema
+
+El tema ya circula en español: Forbes Argentina, Infobae, The Flock, OpenSistemas, Impulsa3, Impulse y SquadS Ventures proponen entender o simplificar un proceso antes de sumar IA. Esta guía está pensada para el dueño de una pyme argentina.
+
+En Nimbo trabajamos con pymes argentinas en automatización, agentes de IA, datos y tableros, y software a medida, y ayudamos a mirar un proceso de punta a punta antes de automatizarlo. Marco general: [transformación digital para pymes en Argentina](/blog/transformacion-digital-pymes-argentina).
+
+## Checklist: antes de automatizar un proceso en tu pyme
+
+- [ ] Elegiste un proceso que cruza áreas (por ejemplo, del pedido al cobro) y tiene un responsable.
+- [ ] Lo mapeaste siguiendo un caso real, no el procedimiento ideal.
+- [ ] Marcaste dónde espera el trabajo entre áreas y dónde se rehace.
+- [ ] Sacaste o simplificaste los pasos que no hacen falta antes de automatizar.
+- [ ] Definiste qué se automatiza, qué recomienda la IA y qué aprueba una persona.
+- [ ] Ordenaste los datos y planillas que usa el proceso y acordaste quién los mantiene.
+- [ ] Anotaste una línea de base de caja, margen y errores del proceso completo.
+- [ ] Comparaste después con esa línea de base, mirando el proceso completo y no solo las horas ahorradas.
+
+## En resumen
+
+Si tu equipo ya usa IA pero no lo ves en los resultados, rediseñá un proceso de punta a punta antes de automatizarlo y medí caja, margen y errores.
+
+¿Querés revisar un proceso antes de automatizarlo? Agendá un **[diagnóstico de 20 minutos, sin cargo](/diagnostico)**.
+
+## Preguntas frecuentes
+
+### ¿Por qué mi pyme usa IA y no lo ve en los resultados?
+
+Porque usar IA por persona no es lo mismo que mejorar un proceso. Si cada uno ahorra tiempo en su tarea pero el trabajo sigue esperando entre ventas, administración y operaciones, cargándose dos veces o sin un responsable del proceso completo, el resultado del negocio casi no cambia. En el relevamiento global de McKinsey de 2026, citado por Forbes Argentina, 8 de cada 10 encuestados dijeron que la IA mejoró su propia productividad, pero solo el 37% dijo que aportó algo al resultado operativo de su empresa.
+
+### ¿Qué diferencia hay entre que cada uno use IA por su cuenta y automatizar un proceso entre áreas?
+
+En el uso individual, cada persona aplica la IA a su tarea. En un proceso rediseñado punta a punta, hay un responsable, datos ordenados y criterios sobre qué aprueba una persona.
+
+### ¿Por qué conviene rediseñar un proceso antes de automatizarlo?
+
+Porque automatizar un paso innecesario solo lo vuelve más rápido. Primero conviene eliminar, simplificar y rediseñar.
+
+### ¿Cómo rediseño un proceso punta a punta en mi pyme?
+
+En cuatro pasos: mapear el proceso completo siguiendo un caso real y marcar los cuellos de botella entre áreas; definir qué pasos se eliminan o simplifican, qué se automatiza y qué decisiones quedan en manos de una persona; ordenar las planillas y los datos antes de conectar herramientas; y medir el impacto en caja, margen y errores del proceso completo, comparando con una línea de base tomada antes del cambio.
+
+### ¿Qué decisiones tiene que seguir tomando una persona?
+
+Conviene que una persona apruebe lo que compromete plata, clientes o condiciones comerciales, y las excepciones a las reglas.
+
+### ¿Qué datos y planillas hay que ordenar antes de conectar herramientas?
+
+Clientes, precios, stock, pedidos y cobros: unificá formatos, sacá duplicados y acordá quién los mantiene.
+
+### ¿Cómo mido si la IA mejoró algo en mi pyme?
+
+Mirando el proceso completo y no solo las horas ahorradas: días desde la factura hasta el cobro, errores de carga o facturación, pedidos rehechos, margen por venta y tiempo total del proceso de punta a punta. Se anota una línea de base antes del cambio y se compara después con los números propios de la pyme.
+
+### ¿Conviene capacitar al equipo en IA o automatizar procesos?
+
+No son excluyentes: capacitar ayuda a usar mejor la herramienta, pero el resultado depende de cómo funciona el proceso completo.
+    `.trim(),
+  },
+
+  {
     slug: 'comercio-agentico-pymes-tiendanube-catalogo',
     title: 'Comercio agéntico para tu pyme: cómo preparar tu tienda online y tu catálogo para que ChatGPT, Gemini y otros asistentes recomienden tus productos',
     description:
