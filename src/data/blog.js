@@ -9,6 +9,357 @@
 */
 const todos = [
   {
+    slug: 'automatizacion-ia-inmobiliarias-argentina-whatsapp-alquileres',
+    title: 'Automatización e IA para inmobiliarias en Argentina: cómo responder consultas de portales por WhatsApp fuera de horario y dejar de liquidar alquileres en Excel',
+    description:
+      'Cómo responder consultas de Zonaprop, Argenprop y WhatsApp fuera de horario y ordenar ajustes, cobros y liquidaciones de alquileres, con aprobación humana.',
+    date: '2026-12-24',
+    category: 'Automatización & IA',
+    readTime: '10 min',
+    content: `
+## Respuesta corta
+
+Una inmobiliaria en Argentina puede automatizar dos frentes: responder las consultas de portales (Zonaprop, Argenprop, Mercado Libre Inmuebles) y WhatsApp fuera de horario, y administrar los alquileres (ajustes según cada contrato, cobros, liquidaciones a propietarios). Un agente conectado al inventario responde con los datos publicados y propone la visita en la agenda del asesor; el sistema propone ajustes y liquidaciones. En los dos, una persona aprueba lo que compromete una negociación, una reserva, un monto o una liquidación.
+
+**Puntos clave**
+
+- **Dos frentes:** consultas fuera de horario y administración de alquileres.
+- **El agente responde, pregunta y propone visitas.** Negociar, reservar o recibir documentación queda para una persona.
+- **En los alquileres manda cada contrato.** El IPC (INDEC) y el ICL (BCRA) no son intercambiables.
+- **El sistema propone y una persona aprueba** antes de avisar al inquilino o pagar al propietario.
+- **Ya hay CRM inmobiliarios, software de alquileres y agentes de WhatsApp:** mirá primero qué cubre lo que ya usás.
+
+¿Por cuál frente empezar en tu inmobiliaria? Lo vemos en un **[diagnóstico de 20 minutos, sin cargo](/diagnostico)**.
+
+*Información verificada el 24 de diciembre de 2026.*
+
+## Por qué diciembre y enero ponen a prueba a una inmobiliaria
+
+A fin de año suele haber menos gente en la oficina, pero las consultas siguen entrando, y la administración liquida a propietarios con contratos que ajustan en fechas distintas. La planilla puede seguir existiendo; lo que se busca es que el cálculo, los avisos y la liquidación no dependan de copiar a mano.
+
+## Los dos frentes, de un vistazo
+
+Selección editorial, no una lista oficial.
+
+| Frente | Qué pasa hoy | Qué se automatiza | Qué aprueba una persona | Requisito mínimo |
+| --- | --- | --- | --- | --- |
+| 1. Consultas de portales por WhatsApp fuera de horario | Consultas del formulario, del mail y de WhatsApp repartidas entre celulares y casillas; las de la noche o el fin de semana se contestan tarde | Juntar las consultas en un solo lugar, identificar la propiedad, responder con los datos publicados (disponibilidad, precio, expensas, requisitos), preguntar operación, zona, presupuesto y plazo, informar qué garantías se aceptan, proponer horarios de visita en la agenda del asesor y dejar un resumen | Confirmar la visita si depende del propietario, cualquier contraoferta o negociación, reservas y señas, y la recepción de documentación | Inventario de propiedades al día (disponibilidad, precio, condiciones) y agenda de los asesores actualizada |
+| 2. Administración de alquileres | Planillas por propietario o por contrato, índices copiados a mano, ajustes en fechas distintas, pagos parciales anotados aparte | Avisar qué contratos ajustan este mes, tomar el índice oficial que corresponde según el contrato, proponer el nuevo alquiler con el detalle del cálculo, registrar cobros totales y parciales, descontar comisión, expensas y gastos según contrato, armar la liquidación al propietario y preparar los avisos | El nuevo monto antes de avisar al inquilino, la imputación de pagos dudosos o parciales y la liquidación antes de enviarla o pagarla al propietario | Cada contrato cargado con moneda, índice o modalidad de ajuste, periodicidad, fecha base, monto vigente y qué se descuenta al propietario |
+
+## Frente 1: consultas de portales por WhatsApp fuera de horario
+
+### Dónde llegan las consultas
+
+Según [PropIA](https://propia.digital/blog/responder-consultas-zonaprop-whatsapp/), una consulta de Zonaprop puede entrar por el formulario del aviso (por mail o por un CRM integrado), por WhatsApp si el aviso muestra el número, o por una llamada.
+
+No des por hecho que todas llegan solas al WhatsApp: depende de cada aviso y de cada portal o CRM. Este post no promete una integración directa con Zonaprop, Argenprop ni Mercado Libre Inmuebles. El primer paso es **juntar en un solo lugar las consultas que llegan por formulario, mail y WhatsApp**. Si estás evaluando un CRM de WhatsApp, mirá [CRM de WhatsApp o agente conectado a tu sistema](/blog/crm-whatsapp-kommo-bitrix24-o-agente-ia).
+
+### Qué responder y qué preguntar
+
+El agente identifica la propiedad y responde con los datos publicados. Con un inventario desactualizado, puede informar una propiedad ya alquilada.
+
+Después pregunta si busca comprar o alquilar, en qué zona, con qué presupuesto y para cuándo. Sobre las garantías, el agente puede **informar qué garantías acepta la inmobiliaria**, porque es información publicada, pero **no recibe ni revisa documentación**: nada de DNI, recibos de sueldo ni garantías por el chat. Esa documentación la recibe una persona, por un canal seguro. Si hay datos personales, tené presente la Ley 25.326.
+
+Si avanza, propone horarios en la agenda del asesor y deja un resumen.
+
+## Qué puede hacer solo el agente y qué queda para un asesor
+
+Criterio basado en [qué puede hacer solo un agente de IA y qué aprueba una persona](/blog/que-puede-hacer-solo-un-agente-de-ia-y-que-aprueba-una-persona):
+
+- **Lo hace solo:** responder con datos publicados, filtrar, informar qué garantías se aceptan, proponer horarios y resumir.
+- **Lo propone y una persona confirma:** visitas que dependen del propietario y consultas dudosas.
+- **Queda para una persona:** negociar, reservar, tomar una seña y recibir documentación.
+
+El agente no reemplaza al asesor; más sobre [agentes de IA para pymes](/agentes-de-ia).
+
+## Frente 2: administración de alquileres sin liquidar a mano
+
+### Qué dice cada contrato
+
+El **DNU 70/2023** (Boletín Oficial, 21/12/2023) derogó la Ley 27.551 y modificó los artículos 1196, 1198 y 1199 del Código Civil y Comercial. El artículo 1199 vigente dice que los alquileres «podrán establecerse en moneda de curso legal o en moneda extranjera, al libre arbitrio de las partes» y que «las partes podrán pactar el ajuste del valor de los alquileres. Será válido el uso de cualquier índice pactado por las partes, público o privado, expresado en la misma moneda en la que se pactaron los alquileres» ([texto ordenado](https://cpicordoba.org.ar/wp-content/uploads/2023/12/TEXTO-ORDENADO-MODIF.-DNU-70.2023.pdf)).
+
+Los contratos firmados cuando regía la ley anterior conservan sus condiciones hasta vencer, según [futuraprop](https://www.futuraprop.com/blog/como-hacer-el-ajuste-por-icl-de-un-alquiler-sin-equivocarse-en-el-mes) y [Zonaprop](https://www.zonaprop.com.ar/blog/ley-de-alquileres-derogacion-o-modificacion/). Por eso la regla práctica es **leer cada contrato**: qué índice, cada cuánto, desde qué fecha y sobre qué monto. Para un contrato concreto, consultá con tu abogado o un corredor matriculado; esto no es asesoramiento legal.
+
+### IPC e ICL: de dónde sale cada índice
+
+- **IPC:** lo publica el **INDEC**. El último informe disponible al verificar este post es el de noviembre de 2026 ([INDEC](https://www.indec.gob.ar/uploads/informesdeprensa/ipc_12_26B18011914A.pdf)).
+- **ICL:** lo publica el **BCRA** con valores diarios ([Comunicación B 13273](https://www.bcra.gob.ar/Pdfs/comytexord/B13273.pdf)) y combina las variaciones del IPC y de la RIPTE ([Comunicación A 7096](https://www.bcra.gob.ar/pdfs/comytexord/A7096.pdf)). El BCRA lo sigue publicando y puede estar pactado en un contrato.
+
+IPC e ICL no son intercambiables: si el contrato dice uno, no se aplica el otro.
+
+### Dólares, pagos parciales y expensas
+
+- **Contratos en dólares:** se liquidan en la moneda pactada.
+- **Pagos parciales:** si quedan anotados aparte, el saldo del inquilino y la liquidación al propietario no cierran.
+- **Expensas y gastos:** hay que saber qué paga cada parte según el contrato.
+
+Los cobros se pueden cruzar con el banco, como contamos en [conciliación bancaria automática](/blog/conciliacion-bancaria-automatica-ia-pyme).
+
+## Errores típicos al liquidar alquileres en Excel
+
+Errores frecuentes según [futuraprop](https://www.futuraprop.com/blog/como-hacer-el-ajuste-por-icl-de-un-alquiler-sin-equivocarse-en-el-mes) y la descripción de [Develop Argentina](https://developargentina.com/soluciones/inmobiliarias).
+
+| Error | Qué pasa | Qué ayuda a evitarlo |
+| --- | --- | --- |
+| Tomar el índice del mes equivocado | Se usa el mes del vencimiento aunque el dato no esté publicado o el contrato pida otro | Que el sistema muestre qué dato oficial está publicado y qué fecha pide el contrato |
+| Confundir IPC con ICL | Son índices distintos, de organismos distintos, y no se reemplazan entre sí | Guardar en cada contrato qué índice pactó |
+| Aplicar el ajuste sobre el monto equivocado | Se ajusta el alquiler inicial cuando correspondía el vigente, o al revés | Registrar el monto vigente y desde qué mes rige |
+| Copiar el índice a mano | Una coma corrida o un formato de porcentaje cambia el resultado | Tomar el valor de la fuente oficial (INDEC o BCRA) sin retipear |
+| Redondear antes de tiempo | Redondear el coeficiente antes de multiplicar genera diferencias | Mantener decimales hasta el monto final |
+| No registrar pagos parciales | El saldo del inquilino y la liquidación al propietario no cierran | Registrar cada cobro, aunque sea parcial, y cruzarlo con el banco |
+| Mezclar expensas o gastos sin criterio | Se descuenta al propietario algo que según el contrato paga otro | Cargar en cada contrato qué se descuenta |
+| No guardar cómo se hizo la cuenta | Inquilino o propietario preguntan y no se puede reconstruir | Guardar índice, fechas, coeficiente y monto resultante |
+
+## Qué automatizar primero
+
+| Pregunta | Si la respuesta es sí… |
+| --- | --- |
+| ¿Quedan consultas de portales sin responder de noche o el fin de semana? | El frente 1 sube en prioridad |
+| ¿El inventario de propiedades está al día? | Se puede conectar el agente antes |
+| ¿Cada mes hay reclamos por ajustes mal calculados o liquidaciones rehechas? | El frente 2 sube en prioridad |
+| ¿Los contratos están cargados con índice, periodicidad y monto vigente? | Se puede automatizar el ajuste antes |
+| ¿Qué pasa si sale mal? ¿Afecta un contrato, un cobro o una liquidación? | Necesita aprobación humana más estricta |
+
+Después, definí quién aprueba, probá con parte de la cartera o de las consultas y recién después ampliá.
+
+## Checklist para ordenar consultas y alquileres en tu inmobiliaria
+
+- [ ] Las consultas de formularios, mail y WhatsApp terminan en un solo lugar.
+- [ ] El inventario de propiedades está al día: disponibilidad, precio, expensas y condiciones.
+- [ ] El agente responde con datos de la propiedad publicada y pregunta de a poco operación, zona, presupuesto y plazo.
+- [ ] El agente informa qué garantías se aceptan, pero no recibe documentación.
+- [ ] Las visitas se proponen en la agenda del asesor y se confirman cuando hace falta.
+- [ ] Negociar, reservar o tomar una seña queda en manos de una persona.
+- [ ] Cada contrato tiene cargados moneda, índice o modalidad de ajuste, periodicidad, fecha base y monto vigente.
+- [ ] Los índices se toman de la fuente oficial: IPC del INDEC, ICL del BCRA.
+- [ ] El nuevo alquiler se propone con el detalle del cálculo y una persona lo aprueba antes de avisar.
+- [ ] Los pagos parciales se registran y se cruzan con el banco.
+- [ ] Cada contrato dice qué se descuenta al propietario (comisión, expensas, gastos).
+- [ ] La liquidación al propietario la revisa una persona antes de enviarla.
+- [ ] Se guarda cómo se calculó cada ajuste y cada liquidación.
+
+## Qué ya ofrecen otras herramientas (sin ataque)
+
+Qué cubre lo que ya usás:
+
+- **Develop Argentina:** [landing para inmobiliarias](https://developargentina.com/soluciones/inmobiliarias) y [guía sobre agentes de IA para inmobiliarias](https://developargentina.com/blog/agentes-ia-para-inmobiliarias-argentina-2026).
+- **The Automation Partner:** [automatización a medida para inmobiliarias](https://theautomationpartner.com/es/automatizacion-a-medida-para-inmobiliarias/), con un caso propio sobre contratos, ajustes y liquidaciones.
+- **agenteala, PropIA y ArgentivaOps:** guías y agentes para responder consultas de portales y WhatsApp.
+- **Tokko Broker, Xintel y Mapaprop:** CRM y sistemas inmobiliarios.
+- **Cliengo:** agente de IA para inmobiliarias en WhatsApp.
+- **Habita y futuraprop:** alquileres con ajustes por índice.
+
+Nimbo trabaja [automatización e integración](/automatizacion-e-integracion). Para inmobiliarias, propone que un agente responda por cada propiedad, visitas agendadas en el calendario de cada asesor y avisos de vencimientos, renovaciones y cobros de alquileres.
+
+## En resumen
+
+Una inmobiliaria puede automatizar las consultas de portales y WhatsApp fuera de horario y la administración de alquileres. En los dos casos, el agente o el sistema prepara y una persona aprueba lo que compromete una visita, una negociación, un monto o una liquidación.
+
+Los recordatorios de pago por WhatsApp, la imputación de cobranzas y las planillas que ya no dan más los trataremos en posts que enlazaremos cuando salgan a producción.
+
+¿Querés ver qué frente conviene ordenar primero? Agendá un **[diagnóstico de 20 minutos, sin cargo](/diagnostico)**.
+
+## Preguntas frecuentes
+
+### ¿Qué puede automatizar una inmobiliaria en Argentina con IA?
+
+Dos frentes: consultas de portales y WhatsApp fuera de horario, y administración de alquileres, siempre con aprobación humana.
+
+### ¿Cómo respondo las consultas de Zonaprop, Argenprop y Mercado Libre Inmuebles que llegan fuera de horario o el fin de semana?
+
+Juntá las consultas de formulario, mail y WhatsApp en un solo lugar, y dejá que un agente conectado al inventario responda y proponga la visita.
+
+### ¿Qué tiene que preguntar un agente de WhatsApp para filtrar a un interesado sin pedir documentación?
+
+Operación, zona, presupuesto y plazo. Puede informar qué garantías se aceptan, pero no recibe DNI, recibos de sueldo ni garantías.
+
+### ¿El agente agenda la visita o la confirma un asesor?
+
+Propone horarios en la agenda del asesor. Si la visita depende del propietario, la confirma una persona.
+
+### ¿Cómo automatizo los ajustes de alquiler por IPC o ICL sin equivocarme de índice o de mes?
+
+Cargá cada contrato con su índice, periodicidad, fecha base y monto vigente; el sistema propone el cálculo y una persona lo revisa.
+
+### ¿Qué cambia con contratos en dólares, pagos parciales y expensas al liquidar a un propietario?
+
+Cada contrato define la moneda y qué se descuenta. Los pagos parciales se registran y se cruzan con el banco, y la liquidación la revisa una persona.
+
+### ¿Cuáles son los errores típicos al liquidar alquileres en Excel?
+
+Índice del mes equivocado, confundir IPC con ICL, ajustar sobre el monto equivocado, copiar el índice a mano, redondear antes de tiempo, no registrar pagos parciales, mezclar expensas y no guardar cómo se hizo la cuenta.
+
+### ¿Qué tiene que aprobar una persona y por cuál frente conviene empezar?
+
+Negociaciones, reservas, señas, documentación, el nuevo alquiler, pagos dudosos y la liquidación. Empezá por el frente que más problemas te genera.
+    `.trim(),
+  },
+  {
+    slug: 'cargar-remitos-proveedores-whatsapp-stock-real-pyme',
+    title: 'Cargar remitos de proveedores con IA desde una foto de WhatsApp: cómo recibir mercadería sin romper tu stock real',
+    description:
+      '¿Tus remitos se cargan tarde y el stock no cierra? Qué puede hacer la IA con una foto del remito, qué confirma el depósito y qué ordenar antes en tu registro.',
+    date: '2026-12-24',
+    category: 'Automatización & IA',
+    readTime: '9 min',
+    content: `
+## Respuesta corta
+
+Llega el camión, el remito queda sobre un escritorio y, al día siguiente, ventas promete una entrega con un stock que el sistema todavía no actualizó. Sí, se puede asistir con IA la carga de remitos: quien recibe saca una foto del remito y la manda desde el celular, por ejemplo por WhatsApp a un número de la empresa. La IA lee proveedor, artículos y cantidades, cruza con la orden de compra y arma un borrador, que el depósito revisa y confirma antes de mover el stock.
+
+En su columna de opinión en Infobae (24/12/2026), [Gabriel Cimino](https://www.infobae.com/opinion/2026/12/24/que-necesita-una-pyme-para-que-la-ia-la-ayude-a-decidir/) plantea que el próximo paso será pasar de la consulta a la acción, por ejemplo enviando desde el celular la foto de un remito para que el sistema prepare el registro de la mercadería recibida. El envío por WhatsApp es una forma de hacerlo que proponemos acá, no algo que diga la columna.
+
+**Puntos clave**
+
+- **Sí, se puede asistir con IA la carga de remitos:** una foto alcanza para armar un borrador de recepción.
+- **El borrador se cruza con la orden de compra** y marca diferencias.
+- **El stock no se mueve sin confirmación** de una persona del depósito.
+- **Antes hay que ordenar el registro:** disponible vs. reservado, cobros parciales al día y permisos claros.
+- **Ya hay sistemas que leen comprobantes desde una foto o PDF;** revisá cómo encajan con tu forma de recibir.
+
+¿Querés ver cómo ordenar la recepción y el stock en tu pyme? Lo vemos en un **[diagnóstico de 20 minutos, sin cargo](/diagnostico)**.
+
+*Información verificada el 24 de diciembre de 2026.*
+
+## De consultar datos a operar en el depósito
+
+Buena parte del uso de IA en una pyme pasa hoy por preguntar. Lo explicamos en [preguntarle a tus datos de ventas, stock y cobranzas](/blog/preguntarle-a-tus-datos-con-ia-ventas-stock-cobranzas). Cimino plantea que el próximo paso será pasar de esa consulta a la acción, y advierte que sin información ordenada «la información no la vamos a tener, no importa si usamos una IA para preguntar».
+
+Cuando la IA empieza a preparar registros, cambia lo que está en juego: un registro de stock equivocado puede llevar a prometer una entrega que no se puede cumplir. Por eso el flujo deja a la IA preparar un borrador y a una persona confirmarlo.
+
+## Cómo cargar un remito de proveedor desde una foto
+
+El canal WhatsApp es una propuesta de este flujo; cómo impacta después depende del sistema de cada pyme.
+
+| Paso | Qué hace la IA | Qué valida el depósito | Qué impacta en el sistema |
+| --- | --- | --- | --- |
+| 1. Llega la mercadería | Nada todavía | Recibe, cuenta bultos y saca una foto legible del remito | Nada |
+| 2. Envío de la foto | Recibe la imagen enviada desde el celular (por ejemplo, por WhatsApp a un número de la empresa) y la asocia a quien la mandó y a la fecha | Confirma que la foto es del remito correcto | Guarda la imagen como respaldo de la recepción (si el flujo lo prevé) |
+| 3. Lectura | Extrae proveedor, número y fecha del remito, artículos, códigos y cantidades; marca los datos que no pudo leer con seguridad | Nada todavía | Nada |
+| 4. Cruce con la orden de compra | Busca la orden de compra del proveedor y compara artículos y cantidades pedidas contra lo que dice el remito; marca diferencias y pendientes | Nada todavía | Nada |
+| 5. Borrador de recepción | Arma un borrador con lo leído, lo cruzado y las diferencias marcadas | Nada todavía | Queda un borrador, sin mover el stock |
+| 6. Revisión física y confirmación | Muestra el borrador y las diferencias | Cuenta lo recibido, corrige cantidades o artículos si hace falta, anota faltantes o daños y confirma o rechaza | Nada hasta la confirmación |
+| 7. Impacto | Registra la recepción confirmada | Nada | Ingresa al stock lo efectivamente recibido y confirmado; actualiza lo pendiente de la orden de compra si hubo entrega parcial |
+| 8. Registro | Deja constancia de quién mandó la foto, qué se leyó, qué se corrigió y quién confirmó | Nada | Historial para revisar diferencias después |
+
+Un remito también puede llegar en PDF, como contempla la digitalización de remitos informada por ARCA ([ARCA](https://servicioscf.afip.gob.ar/publico/sitio/contenido/novedad/ver.aspx?id=4789)). Es solo contexto, no asesoramiento.
+
+Si después llega la factura del proveedor, su lectura con controles es otro paso: [cargar facturas de proveedores con IA](/blog/cargar-facturas-de-proveedores-con-ia-erp-sircip).
+
+## Entregas parciales, ítems cambiados y remitos difíciles de leer
+
+Ejemplos ilustrativos, no casos reales.
+
+| Situación | Qué conviene que haga el flujo | Qué decide una persona |
+| --- | --- | --- |
+| **Entrega parcial** (llega menos de lo pedido) | Marcar la diferencia entre lo pedido y lo que dice el remito, y dejar como pendiente lo que falta | Confirmar lo recibido; decidir si se espera el resto o se reclama al proveedor |
+| **Ítem cambiado o no pedido** | Marcar el artículo que no coincide con la orden de compra o que no está en el catálogo | Aceptar el cambio, rechazarlo o pedir aclaración al proveedor |
+| **Faltantes o daños** respecto del remito | No puede ver lo que hay en los bultos: solo lee el papel | Contar y revisar lo recibido; registrar lo realmente recibido, no lo que dice el remito |
+| **Remito manuscrito, borroso o cortado** | Marcar los campos dudosos y pedir otra foto o revisión, en vez de completar por su cuenta | Sacar otra foto o cargar o corregir a mano |
+| **Remito sin orden de compra asociada** | Avisar que no encontró la orden y dejar el borrador para revisión | Asociarlo a una orden, registrarlo como compra sin orden o rechazarlo |
+| **Remito duplicado** (misma foto o mismo número ya cargado) | Avisar que ese remito ya fue registrado | Confirmar si es un duplicado o una nueva entrega |
+| **Códigos del proveedor distintos a los del sistema** | Proponer la equivalencia con el artículo del catálogo | Confirmar la equivalencia |
+
+Ante la duda, el flujo marca y pregunta.
+
+## Antes de automatizar: tres condiciones para que tu stock diga la verdad
+
+Tres condiciones que se desprenden de la columna de Cimino, que no las presenta como lista.
+
+| Condición | Qué revisar | Por qué importa | Fuente |
+| --- | --- | --- | --- |
+| 1. Distinguir **stock disponible** de **stock reservado** | Cuándo se registra una reserva, quién actualiza el inventario, cómo se separan las unidades en depósito de las disponibles para vender | Si una reserva quedó solo en una planilla, el sistema puede dar un número correcto y aun así llevar a prometer una entrega que no se puede cumplir | Cimino, Infobae (24/12/2026). Varios sistemas ya distinguen stock reservado, disponible o comprometido |
+| 2. Cargar los **cobros parciales** al día | Que los cobros parciales y las fechas pactadas estén registrados y actualizados | Una consulta sobre cobranzas solo sirve si el registro se parece a lo que pasa en el negocio | Cimino, Infobae (24/12/2026), en el apartado de cobranzas |
+| 3. Definir **permisos y aprobaciones** | Quién tiene permiso para cada tarea y qué movimientos requieren confirmación | Cuando la IA empieza a intervenir en la operación, hay que saber quién puede confirmar y qué no se registra solo | Cimino, Infobae (24/12/2026) |
+
+Sobre la primera, Cimino describe al dueño que quiere saber si puede comprometer una entrega: «si parte de ese stock ya está reservado para otro pedido y esa reserva quedó asentada solo en una planilla, el número que devuelve el sistema puede ser correcto y la promesa de entrega, equivocada».
+
+Sobre la segunda, dice que el equipo tiene que registrar los cobros parciales y mantener al día las fechas pactadas. Lo plantea en el apartado de cobranzas, no ligado al stock; acá lo tomamos como parte del orden general del registro.
+
+Las reservas también importan del lado de la venta: mirá [cómo sincronizar el stock de Tiendanube y Mercado Libre con tu sistema de gestión](/blog/sincronizar-stock-tiendanube-mercado-libre-sistema-de-gestion).
+
+## Qué confirma una persona y quién puede hacerlo
+
+Cimino señala que, a medida que estas herramientas puedan intervenir en la operación, habrá que definir quién tiene permiso para cada tarea y qué movimientos requieren confirmación. En la práctica, la IA lee, cruza y arma el borrador; el depósito cuenta lo recibido, corrige y confirma o rechaza; y cada rol tiene su permiso: quien recibe puede mandar la foto, y confirmar puede quedar en manos de un responsable de depósito.
+
+La IA no actualiza el stock sola ni ve faltantes o daños dentro de los bultos. Más sobre esto en [qué puede hacer solo un agente de IA y qué aprueba una persona](/blog/que-puede-hacer-solo-un-agente-de-ia-y-que-aprueba-una-persona).
+
+## Qué ya existe (sin ataque)
+
+Qué cubre tu sistema actual:
+
+- **[Gewinn Gestión ERP](https://www.youtube.com/watch?v=GSzuyj_SQaQ):** carga de un remito de compra desde foto o PDF, con revisión y confirmación.
+- **[Rintaro (Kin)](https://rintaro.com.ar/kin), [cumbIA](https://cumbia.ai/), [Hi-Va](https://hiva.com.ar/) y [Tilo](https://tilo.ar/funcionalidades/ia):** compras o boletas desde una foto, con confirmación del usuario.
+- **[Contabilium](https://contabilium.com/blog/orden-de-compra):** compras con IA desde PDF, y stock reservado, disponible y total.
+- **[Tango (Axoft)](https://www.axoft.com/tango/software-de-gestion/soluciones/stock.php):** stock actual, comprometido y por ingresar.
+- **[Finnegans](https://bc.finneg.com/t/importacion-de-facturas-con-ia-en-bot-de-compras/7332):** facturas con IA asociadas a la orden de compra o la recepción.
+- **[DigitAI (The Eye)](https://theeye.io/digitai):** procesamiento de documentos, incluidos remitos.
+
+Nimbo arma automatizaciones y agentes de IA conectados a los sistemas, planillas y canales, como WhatsApp, que ya usa una pyme argentina, dentro de su trabajo de [automatización e integración](/automatizacion-e-integracion).
+
+## Por dónde empezar
+
+1. Elegí un proveedor o un tipo de remito que llegue seguido.
+2. Compará el borrador con la carga manual de remitos anteriores.
+3. Definí quién confirma y qué pasa con cada excepción.
+4. Revisá las tres condiciones antes de ampliar.
+
+## Checklist: antes de cargar remitos con IA y confiar en tu stock
+
+- [ ] Está definido quién recibe la mercadería y quién saca la foto del remito.
+- [ ] Las órdenes de compra están cargadas en el sistema o en una planilla ordenada, para poder cruzarlas.
+- [ ] Cada artículo tiene un código claro y, si hace falta, la equivalencia con el código del proveedor.
+- [ ] El stock distingue unidades disponibles de reservadas o comprometidas, y las reservas se registran en el sistema.
+- [ ] Los cobros parciales y las fechas pactadas se cargan al día.
+- [ ] Está definido quién puede confirmar una recepción y qué movimientos requieren confirmación.
+- [ ] Hay una regla para excepciones: entregas parciales, ítems cambiados, faltantes, remitos ilegibles o sin orden de compra.
+- [ ] Se probó con remitos anteriores y se comparó el borrador con la carga manual antes de confiar en el flujo.
+
+## En resumen
+
+- La IA lee la foto del remito, la cruza con la orden de compra y arma un borrador.
+- El stock se mueve solo cuando el depósito revisa y confirma.
+- Las excepciones se marcan para que una persona decida.
+- Antes, ordená disponible vs. reservado, cobros parciales y permisos.
+
+¿Querés ver cómo ordenar la recepción y el stock en tu pyme o distribuidora? Agendá un **[diagnóstico de 20 minutos, sin cargo](/diagnostico)**.
+
+## Preguntas frecuentes
+
+### ¿Se pueden cargar los remitos de proveedores automáticamente con IA a partir de una foto?
+
+Sí, se puede asistir la carga con IA: una foto alcanza para armar un borrador, que una persona revisa y confirma.
+
+### ¿Cómo funciona mandar la foto del remito por WhatsApp y que quede como borrador de recepción?
+
+Quien recibe manda la foto, por ejemplo por WhatsApp; la IA lee, cruza con la orden de compra y deja un borrador sin mover el stock.
+
+### ¿Qué pasa si el proveedor entrega menos de lo pedido, cambia un artículo o manda un remito manuscrito o borroso?
+
+El flujo marca la diferencia o el campo dudoso. Una persona decide si acepta, reclama, pide otra foto o corrige a mano.
+
+### ¿La IA puede actualizar el stock sola o tiene que confirmar una persona?
+
+Tiene que confirmar una persona, que revisa lo recibido físicamente. Recién ahí ingresa al stock lo recibido.
+
+### ¿Cuál es la diferencia entre stock disponible y stock reservado, y por qué importa antes de usar IA?
+
+El reservado está comprometido para otros pedidos; el disponible todavía se puede vender o prometer. Si las reservas quedan solo en una planilla, el sistema puede dar un número correcto y aun así llevar a una promesa de entrega equivocada.
+
+### ¿Qué necesita una pyme para que la IA la ayude con sus datos de stock y cobranzas?
+
+Según Cimino, revisar las reservas, registrar cobros parciales y fechas pactadas, y definir permisos y confirmaciones.
+
+### ¿Por dónde conviene empezar?
+
+Por un proveedor o un tipo de remito, comparando el borrador con la carga manual y definiendo quién confirma.
+
+### ¿Qué pasa si el remito llega sin orden de compra?
+
+El flujo avisa y deja el borrador para revisión. Una persona lo asocia a una orden, lo registra como compra sin orden o lo rechaza.
+    `.trim(),
+  },
+  {
     slug: 'vencimientos-arca-23-diciembre-alertas-automaticas',
     title: 'ARCA adelantó vencimientos al 23 de diciembre: armá alertas automáticas para que el cierre de año no te agarre sin presentar ni pagar',
     description:
