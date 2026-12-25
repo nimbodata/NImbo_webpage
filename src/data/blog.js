@@ -9,6 +9,163 @@
 */
 const todos = [
   {
+    slug: 'seguimiento-pedidos-ordenes-produccion-fabrica-pyme-ia',
+    title: 'Cómo saber en qué estado está cada pedido en tu fábrica o taller sin preguntar por WhatsApp',
+    description:
+      'Cómo seguir cada pedido de tu fábrica o taller desde la venta hasta la entrega, con avance por etapa, alertas de atraso y un tablero, sin cambiar las máquinas.',
+    date: '2026-12-25',
+    category: 'Automatización & IA',
+    readTime: '10 min',
+    content: `
+## Respuesta corta
+
+Un cliente pregunta por WhatsApp cómo va su pedido, y alguien sale a buscar al encargado porque el estado no está anotado. Para saberlo sin preguntar, cada pedido confirmado queda como una orden con etapas y fecha comprometida, y el avance se registra en un solo lugar. Ventas lo ve en un tablero, sin cambiar las máquinas.
+
+El 24 de diciembre de 2026, [Hoy Día Córdoba](https://hoydia.com.ar/economia/dos-fabricas-cordobesas-implementaron-sistemas-de-ia-y-ahora-los-venden-a-otras-pymes/), en una nota de Melani Cordi, contó que Gastón Guty y Claudio Jalle armaron en sus fábricas de San Martín, Buenos Aires, herramientas para registrar pedidos y seguir la producción desde el celular. Guty dijo: «El problema no eran las máquinas, era todo lo que pasa alrededor». Es otra empresa, SagacIA y Segundo Turno, no un caso de Nimbo.
+
+**Puntos clave**
+
+- **Para saber en qué estado está cada pedido sin preguntar**, cada pedido confirmado tiene que quedar como una orden con etapas definidas, y alguien tiene que registrar el avance de cada etapa en un solo lugar.
+- **No hace falta cambiar las máquinas.** El seguimiento se puede hacer sobre el celular, WhatsApp o un QR en planta, conectado a la planilla o al sistema que ya usás.
+- **La orden necesita una fecha comprometida.** Sin esa fecha no hay forma de saber si un pedido está atrasado.
+- **Las alertas sirven si avisan a tiempo y solo cuando hay algo que mirar:** un atraso respecto de la fecha, un faltante de insumo o una etapa que no se registró.
+- **El aviso al cliente lo revisa una persona** antes de salir, sobre todo si cambia una fecha.
+- **Ya hay software de producción y ERP que muestran el estado de cada orden.** La decisión es si te alcanza con eso, con ordenar lo que ya usás, o con un flujo a medida.
+
+¿Querés ordenar ese seguimiento? Lo vemos en un **[diagnóstico de 20 minutos, sin cargo](/diagnostico)**.
+
+*Información verificada el 25 de diciembre de 2026.*
+
+## El cuello de botella no siempre está en las máquinas
+
+El pedido entra por WhatsApp, papel o Excel, y el avance queda en una o dos personas. La nota lo dice así: «para conocer el estado de un pedido era necesario consultar a alguien». Si además depende de [un sistema que entiende una sola persona](/blog/documentar-con-ia-sistema-viejo-pyme), conviene documentarlo.
+
+## De la venta a la entrega: un flujo liviano para seguir cada pedido
+
+Una forma práctica de ordenar el seguimiento, no un circuito de Hoy Día ni de Segundo Turno.
+
+| Etapa | Qué pasa | Qué se registra | Quién lo hace | Qué puede ver ventas |
+| --- | --- | --- | --- | --- |
+| 1. Pedido confirmado | El cliente acepta el pedido, que pudo haber llegado por WhatsApp, mail o mostrador | Cliente, qué se fabrica, cantidad, fecha comprometida | Ventas o quien toma el pedido | Que el pedido existe y la fecha prometida |
+| 2. Orden de producción | El pedido confirmado se convierte en una orden de producción | Número de orden, etapas previstas, fecha comprometida, insumos necesarios si ya se conocen | Producción o quien planifica | Que la orden está creada |
+| 3. Avance por etapa | La orden pasa por las etapas del taller (por ejemplo corte, armado, terminación, empaque; los nombres dependen de cada fábrica) | Etapa alcanzada, cantidad si aplica, quién registró y cuándo. Desde el celular, WhatsApp o QR | Quien trabaja en esa etapa o el encargado | En qué etapa está |
+| 4. Control de atraso o faltante | Se compara el avance con la fecha comprometida y con los insumos | Atraso, etapa detenida o faltante | El sistema o la automatización marca; una persona revisa | Si el pedido sigue en fecha |
+| 5. Tablero | Se junta el estado de todas las órdenes | Nada nuevo: muestra lo ya registrado | Ventas y gerencia consultan | Estado de cada pedido sin preguntar |
+| 6. Aviso al cliente | Si hay que informar un avance, una demora o que el pedido está listo | Borrador del aviso y quién lo aprobó | Una persona revisa y envía | Lo que efectivamente se le dijo al cliente |
+| 7. Entrega | El pedido sale | Fecha de salida y si fue parcial | Despacho o quien entrega | Que el pedido salió, o qué quedó pendiente |
+
+Las etapas de planta son ejemplos, no un estándar.
+
+## Cómo registrar el avance en planta sin cambiar las máquinas
+
+Alcanza con orden, etapa, cantidad si aplica, quién y cuándo, desde el celular, WhatsApp o QR. WhatsApp o QR son opciones de este flujo. Conectar máquinas es otra decisión: SagacIA propone vincularse con las existentes «sin necesidad de reemplazar su equipamiento», no de Nimbo.
+
+## Alertas de atraso o faltante antes de incumplir la entrega
+
+| Situación | Qué conviene que avise | A quién | Qué decide una persona |
+| --- | --- | --- | --- |
+| La orden no avanzó de etapa y se acerca la fecha comprometida | Qué pedido es, en qué etapa está y cuál es la fecha | Encargado de producción y ventas | Reprogramar, sumar capacidad o avisar al cliente |
+| Falta un insumo para seguir | Qué falta y qué órdenes frena | Compras o producción | Comprar, sustituir o cambiar la prioridad |
+| Una etapa terminó y nadie registró el avance | Qué orden quedó sin registro | Quien debía registrar | Confirmar el avance real |
+| El pedido está listo | Qué pedido está terminado | Ventas | Coordinar la entrega y, si corresponde, avisar al cliente |
+| Aviso repetido todos los días aunque no haya novedad | Evitarlo: si suena siempre, se deja de leer | — | Definir qué merece un aviso |
+
+Segundo Turno: «Si no hay nada que avisar, no llega nada». Sobre insumos, [sincronizar el stock con tu sistema de gestión](/blog/sincronizar-stock-tiendanube-mercado-libre-sistema-de-gestion).
+
+## Tablero para ventas y gerencia, y aviso al cliente con una persona en el medio
+
+El tablero muestra pedido, cliente, etapa, fecha comprometida, atraso y faltante. Después podés [preguntarle a tus datos de ventas, stock y cobranzas](/blog/preguntarle-a-tus-datos-con-ia-ventas-stock-cobranzas), con [datos y tableros](/datos-y-tableros).
+
+El aviso al cliente es un borrador que una persona revisa y manda, sobre todo si cambia una fecha. Ver [qué puede hacer solo un agente y qué aprueba una persona](/blog/que-puede-hacer-solo-un-agente-de-ia-y-que-aprueba-una-persona).
+
+## Excel y WhatsApp sueltos, automatización liviana o software de producción
+
+| Camino | Cómo se ve el estado del pedido | Cuándo puede alcanzar | Límite a tener en cuenta |
+| --- | --- | --- | --- |
+| **WhatsApp, papel y Excel sueltos** | Preguntando a quien está en planta, o mirando una planilla que alguien actualiza cuando puede | Mientras hay pocos pedidos y pocas personas, y alguien puede responder al momento | El estado depende de que alguien lo anote o lo recuerde. Ventas no lo ve sola |
+| **Automatización liviana sobre lo que ya usás** | Una orden por pedido, avance registrado desde el celular, WhatsApp o QR, alertas y un tablero | Cuando el problema es el seguimiento y la información dispersa, y no querés cambiar máquinas ni reemplazar todo el sistema | Hay que definir etapas, estados y responsables. Si nadie registra, el tablero queda viejo |
+| **Software de producción o ERP/MES** | La orden tiene estado dentro del sistema; algunos permiten que el operario registre avances desde el celular | Cuando además necesitás costos, materiales, stock y planificación en el mismo sistema | Implica adoptar ese sistema y ordenar los datos que pide. No todos los talleres necesitan ese alcance desde el primer día |
+
+Ya hay software de producción y ERP que muestran ese estado: [S-Factory](https://sfactoryweb.com/), [Flexxus](https://flexxus.com.ar/software-de-gestion-para-industrias/), [Softland](https://softland.com/ar/productos/softland-erp/produccion-y-distribucion/), [Finnegans GO](https://finneg.com/es/soluciones/manufacturas/) y el [Kit de gestión del Kit 4.0](https://www.argentina.gob.ar/economia/industria-y-comercio/kit-40/kit-de-gestion). Sobre el programa, [Kit 4.0 para automatizar tu pyme](/blog/kit-4-0-automatizar-pyme-ia-como-pedirlo-proveedor), sin prometer financiamiento.
+
+También están [Izaro ERP](https://izaroerp.com/fabrica-visual-donde-esta-un-pedido/), [Odoo](https://www.odoo.com/es_ES/app/manufacturing), [NeuralSoft](https://neuralsoft.com/en/manufacturing/), [Operari](https://operari.io/) y [Segundo Turno](https://segundoturno.com.ar/). [Ctrl365](https://ctrl365.com/) cubre monitoreo de eficiencia en plantas con tableros y alertas, una cobertura industrial parcial.
+
+En las páginas revisadas el 25 de diciembre de 2026 de ENTA, SMS Sudamérica, Duotach, Workflow Development, Recursiva, OnTime BPO y Consultora BPS no aparece una guía práctica de este seguimiento.
+
+Si el estado está disperso, puede alcanzar la [automatización e integración](/automatizacion-e-integracion) sobre lo que ya usás, o [software a medida](/software-a-medida). Si todo pasa por WhatsApp: [conectar tu sistema de gestión con WhatsApp e IA](/blog/conectar-xubio-colppy-contabilium-alegra-con-whatsapp-e-ia).
+
+Nimbo arma automatizaciones y agentes de IA conectados a los sistemas, planillas y canales, como WhatsApp, que ya usa una pyme argentina.
+
+## Qué ordenar antes de arrancar
+
+| Qué ordenar | Pregunta para tu fábrica | Por qué importa |
+| --- | --- | --- |
+| Pedido confirmado | ¿Cuál es la versión válida del pedido si hubo cambios? | Producción no puede seguir un pedido distinto del acordado |
+| Etapas | ¿Por qué etapas pasa un pedido en tu taller? | Sin etapas comunes, cada uno describe el avance distinto |
+| Estados | ¿Qué significa «en proceso», «frenado», «terminado»? | El tablero solo sirve si todos usan los mismos estados |
+| Fecha comprometida | ¿Qué fecha se le prometió al cliente y dónde queda anotada? | Sin fecha no se puede detectar un atraso |
+| Quién registra | ¿Quién marca el avance de cada etapa? | Si no está asignado, el estado vuelve a depender de preguntar |
+| Alertas | ¿Qué atraso o faltante merece un aviso, y a quién? | Evita avisos que nadie mira |
+| Aviso al cliente | ¿Quién revisa lo que se le dice al cliente? | Una fecha mal informada es peor que no informar |
+| Dónde vive hoy | ¿Qué se puede seguir usando (planilla, WhatsApp, sistema) y qué hay que conectar? | Evita reemplazar herramientas que todavía sirven |
+
+## Por dónde empezar
+
+Empezá por un tipo de pedido o una línea, con pocas etapas, y compará el registro nuevo con lo que se pregunta por WhatsApp.
+
+## Checklist: antes de seguir tus pedidos sin preguntar en planta
+
+- [ ] Cada pedido confirmado tiene una versión válida, con lo que se fabrica, la cantidad y la fecha comprometida.
+- [ ] Están escritas las etapas por las que pasa un pedido en tu taller.
+- [ ] Los estados posibles están definidos y significan lo mismo para ventas y para producción.
+- [ ] Está definido quién registra el avance de cada etapa y desde dónde (celular, WhatsApp o QR).
+- [ ] Hay un solo lugar donde se ve el estado de cada pedido.
+- [ ] Está definido qué atraso o faltante genera una alerta, y a quién le llega.
+- [ ] Ningún aviso al cliente sale sin que una persona lo revise.
+- [ ] Se probó con pedidos reales recientes y se comparó el estado registrado con lo que hoy se averigua preguntando.
+
+## En resumen
+
+Una orden por pedido, con etapas y fecha comprometida, y el avance en un solo lugar. El aviso al cliente lo revisa una persona.
+
+Si querés ordenarlo en tu fábrica o taller, lo vemos en un **[diagnóstico de 20 minutos, sin cargo](/diagnostico)**.
+
+## Preguntas frecuentes
+
+### ¿Cómo sé en qué estado está cada pedido en mi fábrica sin preguntar por WhatsApp ni llamar al encargado?
+
+Cada pedido confirmado tiene que quedar como una orden de producción con etapas definidas y una fecha comprometida. En cada etapa, alguien registra el avance en un solo lugar, por ejemplo desde el celular, por WhatsApp o con un QR en planta. Ventas y gerencia consultan ese estado en un tablero, sin tener que llamar al encargado. No hace falta cambiar las máquinas para empezar.
+
+### ¿Se puede seguir la producción desde el celular sin cambiar las máquinas?
+
+Sí, se puede registrar el avance de cada orden desde el celular si antes están definidas las etapas y quién registra. Ya hay software de producción que permite que el operario cargue avances desde el celular. También se puede armar un registro liviano sobre la planilla o el sistema que la fábrica ya usa. Lo que no conviene es dejar el estado solo en un chat o en la memoria de una persona.
+
+### ¿Cómo se arma una orden de producción a partir del pedido, con la fecha comprometida?
+
+Se anotan qué se fabrica, la cantidad y la fecha comprometida, y ese pedido pasa a ser una orden con número y etapas.
+
+### ¿Qué alertas conviene tener para enterarte de un atraso o un faltante antes de incumplir la entrega?
+
+Atraso, faltante, etapa sin registro o pedido listo, sin avisos diarios vacíos.
+
+### ¿El aviso al cliente sobre su pedido lo puede mandar solo un sistema o una IA?
+
+Puede preparar un borrador. Una persona lo revisa y lo manda, sobre todo si cambia una fecha.
+
+### ¿Conviene un software de producción cerrado o una automatización a medida sobre lo que ya uso?
+
+Depende de qué necesites además del seguimiento. Si también necesitás costos, materiales, stock y planificación en el mismo sistema, un software de producción o un ERP industrial puede ser el camino. Si el problema es que el estado de cada pedido está disperso entre WhatsApp, papeles y planillas, puede alcanzar con ordenar etapas y responsables y conectar un registro liviano a lo que ya usás. En los dos casos, si nadie registra el avance, el estado vuelve a quedar desactualizado.
+
+### ¿Qué hay que ordenar antes de empezar?
+
+Pedido válido, etapas, estados, fecha, quién registra, alertas y quién avisa al cliente.
+
+### ¿Qué pasa si un pedido se entrega en partes?
+
+Se registra la salida y si fue parcial. Ventas ve qué quedó pendiente.
+    `.trim(),
+  },
+  {
     slug: 'automatizacion-ia-inmobiliarias-argentina-whatsapp-alquileres',
     title: 'Automatización e IA para inmobiliarias en Argentina: cómo responder consultas de portales por WhatsApp fuera de horario y dejar de liquidar alquileres en Excel',
     description:
